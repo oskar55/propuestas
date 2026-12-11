@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>IUMEC | Iglesia Unión Misionera Evangélica Colombiana</title>
-  <meta name="description" content="Desde 1908, la Iglesia Unión Misionera Evangélica Colombiana predica, forma líderes y planta iglesias en Colombia. Historia, Instituto IBMM, ministerios, distritos, misiones, campamento y recursos.">
+  <meta name="description" content="Desde 1908, la Iglesia Unión Misionera Evangélica Colombiana predica, forma líderes y planta iglesias en Colombia.">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,72 +14,37 @@
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-<!--
-  Guía de réplica en WordPress + WooCommerce + Elementor Pro (sin plugins adicionales).
-  Cada bloque lleva un comentario "Elementor:" con el widget o plantilla equivalente.
-  Kit global: los tokens de :root (styles.css) van a Site Settings > Global Colors / Global Fonts.
-  Contenido dinámico sin plugins:
-    - Blog            -> Entradas nativas (categorías "Dirección nacional" e "Iglesias locales") + Loop Grid.
-    - Iglesias        -> Entradas en la categoría "Iglesias", con subcategorías "Distrito A/B/C" + Loop Grid + Taxonomy Filter + Search.
-    - Recursos        -> Entradas en la categoría "Recursos" (subcategorías Libros, Manuales, Discipulado, Comunicaciones) con el archivo enlazado + Loop Grid + Taxonomy Filter.
-    - Donaciones      -> Producto WooCommerce "Donación a misiones" (variable, un monto por variación).
--->
 
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
-<!-- Elementor: Theme Builder > Header (sticky). Site Logo + Menu (Pro) con submenús + Button "Donar" (enlaza a /misiones/#donar). En tablet/móvil, Icon hamburguesa que abre un Off-Canvas -->
+<!-- Elementor: Theme Builder > Header (sticky). Site Logo + Nav Menu (Pro) con submenús desplegables + Button "Donar" (-> /donar/).
+     En tablet y móvil: Icon hamburguesa que abre un Off-Canvas con el menú vertical y submenús plegables. -->
 <header class="header" id="header">
   <div class="wrap header__in">
-    <a class="header__logo" href="#inicio" aria-label="IUMEC, ir al inicio">
+    <a class="header__logo" href="index.html" aria-label="IUMEC, ir al inicio">
       <img src="assets/img/logo-iumec.webp" alt="IUMEC, Iglesia Unión Misionera Evangélica Colombiana" width="1022" height="338">
     </a>
     <nav class="nav" aria-label="Principal">
-      <ul class="nav__list">
-        <li><a href="#nosotros">Nosotros</a></li>
-        <li><a href="#historia">Historia</a></li>
-        <li><a href="#instituto">Instituto</a></li>
-        <li><a href="#ministerios">Ministerios</a></li>
-        <li><a href="#distritos">Distritos</a></li>
-        <li><a href="#misiones">Misiones</a></li>
-        <li><a href="#blog">Blog</a></li>
-        <li><a href="#campamento">Campamento</a></li>
-        <li><a href="#recursos">Recursos</a></li>
-      </ul>
+      <ul class="nav__list"><li><a href="nosotros/index.html" aria-haspopup="true">Nosotros<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></a><ul class="sub"><li><a href="nosotros/index.html">Quiénes somos</a></li><li><a href="historia/index.html">Historia</a></li><li><a href="cuerpo-directivo/index.html">Cuerpo directivo</a></li></ul></li><li><a href="instituto/index.html">Instituto</a></li><li><a href="ministerios/index.html" aria-haspopup="true">Ministerios<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></a><ul class="sub"><li><a href="ministerios/index.html">Todos los ministerios</a></li><li><a href="hijas-del-rey/index.html">Hijas del Rey</a></li><li><a href="jumcol/index.html">JUMCOL</a></li><li><a href="semillas/index.html">Semillas</a></li></ul></li><li><a href="distritos/index.html">Distritos</a></li><li><a href="misiones/index.html" aria-haspopup="true">Misiones<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></a><ul class="sub"><li><a href="misiones/index.html">Misiones</a></li><li><a href="movilizaciones/index.html">Movilizaciones</a></li><li><a href="donar/index.html">Donar</a></li></ul></li><li><a href="recursos/index.html" aria-haspopup="true">Recursos<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></a><ul class="sub"><li><a href="recursos/index.html">Todos los recursos</a></li><li><a href="manuales/index.html">Manuales</a></li><li><a href="discipulado/index.html">Libros y discipulado</a></li><li><a href="comunicaciones/index.html">Comunicaciones</a></li></ul></li><li><a href="blog/index.html">Blog</a></li><li><a href="campamento/index.html">Campamento</a></li><li><a href="contacto/index.html">Contacto</a></li></ul>
     </nav>
-    <a class="btn btn--primary header__cta" href="#donar">Donar</a>
-    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="drawer">
-      <span></span><span></span><span></span>
-    </button>
+    <a class="btn btn--primary header__cta" href="donar/index.html">Donar</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<!-- Elementor: Off-Canvas (Pro) con Site Logo + Nav Menu vertical + Button "Donar" -->
 <div class="drawer" id="drawer" hidden>
   <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menú">
     <div class="drawer__top">
-      <img src="assets/img/logo-iumec.webp" alt="IUMEC" width="1022" height="338">
-      <button class="drawer__close" id="drawerClose" aria-label="Cerrar menú">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
-      </button>
+      <a href="index.html"><img src="assets/img/logo-iumec.webp" alt="IUMEC, ir al inicio" width="1022" height="338"></a>
+      <button class="drawer__close" id="drawerClose" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     </div>
-    <ul class="drawer__list">
-      <li><a href="#nosotros">Nosotros</a></li>
-      <li><a href="#historia">Historia</a></li>
-      <li><a href="#instituto">Instituto IBMM</a></li>
-      <li><a href="#ministerios">Ministerios nacionales</a></li>
-      <li><a href="#distritos">Distritos e iglesias</a></li>
-      <li><a href="#misiones">Misiones</a></li>
-      <li><a href="#blog">Blog</a></li>
-      <li><a href="#campamento">Campamento Ebenezer</a></li>
-      <li><a href="#recursos">Materiales y recursos</a></li>
-    </ul>
-    <a class="btn btn--primary btn--block" href="#donar">Donar a las misiones</a>
+    <ul class="drawer__list"><li><div class="drawer__row"><a href="nosotros/index.html">Nosotros</a><button class="drawer__toggle" aria-expanded="false" aria-controls="dsub0" aria-label="Ver páginas de Nosotros"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></button></div><ul class="drawer__sub" id="dsub0" hidden><li><a href="nosotros/index.html">Quiénes somos</a></li><li><a href="historia/index.html">Historia</a></li><li><a href="cuerpo-directivo/index.html">Cuerpo directivo</a></li></ul></li><li><a href="instituto/index.html">Instituto</a></li><li><div class="drawer__row"><a href="ministerios/index.html">Ministerios</a><button class="drawer__toggle" aria-expanded="false" aria-controls="dsub2" aria-label="Ver páginas de Ministerios"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></button></div><ul class="drawer__sub" id="dsub2" hidden><li><a href="ministerios/index.html">Todos los ministerios</a></li><li><a href="hijas-del-rey/index.html">Hijas del Rey</a></li><li><a href="jumcol/index.html">JUMCOL</a></li><li><a href="semillas/index.html">Semillas</a></li></ul></li><li><a href="distritos/index.html">Distritos</a></li><li><div class="drawer__row"><a href="misiones/index.html">Misiones</a><button class="drawer__toggle" aria-expanded="false" aria-controls="dsub4" aria-label="Ver páginas de Misiones"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></button></div><ul class="drawer__sub" id="dsub4" hidden><li><a href="misiones/index.html">Misiones</a></li><li><a href="movilizaciones/index.html">Movilizaciones</a></li><li><a href="donar/index.html">Donar</a></li></ul></li><li><div class="drawer__row"><a href="recursos/index.html">Recursos</a><button class="drawer__toggle" aria-expanded="false" aria-controls="dsub5" aria-label="Ver páginas de Recursos"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></button></div><ul class="drawer__sub" id="dsub5" hidden><li><a href="recursos/index.html">Todos los recursos</a></li><li><a href="manuales/index.html">Manuales</a></li><li><a href="discipulado/index.html">Libros y discipulado</a></li><li><a href="comunicaciones/index.html">Comunicaciones</a></li></ul></li><li><a href="blog/index.html">Blog</a></li><li><a href="campamento/index.html">Campamento</a></li><li><a href="contacto/index.html">Contacto</a></li></ul>
+    <a class="btn btn--primary btn--block" href="donar/index.html">Donar a las misiones</a>
   </div>
   <div class="drawer__veil" id="drawerVeil"></div>
 </div>
 
 <main id="contenido">
-
   <!-- =========================================================
        BIENVENIDA
        Elementor: Contenedor 2 columnas. Izquierda: Heading (H1) + Text Editor + 2 Buttons.
@@ -93,8 +58,8 @@
         <h1 class="hero__title">Una llama que nunca se apaga</h1>
         <p class="hero__lead">Desde 1908 predicamos, enseñamos y plantamos iglesias en Colombia. Hoy somos una familia de congregaciones organizada en tres distritos, con un instituto bíblico, ministerios para cada generación y un campo misionero que sigue abriendo camino.</p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="#historia">Conoce nuestra historia</a>
-          <a class="btn btn--ghost" href="#distritos">Encuentra tu iglesia</a>
+          <a class="btn btn--primary" href="historia/index.html">Conoce nuestra historia</a>
+          <a class="btn btn--ghost" href="distritos/index.html">Encuentra tu iglesia</a>
         </div>
       </div>
       <figure class="hero__media">
@@ -109,13 +74,118 @@
     <nav class="wrap shortcuts" aria-label="Accesos rápidos">
       <p class="shortcuts__title">¿Qué necesitas hoy?</p>
       <ul class="shortcuts__list">
-        <li><a href="#distritos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Buscar una iglesia cercana</a></li>
-        <li><a href="#instituto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.5 12 4l9 4.5-9 4.5-9-4.5Z"/><path d="M7 10.5V15c0 1.4 2.2 3 5 3s5-1.6 5-3v-4.5"/></svg>Estudiar en el IBMM</a></li>
-        <li><a href="#campamento"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 20h19"/><path d="M4 20 12 6l8 14"/><path d="M9.5 20 12 15.5 14.5 20"/><path d="M10.5 6 12 3.5 13.5 6"/></svg>Reservar el campamento</a></li>
-        <li><a href="#recursos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4"/><path d="M5 20h14"/></svg>Descargar materiales</a></li>
-        <li><a href="#donar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg>Apoyar las misiones</a></li>
+        <li><a href="distritos/index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Buscar una iglesia cercana</a></li>
+        <li><a href="instituto/index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.5 12 4l9 4.5-9 4.5-9-4.5Z"/><path d="M7 10.5V15c0 1.4 2.2 3 5 3s5-1.6 5-3v-4.5"/></svg>Estudiar en el IBMM</a></li>
+        <li><a href="campamento/index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 20h19"/><path d="M4 20 12 6l8 14"/><path d="M9.5 20 12 15.5 14.5 20"/><path d="M10.5 6 12 3.5 13.5 6"/></svg>Reservar el campamento</a></li>
+        <li><a href="recursos/index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4"/><path d="M5 20h14"/></svg>Descargar materiales</a></li>
+        <li><a href="donar/index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg>Apoyar las misiones</a></li>
       </ul>
     </nav>
+  </section>
+
+  <!-- =========================================================
+       HISTORIA
+       Elementor: Heading + Text + Contenedor horizontal con overflow (o Nested Carousel Pro sin flechas)
+       con un contenedor por hito: Heading (año) + Heading H3 + Text. Línea = borde superior del contenedor.
+       Button "Lee la historia completa" (-> /historia/)
+       ========================================================= -->
+  <section class="section history history--plain" id="historia">
+    <div class="wrap history__head">
+      <div>
+        <h2 class="h2">118 años de una misma llama</h2>
+        <p class="lead">La obra comenzó en 1908 con un puñado de misioneros. Esta es la ruta que nos trajo hasta aquí, y la que queremos seguir recorriendo.</p>
+      </div>
+      <figure class="history__img">
+        <img src="assets/img/historia-biblia.webp" alt="Manos sosteniendo una Biblia abierta" width="900" height="1100" loading="lazy">
+      </figure>
+    </div>
+    <div class="wrap">
+      <ol class="timeline" id="timeline">
+        <li class="timeline__item">
+          <span class="timeline__year">1908</span>
+          <h3>Comienza la obra</h3>
+          <p>Misioneros de iglesias protestantes de Estados Unidos inician el trabajo evangelístico en Colombia.</p>
+        </li>
+        <li class="timeline__item is-sample">
+          <span class="timeline__year">1935</span>
+          <h3>Primeras congregaciones propias</h3>
+          <p>Se organizan las primeras iglesias con pastores colombianos al frente.</p>
+          <span class="tag-sample">Hito de ejemplo</span>
+        </li>
+        <li class="timeline__item is-sample">
+          <span class="timeline__year">1968</span>
+          <h3>Nacen los ministerios nacionales</h3>
+          <p>Mujeres, jóvenes y niños encuentran su propio espacio de servicio.</p>
+          <span class="tag-sample">Hito de ejemplo</span>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__year">1996</span>
+          <h3>Personería jurídica especial</h3>
+          <p>El Estado reconoce a la IUMEC con la personería jurídica especial No. 1414.</p>
+        </li>
+        <li class="timeline__item is-sample">
+          <span class="timeline__year">2010</span>
+          <h3>Tres distritos</h3>
+          <p>Las iglesias se organizan en los distritos A, B y C para acompañarse mejor.</p>
+          <span class="tag-sample">Hito de ejemplo</span>
+        </li>
+        <li class="timeline__item timeline__item--now">
+          <span class="timeline__year">2026</span>
+          <h3>La llama sigue encendida</h3>
+          <p>118 años después, seguimos formando líderes y abriendo campos misioneros.</p>
+        </li>
+      </ol>
+      <a class="link" href="historia/index.html">Lee la historia completa</a>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       INSTITUTO IBMM (bloque con identidad propia del instituto)
+       Elementor: Contenedor fondo #2B395D. 2 columnas: Image (logo IBMM) + Heading + Text + Icon List (3 datos)
+       + 2 Buttons | Image (foto de graduación). Debajo: contenedor con sedes y convenios.
+       ========================================================= -->
+  <section class="section ibmm" id="instituto">
+    <div class="wrap ibmm__in">
+      <div class="ibmm__text">
+        <img class="ibmm__logo" src="assets/img/logo-ibmm.webp" alt="Instituto Bíblico Ministerial y Misionero IBMM" width="349" height="350" loading="lazy">
+        <h2 class="h2">Instituto Bíblico Ministerial y Misionero</h2>
+        <p class="lead">Formamos ministros, pastores, misioneros plantadores de iglesias y líderes, con una base bíblica sólida y acompañamiento cercano.</p>
+        <ul class="ibmm__facts">
+          <li>
+            <strong>Ciclo de fundamentación</strong>
+            <span>14 materias comunes: hermenéutica, teología, oratoria e historia bíblica.</span>
+          </li>
+          <li>
+            <strong>Metodología</strong>
+            <span>Sesiones sincrónicas y asincrónicas con docentes especialistas.</span>
+          </li>
+          <li>
+            <strong>Tiempo de estudio</strong>
+            <span>40 horas por asignatura: 12 con el docente y 28 de investigación e interacción.</span>
+          </li>
+        </ul>
+        <div class="ibmm__actions">
+          <a class="btn btn--light" href="instituto/index.html">Conoce el IBMM</a>
+          <a class="btn btn--line" href="instituto/index.html#pensum">Ver el pensum</a>
+        </div>
+      </div>
+      <figure class="ibmm__media">
+        <img src="assets/img/ibmm-graduacion.webp" alt="Graduandos del IBMM con toga y estola azul celebrando su grado" width="1400" height="933" loading="lazy">
+        <figcaption>Ceremonia de grado del IBMM</figcaption>
+      </figure>
+    </div>
+    <div class="wrap ibmm__extra">
+      <div>
+        <h3>Sedes</h3>
+        <p>Sede principal en Cali. Sedes regionales en Buenaventura y Pereira.</p>
+        <span class="tag-sample tag-sample--dark">Sedes regionales de ejemplo</span>
+      </div>
+      <div>
+        <h3>Convenios universitarios</h3>
+        <p>Homologación de créditos con una universidad aliada para continuar estudios en teología.</p>
+        <span class="tag-sample tag-sample--dark">Convenio de ejemplo</span>
+      </div>
+    </div>
   </section>
 
   <!-- =========================================================
@@ -124,7 +194,7 @@
        + Contenedor Grid de 4 valores (Heading H3 + Text) + Contenedor de 3 Image Box (cuerpo directivo)
        + Button "Conoce quiénes somos" (-> /nosotros/)
        ========================================================= -->
-  <section class="section about" id="nosotros">
+  <section class="section about about--tint" id="nosotros">
     <div class="wrap">
       <div class="about__head">
         <div>
@@ -171,7 +241,7 @@
         <div class="board__text">
           <h3 class="h3">Cuerpo directivo nacional</h3>
           <p>El equipo que orienta la obra a nivel nacional, con integridad y sana administración. Los coordinadores de los distritos A, B y C completan el cuerpo directivo.</p>
-          <a class="link" href="#nosotros">Conoce quiénes somos</a>
+          <a class="link" href="cuerpo-directivo/index.html">Conoce el cuerpo directivo</a>
         </div>
         <ul class="board__list">
           <li>
@@ -190,111 +260,6 @@
             <p class="board__role">Diácono</p>
           </li>
         </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       HISTORIA
-       Elementor: Heading + Text + Contenedor horizontal con overflow (o Nested Carousel Pro sin flechas)
-       con un contenedor por hito: Heading (año) + Heading H3 + Text. Línea = borde superior del contenedor.
-       Button "Lee la historia completa" (-> /historia/)
-       ========================================================= -->
-  <section class="section history" id="historia">
-    <div class="wrap history__head">
-      <div>
-        <h2 class="h2">118 años de una misma llama</h2>
-        <p class="lead">La obra comenzó en 1908 con un puñado de misioneros. Esta es la ruta que nos trajo hasta aquí, y la que queremos seguir recorriendo.</p>
-      </div>
-      <figure class="history__img">
-        <img src="assets/img/historia-biblia.webp" alt="Manos sosteniendo una Biblia abierta" width="900" height="1100" loading="lazy">
-      </figure>
-    </div>
-    <div class="wrap">
-      <ol class="timeline" id="timeline">
-        <li class="timeline__item">
-          <span class="timeline__year">1908</span>
-          <h3>Comienza la obra</h3>
-          <p>Misioneros de iglesias protestantes de Estados Unidos inician el trabajo evangelístico en Colombia.</p>
-        </li>
-        <li class="timeline__item is-sample">
-          <span class="timeline__year">1935</span>
-          <h3>Primeras congregaciones propias</h3>
-          <p>Se organizan las primeras iglesias con pastores colombianos al frente.</p>
-          <span class="tag-sample">Hito de ejemplo</span>
-        </li>
-        <li class="timeline__item is-sample">
-          <span class="timeline__year">1968</span>
-          <h3>Nacen los ministerios nacionales</h3>
-          <p>Mujeres, jóvenes y niños encuentran su propio espacio de servicio.</p>
-          <span class="tag-sample">Hito de ejemplo</span>
-        </li>
-        <li class="timeline__item">
-          <span class="timeline__year">1996</span>
-          <h3>Personería jurídica especial</h3>
-          <p>El Estado reconoce a la IUMEC con la personería jurídica especial No. 1414.</p>
-        </li>
-        <li class="timeline__item is-sample">
-          <span class="timeline__year">2010</span>
-          <h3>Tres distritos</h3>
-          <p>Las iglesias se organizan en los distritos A, B y C para acompañarse mejor.</p>
-          <span class="tag-sample">Hito de ejemplo</span>
-        </li>
-        <li class="timeline__item timeline__item--now">
-          <span class="timeline__year">2026</span>
-          <h3>La llama sigue encendida</h3>
-          <p>118 años después, seguimos formando líderes y abriendo campos misioneros.</p>
-        </li>
-      </ol>
-      <a class="link" href="#historia">Lee la historia completa</a>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       INSTITUTO IBMM (bloque con identidad propia del instituto)
-       Elementor: Contenedor fondo #2B395D. 2 columnas: Image (logo IBMM) + Heading + Text + Icon List (3 datos)
-       + 2 Buttons | Image (foto de graduación). Debajo: contenedor con sedes y convenios.
-       ========================================================= -->
-  <section class="section ibmm" id="instituto">
-    <div class="wrap ibmm__in">
-      <div class="ibmm__text">
-        <img class="ibmm__logo" src="assets/img/logo-ibmm.webp" alt="Instituto Bíblico Ministerial y Misionero IBMM" width="349" height="350" loading="lazy">
-        <h2 class="h2">Instituto Bíblico Ministerial y Misionero</h2>
-        <p class="lead">Formamos ministros, pastores, misioneros plantadores de iglesias y líderes, con una base bíblica sólida y acompañamiento cercano.</p>
-        <ul class="ibmm__facts">
-          <li>
-            <strong>Ciclo de fundamentación</strong>
-            <span>14 materias comunes: hermenéutica, teología, oratoria e historia bíblica.</span>
-          </li>
-          <li>
-            <strong>Metodología</strong>
-            <span>Sesiones sincrónicas y asincrónicas con docentes especialistas.</span>
-          </li>
-          <li>
-            <strong>Tiempo de estudio</strong>
-            <span>40 horas por asignatura: 12 con el docente y 28 de investigación e interacción.</span>
-          </li>
-        </ul>
-        <div class="ibmm__actions">
-          <a class="btn btn--light" href="#instituto">Conoce el IBMM</a>
-          <a class="btn btn--line" href="#instituto">Ver el pensum</a>
-        </div>
-      </div>
-      <figure class="ibmm__media">
-        <img src="assets/img/ibmm-graduacion.webp" alt="Graduandos del IBMM con toga y estola azul celebrando su grado" width="1400" height="933" loading="lazy">
-        <figcaption>Ceremonia de grado del IBMM</figcaption>
-      </figure>
-    </div>
-    <div class="wrap ibmm__extra">
-      <div>
-        <h3>Sedes</h3>
-        <p>Sede principal en Cali. Sedes regionales en Buenaventura y Pereira.</p>
-        <span class="tag-sample tag-sample--dark">Sedes regionales de ejemplo</span>
-      </div>
-      <div>
-        <h3>Convenios universitarios</h3>
-        <p>Homologación de créditos con una universidad aliada para continuar estudios en teología.</p>
-        <span class="tag-sample tag-sample--dark">Convenio de ejemplo</span>
       </div>
     </div>
   </section>
@@ -325,7 +290,7 @@
                 <li><a href="#" aria-label="Facebook de Hijas del Rey"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v6h4v-6h3l1-4h-4V8.6c0-.4.3-.6.6-.6Z"/></svg></a></li>
                 <li><a href="#" aria-label="Instagram de Hijas del Rey"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6"/></svg></a></li>
               </ul>
-              <a class="link" href="#ministerios">Ver ministerio</a>
+              <a class="link" href="hijas-del-rey/index.html">Ver ministerio</a>
             </div>
           </div>
         </li>
@@ -343,7 +308,7 @@
                 <li><a href="#" aria-label="Facebook de JUMCOL"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v6h4v-6h3l1-4h-4V8.6c0-.4.3-.6.6-.6Z"/></svg></a></li>
                 <li><a href="#" aria-label="Instagram de JUMCOL"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6"/></svg></a></li>
               </ul>
-              <a class="link" href="#ministerios">Ver ministerio</a>
+              <a class="link" href="jumcol/index.html">Ver ministerio</a>
             </div>
           </div>
         </li>
@@ -360,7 +325,7 @@
               <ul class="social" aria-label="Redes de Semillas">
                 <li><a href="#" aria-label="Facebook de Semillas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v6h4v-6h3l1-4h-4V8.6c0-.4.3-.6.6-.6Z"/></svg></a></li>
               </ul>
-              <a class="link" href="#ministerios">Ver ministerio</a>
+              <a class="link" href="semillas/index.html">Ver ministerio</a>
             </div>
           </div>
         </li>
@@ -390,7 +355,7 @@
         </form>
       </div>
 
-      <div class="tabs" id="districtTabs">
+      <div class="tabs" id="districtTabs" data-search="q">
         <div class="tabs__list" role="tablist" aria-label="Distritos">
           <button role="tab" id="tab-a" aria-controls="panel-a" aria-selected="true">Distrito A</button>
           <button role="tab" id="tab-b" aria-controls="panel-b" aria-selected="false" tabindex="-1">Distrito B</button>
@@ -436,6 +401,7 @@
         <p class="districts__empty" id="searchEmpty" hidden></p>
       </div>
       <p class="note-sample">Iglesias y pastores de ejemplo. Los coordinadores de distrito son los reales.</p>
+      <p style="margin-top:14px"><a class="link" href="distritos/index.html">Ver todas las iglesias y el directorio de pastores</a></p>
     </div>
   </section>
 
@@ -459,11 +425,15 @@
           <li><strong>Formar líderes locales</strong> para que la obra no dependa de quien llega de afuera.</li>
           <li><strong>Servir a las familias</strong> con educación bíblica, acompañamiento y ayuda en emergencias.</li>
         </ul>
+        <ul class="camp__facts">
+          <li>Más de un siglo de trabajo misionero, desde 1908</li>
+          <li>Convenios con agencias misioneras aliadas <span class="tag-sample">Ejemplo</span></li>
+        </ul>
         <blockquote class="verse">
           <p>Id por todo el mundo y predicad el evangelio a toda criatura.</p>
           <cite>Marcos 16:15</cite>
         </blockquote>
-        <a class="link" href="#misiones">Conoce nuestras misiones y movilizaciones</a>
+        <a class="link" href="misiones/index.html">Conoce nuestras misiones y movilizaciones</a>
       </div>
     </div>
 
@@ -479,7 +449,7 @@
             <label><input type="radio" name="monto" value="200000"><span>$200.000</span></label>
             <label><input type="radio" name="monto" value="500000"><span>$500.000</span></label>
           </fieldset>
-          <button class="btn btn--primary" type="button" id="donateBtn">Donar $100.000</button>
+          <button class="btn btn--primary donate__btn" type="button" id="donateBtn">Donar $100.000</button>
           <p class="donate__status" id="donateStatus" role="status"></p>
           <p class="donate__fine">Montos de ejemplo. En el sitio, cada monto es una variación del producto "Donación a misiones" en WooCommerce.</p>
         </div>
@@ -503,27 +473,27 @@
           <h2 class="h2">Noticias de la familia IUMEC</h2>
           <p class="lead">Lo que está pasando en la dirección nacional y en las iglesias locales.</p>
         </div>
-        <a class="btn btn--ghost" href="#blog">Ver todas las noticias</a>
+        <a class="btn btn--ghost" href="blog/index.html">Ver todas las noticias</a>
       </div>
       <ul class="posts">
         <li class="post">
           <img src="assets/img/blog-discipulado.webp" alt="Grupo estudiando la Biblia alrededor de una mesa" width="900" height="600" loading="lazy">
           <p class="post__meta"><span>Dirección nacional</span><time datetime="2026-12-02">2 de diciembre de 2026</time></p>
-          <h3><a href="#blog">Nueva cohorte del ciclo de fundamentación del IBMM</a></h3>
+          <h3><a href="blog/nueva-cohorte-ibmm/index.html">Nueva cohorte del ciclo de fundamentación del IBMM</a></h3>
           <p>Las inscripciones abren en enero para quienes quieran iniciar su formación ministerial en 2027.</p>
           <span class="tag-sample">Nota de ejemplo</span>
         </li>
         <li class="post">
           <img src="assets/img/blog-adoracion.webp" alt="Congregación adorando con las manos levantadas" width="900" height="600" loading="lazy">
           <p class="post__meta"><span>Iglesias locales</span><time datetime="2026-11-24">24 de noviembre de 2026</time></p>
-          <h3><a href="#blog">IUMEC Jamundí celebra 30 años con una semana de gratitud</a></h3>
+          <h3><a href="blog/index.html">IUMEC Jamundí celebra 30 años con una semana de gratitud</a></h3>
           <p>Cultos especiales, bautizos y un encuentro con los pastores que han servido en la congregación.</p>
           <span class="tag-sample">Nota de ejemplo</span>
         </li>
         <li class="post">
           <img src="assets/img/blog-jovenes.webp" alt="Jóvenes abrazados orando en grupo" width="900" height="600" loading="lazy">
           <p class="post__meta"><span>Ministerios</span><time datetime="2026-11-10">10 de noviembre de 2026</time></p>
-          <h3><a href="#blog">JUMCOL reunió a jóvenes de los tres distritos en Cali</a></h3>
+          <h3><a href="blog/index.html">JUMCOL reunió a jóvenes de los tres distritos en Cali</a></h3>
           <p>Dos días de enseñanza, adoración y talleres de liderazgo para el nuevo año.</p>
           <span class="tag-sample">Nota de ejemplo</span>
         </li>
@@ -550,9 +520,10 @@
         </ul>
         <span class="tag-sample">Datos y fotos de ejemplo</span>
         <div class="camp__actions">
-          <a class="btn btn--primary" href="#campamento">Reservar fechas</a>
+          <a class="btn btn--primary" href="#" title="Enlace al formulario de Google de reservas">Reservar fechas</a>
           <a class="btn btn--ghost" href="https://wa.me/573206779659?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20campamento%20Ebenezer" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
         </div>
+        <div class="min__foot"><ul class="social" aria-label="Redes de Ebenezer Campestre"><li><a href="https://www.facebook.com/iumec.oficial" target="_blank" rel="noopener" aria-label="Facebook de Ebenezer Campestre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v6h4v-6h3l1-4h-4V8.6c0-.4.3-.6.6-.6Z"/></svg></a></li><li><a href="https://www.instagram.com/iumec.oficial" target="_blank" rel="noopener" aria-label="Instagram de Ebenezer Campestre"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6"/></svg></a></li><li><a href="https://wa.me/573206779659" target="_blank" rel="noopener" aria-label="WhatsApp de Ebenezer Campestre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5 5.6 16A8 8 0 1 1 8.4 18.6l-3.9.9Z"/><path d="M9.3 8.6c.2-.4.5-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.4c.1.2 0 .4-.1.6l-.4.5c.5 1 1.3 1.8 2.3 2.3l.5-.5c.2-.1.4-.2.6-.1l1.4.6c.3.1.4.3.4.5v.5c0 .3-.1.6-.4.8-.5.3-1.3.5-2.4 0a8 8 0 0 1-4-4c-.5-1.1-.4-1.9-.2-2.6Z"/></svg></a></li></ul><a class="link" href="campamento/index.html">Ver el campamento</a></div>
         <p class="camp__fine">La reserva se hace en un formulario de Google.</p>
       </div>
     </div>
@@ -570,7 +541,7 @@
         <h2 class="h2">Materiales y recursos</h2>
         <p class="lead">Libros, manuales y piezas de comunicación para que cada iglesia local enseñe, sirva y comunique con la misma voz.</p>
       </div>
-      <div class="filters" role="group" aria-label="Filtrar recursos" id="resFilters">
+      <div class="filters" role="group" aria-label="Filtrar recursos" id="resFilters" data-target="#shelf">
         <button type="button" aria-pressed="true" data-filter="todos">Todos</button>
         <button type="button" aria-pressed="false" data-filter="libros">Libros</button>
         <button type="button" aria-pressed="false" data-filter="manuales">Manuales</button>
@@ -578,59 +549,56 @@
         <button type="button" aria-pressed="false" data-filter="comunicaciones">Comunicaciones</button>
       </div>
       <ul class="shelf" id="shelf">
-        <li data-cat="libros"><a href="#recursos"><span class="cover cover--green"><b>La llama que nunca se apaga</b><i>Tomo 1</i></span><span class="res__type">Libro, PDF</span><span class="res__name">La llama que nunca se apaga 1</span></a></li>
-        <li data-cat="libros"><a href="#recursos"><span class="cover cover--deep"><b>La llama que nunca se apaga</b><i>Tomo 2</i></span><span class="res__type">Libro, PDF</span><span class="res__name">La llama que nunca se apaga 2</span></a></li>
-        <li data-cat="libros"><a href="#recursos"><span class="cover cover--paper"><b>Libros de legado</b><i>Colección</i></span><span class="res__type">Libros, PDF</span><span class="res__name">Libros de legado</span></a></li>
-        <li data-cat="manuales"><a href="#recursos"><span class="cover cover--charcoal"><b>Manual de alabanza</b><i>Equipos de adoración</i></span><span class="res__type">Manual, PDF</span><span class="res__name">Manual de alabanza</span></a></li>
-        <li data-cat="manuales"><a href="#recursos"><span class="cover cover--leaf"><b>Manual de servidores</b><i>Ujieres y logística</i></span><span class="res__type">Manual, PDF</span><span class="res__name">Manual de servidores</span></a></li>
-        <li data-cat="manuales"><a href="#recursos"><span class="cover cover--paper"><b>Curso prematrimonial</b><i>Guía del facilitador</i></span><span class="res__type">Curso, PDF</span><span class="res__name">Curso prematrimonial</span></a></li>
-        <li data-cat="discipulado"><a href="#recursos"><span class="cover cover--img"><img src="assets/img/rec-caminando-excelencia-1.webp" alt="Portada de Caminando a la excelencia, discipulado nivel 1" width="483" height="609" loading="lazy"></span><span class="res__type">Discipulado, nivel 1</span><span class="res__name">Caminando a la excelencia 1</span></a></li>
-        <li data-cat="discipulado"><a href="#recursos"><span class="cover cover--img"><img src="assets/img/rec-caminando-excelencia-2.webp" alt="Portada de Caminando a la excelencia, discipulado nivel 2" width="483" height="609" loading="lazy"></span><span class="res__type">Discipulado, nivel 2</span><span class="res__name">Caminando a la excelencia 2</span></a></li>
-        <li data-cat="discipulado"><a href="#recursos"><span class="cover cover--img"><img src="assets/img/rec-caminando-excelencia-3.webp" alt="Portada de Caminando a la excelencia, discipulado nivel 3" width="483" height="609" loading="lazy"></span><span class="res__type">Discipulado, nivel 3</span><span class="res__name">Caminando a la excelencia 3</span></a></li>
-        <li data-cat="discipulado"><a href="#recursos"><span class="cover cover--img"><img src="assets/img/rec-manual-consolidacion.webp" alt="Portada del Manual de consolidación" width="483" height="609" loading="lazy"></span><span class="res__type">Consolidación, adultos</span><span class="res__name">Manual de consolidación</span></a></li>
-        <li data-cat="discipulado"><a href="#recursos"><span class="cover cover--sun"><b>Consolidación digital Kids</b><i>Para niños</i></span><span class="res__type">Libro digital</span><span class="res__name">Consolidación digital Kids</span></a></li>
-        <li data-cat="comunicaciones"><a href="#recursos"><span class="cover cover--charcoal"><b>Manual de comunicaciones</b><i>Identidad y redes</i></span><span class="res__type">Manual, PDF</span><span class="res__name">Manual de comunicaciones</span></a></li>
-        <li data-cat="comunicaciones"><a href="#recursos"><span class="cover cover--leaf"><b>Videos</b><i>Áreas de comunicaciones</i></span><span class="res__type">Video</span><span class="res__name">Videos para comunicaciones</span></a></li>
-        <li data-cat="comunicaciones"><a href="#recursos"><span class="cover cover--logo"><img src="assets/img/favicon.png" alt="" width="192" height="192" loading="lazy"><i>Logos nacionales</i></span><span class="res__type">Archivos, ZIP</span><span class="res__name">Logos nacionales</span></a></li>
+        <li data-cat="libros"><a href="discipulado/index.html"><span class="cover cover--green"><b>La llama que nunca se apaga</b><i>Tomo 1</i></span><span class="res__type">Libro, PDF</span><span class="res__name">La llama que nunca se apaga 1</span></a></li>
+        <li data-cat="libros"><a href="discipulado/index.html"><span class="cover cover--deep"><b>La llama que nunca se apaga</b><i>Tomo 2</i></span><span class="res__type">Libro, PDF</span><span class="res__name">La llama que nunca se apaga 2</span></a></li>
+        <li data-cat="libros"><a href="discipulado/index.html"><span class="cover cover--paper"><b>Libros de legado</b><i>Colección</i></span><span class="res__type">Libros, PDF</span><span class="res__name">Libros de legado</span></a></li>
+        <li data-cat="manuales"><a href="manuales/index.html"><span class="cover cover--img"><img src="assets/img/rec-manual-alabanza.webp" alt="Portada del Manual de alabanza" width="483" height="609" loading="lazy"></span><span class="res__type">Manual, PDF</span><span class="res__name">Manual de alabanza</span></a></li>
+        <li data-cat="manuales"><a href="manuales/index.html"><span class="cover cover--img"><img src="assets/img/rec-manual-servidores.webp" alt="Portada del Manual de servidores" width="483" height="609" loading="lazy"></span><span class="res__type">Manual, PDF</span><span class="res__name">Manual de servidores</span></a></li>
+        <li data-cat="manuales"><a href="manuales/index.html"><span class="cover cover--img"><img src="assets/img/rec-curso-prematrimonial.webp" alt="Portada del Curso prematrimonial" width="483" height="609" loading="lazy"></span><span class="res__type">Curso, PDF</span><span class="res__name">Curso prematrimonial</span></a></li>
+        <li data-cat="discipulado"><a href="discipulado/index.html"><span class="cover cover--img"><img src="assets/img/rec-caminando-excelencia-1.webp" alt="Portada de Caminando a la excelencia, discipulado nivel 1" width="483" height="609" loading="lazy"></span><span class="res__type">Discipulado, nivel 1</span><span class="res__name">Caminando a la excelencia 1</span></a></li>
+        <li data-cat="discipulado"><a href="discipulado/index.html"><span class="cover cover--img"><img src="assets/img/rec-caminando-excelencia-2.webp" alt="Portada de Caminando a la excelencia, discipulado nivel 2" width="483" height="609" loading="lazy"></span><span class="res__type">Discipulado, nivel 2</span><span class="res__name">Caminando a la excelencia 2</span></a></li>
+        <li data-cat="discipulado"><a href="discipulado/index.html"><span class="cover cover--img"><img src="assets/img/rec-caminando-excelencia-3.webp" alt="Portada de Caminando a la excelencia, discipulado nivel 3" width="483" height="609" loading="lazy"></span><span class="res__type">Discipulado, nivel 3</span><span class="res__name">Caminando a la excelencia 3</span></a></li>
+        <li data-cat="discipulado"><a href="discipulado/index.html"><span class="cover cover--img"><img src="assets/img/rec-manual-consolidacion.webp" alt="Portada del Manual de consolidación" width="483" height="609" loading="lazy"></span><span class="res__type">Consolidación, adultos</span><span class="res__name">Manual de consolidación</span></a></li>
+        <li data-cat="discipulado"><a href="discipulado/index.html"><span class="cover cover--sun"><b>Consolidación digital Kids</b><i>Para niños</i></span><span class="res__type">Libro digital</span><span class="res__name">Consolidación digital Kids</span></a></li>
+        <li data-cat="comunicaciones"><a href="comunicaciones/index.html"><span class="cover cover--charcoal"><b>Manual de comunicaciones</b><i>Identidad y redes</i></span><span class="res__type">Manual, PDF</span><span class="res__name">Manual de comunicaciones</span></a></li>
+        <li data-cat="comunicaciones"><a href="comunicaciones/index.html"><span class="cover cover--leaf"><b>Videos</b><i>Áreas de comunicaciones</i></span><span class="res__type">Video</span><span class="res__name">Videos para comunicaciones</span></a></li>
+        <li data-cat="comunicaciones"><a href="comunicaciones/index.html"><span class="cover cover--logo"><img src="assets/img/favicon.png" alt="" width="192" height="192" loading="lazy"><i>Logos nacionales</i></span><span class="res__type">Archivos, ZIP</span><span class="res__name">Logos nacionales</span></a></li>
       </ul>
-      <p class="note-sample">Las portadas de discipulado y consolidación son las reales; las demás son provisionales hasta recibir el material.</p>
+      <p class="note-sample">Las portadas con imagen son las reales; las de color son provisionales hasta recibir el material.</p>
     </div>
   </section>
 
+
 </main>
 
-<!-- Elementor: Theme Builder > Footer. Contenedor fondo #214A0F: Site Logo (versión blanca) + Text + Social Icons |
-     Nav Menu | Icon List de contacto. Fila legal con Text Editor. -->
+<!-- Elementor: Theme Builder > Footer. Contenedor fondo #214A0F: Site Logo (versión blanca) + Text + Social Icons | 2 Nav Menu | Icon List de contacto. -->
 <footer class="footer">
   <div class="wrap footer__in">
     <div class="footer__brand">
       <img src="assets/img/logo-iumec-blanco.webp" alt="IUMEC, Iglesia Unión Misionera Evangélica Colombiana" width="621" height="210" loading="lazy">
       <p>Una llama encendida en 1908 que sigue llegando a donde aún no hay presencia del evangelio.</p>
-      <ul class="social social--light" aria-label="Redes de la IUMEC">
-        <li><a href="https://www.facebook.com/iumec.oficial" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v6h4v-6h3l1-4h-4V8.6c0-.4.3-.6.6-.6Z"/></svg></a></li>
-        <li><a href="https://www.instagram.com/iumec.oficial" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6"/></svg></a></li>
-        <li><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5"/><path d="m10.5 9.5 4 2.5-4 2.5v-5Z"/></svg></a></li>
-        <li><a href="https://wa.me/573206779659" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5 5.6 16A8 8 0 1 1 8.4 18.6l-3.9.9Z"/><path d="M9.3 8.6c.2-.4.5-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.4c.1.2 0 .4-.1.6l-.4.5c.5 1 1.3 1.8 2.3 2.3l.5-.5c.2-.1.4-.2.6-.1l1.4.6c.3.1.4.3.4.5v.5c0 .3-.1.6-.4.8-.5.3-1.3.5-2.4 0a8 8 0 0 1-4-4c-.5-1.1-.4-1.9-.2-2.6Z"/></svg></a></li>
-      </ul>
+      <ul class="social social--light" aria-label="Redes de la IUMEC"><li><a href="https://www.facebook.com/iumec.oficial" target="_blank" rel="noopener" aria-label="Facebook de la IUMEC"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v6h4v-6h3l1-4h-4V8.6c0-.4.3-.6.6-.6Z"/></svg></a></li><li><a href="https://www.instagram.com/iumec.oficial" target="_blank" rel="noopener" aria-label="Instagram de la IUMEC"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6"/></svg></a></li><li><a href="#" aria-label="YouTube de la IUMEC"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5"/><path d="m10.5 9.5 4 2.5-4 2.5v-5Z"/></svg></a></li><li><a href="https://wa.me/573206779659" target="_blank" rel="noopener" aria-label="WhatsApp de la IUMEC"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5 5.6 16A8 8 0 1 1 8.4 18.6l-3.9.9Z"/><path d="M9.3 8.6c.2-.4.5-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.4c.1.2 0 .4-.1.6l-.4.5c.5 1 1.3 1.8 2.3 2.3l.5-.5c.2-.1.4-.2.6-.1l1.4.6c.3.1.4.3.4.5v.5c0 .3-.1.6-.4.8-.5.3-1.3.5-2.4 0a8 8 0 0 1-4-4c-.5-1.1-.4-1.9-.2-2.6Z"/></svg></a></li></ul>
     </div>
-    <nav class="footer__col" aria-label="Pie de página">
+    <nav class="footer__col" aria-label="La IUMEC">
       <h2>La IUMEC</h2>
       <ul>
-        <li><a href="#nosotros">Quiénes somos</a></li>
-        <li><a href="#historia">Historia</a></li>
-        <li><a href="#instituto">Instituto IBMM</a></li>
-        <li><a href="#ministerios">Ministerios</a></li>
-        <li><a href="#distritos">Distritos e iglesias</a></li>
+        <li><a href="nosotros/index.html">Quiénes somos</a></li>
+        <li><a href="historia/index.html">Historia</a></li>
+        <li><a href="cuerpo-directivo/index.html">Cuerpo directivo</a></li>
+        <li><a href="instituto/index.html">Instituto IBMM</a></li>
+        <li><a href="ministerios/index.html">Ministerios</a></li>
+        <li><a href="distritos/index.html">Distritos e iglesias</a></li>
       </ul>
     </nav>
     <nav class="footer__col" aria-label="Participa">
       <h2>Participa</h2>
       <ul>
-        <li><a href="#misiones">Misiones</a></li>
-        <li><a href="#donar">Donaciones</a></li>
-        <li><a href="#campamento">Campamento Ebenezer</a></li>
-        <li><a href="#recursos">Recursos</a></li>
-        <li><a href="#blog">Blog</a></li>
+        <li><a href="misiones/index.html">Misiones</a></li>
+        <li><a href="movilizaciones/index.html">Movilizaciones</a></li>
+        <li><a href="donar/index.html">Donaciones</a></li>
+        <li><a href="campamento/index.html">Campamento Ebenezer</a></li>
+        <li><a href="recursos/index.html">Recursos</a></li>
+        <li><a href="blog/index.html">Blog</a></li>
       </ul>
     </nav>
     <div class="footer__col">
@@ -642,6 +610,7 @@
         <a href="tel:+576025580201">(602) 558 0201</a>
       </address>
       <p class="footer__hours">Lunes a viernes, 9:00 a. m. a 5:00 p. m.</p>
+      <p class="footer__hours"><a href="contacto/index.html">Ir a contacto</a></p>
     </div>
   </div>
   <div class="wrap footer__legal">
@@ -652,9 +621,7 @@
 </footer>
 
 <!-- Elementor: Floating Buttons (nativo) con WhatsApp de la sede -->
-<a class="wa-float" href="https://wa.me/573206779659" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a la sede IUMEC">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5 5.6 16A8 8 0 1 1 8.4 18.6l-3.9.9Z"/><path d="M9.3 8.6c.2-.4.5-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.4c.1.2 0 .4-.1.6l-.4.5c.5 1 1.3 1.8 2.3 2.3l.5-.5c.2-.1.4-.2.6-.1l1.4.6c.3.1.4.3.4.5v.5c0 .3-.1.6-.4.8-.5.3-1.3.5-2.4 0a8 8 0 0 1-4-4c-.5-1.1-.4-1.9-.2-2.6Z"/></svg>
-</a>
+<a class="wa-float" href="https://wa.me/573206779659" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a la sede IUMEC"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5 5.6 16A8 8 0 1 1 8.4 18.6l-3.9.9Z"/><path d="M9.3 8.6c.2-.4.5-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.4c.1.2 0 .4-.1.6l-.4.5c.5 1 1.3 1.8 2.3 2.3l.5-.5c.2-.1.4-.2.6-.1l1.4.6c.3.1.4.3.4.5v.5c0 .3-.1.6-.4.8-.5.3-1.3.5-2.4 0a8 8 0 0 1-4-4c-.5-1.1-.4-1.9-.2-2.6Z"/></svg></a>
 
 <script src="assets/js/main.js" defer></script>
 </body>
