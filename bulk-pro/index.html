@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Alojada en el repo de demos: quitar esta línea cuando la landing pase a su dominio definitivo -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>BULK PRO: la app para tu entrenamiento periodizado | Beta privada</title>
+  <meta name="description" content="Planifica, registra y mide tu entrenamiento de culturismo natural desde el celular. Inscríbete gratis como tester de la beta de BULK PRO.">
+  <meta name="theme-color" content="#0E1113">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_LA">
+  <meta property="og:site_name" content="BULK PRO">
+  <meta property="og:title" content="BULK PRO: la app para tu entrenamiento periodizado | Beta privada">
+  <meta property="og:description" content="Solo 20 plazas de tester. Gratis. La beta empieza el 1 de enero de 2027.">
+  <meta property="og:url" content="https://oskar55.github.io/propuestas/bulk-pro/">
+  <meta property="og:image" content="https://oskar55.github.io/propuestas/bulk-pro/assets/img/og-bulk-pro.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BULK PRO: la app para tu entrenamiento periodizado | Beta privada">
+  <meta name="twitter:description" content="Solo 20 plazas de tester. Gratis. La beta empieza el 1 de enero de 2027.">
+  <meta name="twitter:image" content="https://oskar55.github.io/propuestas/bulk-pro/assets/img/og-bulk-pro.png">
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<!--
+  CONFIGURACIÓN (todo se rellena aquí, en el <body>):
+  data-analytics-id → ID de GA4 (G-XXXXXXX) o del Meta Pixel (solo números). Vacío = los eventos se guardan en dataLayer sin enviarse.
+  La URL del Google Form y los entry.ID van en el iframe de la sección #inscripcion.
+-->
+<body data-analytics-id="">
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></symbol>
+  <symbol id="i-table" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M12 3v18"/><path d="M3 9h18"/><path d="M3 15h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-food" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+  <symbol id="i-wifioff" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/><path d="M5 12.86a10 10 0 0 1 5.17-2.69"/><path d="M19 12.86a10 10 0 0 0-2-1.52"/><path d="M2 8.82a15 15 0 0 1 4.18-2.64"/><path d="M22 8.82a15 15 0 0 0-11.29-3.76"/><path d="m2 2 20 20"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-clipboard" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></symbol>
+  <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11"/><path d="m21 21-1-1"/><path d="m3 3 1 1"/><path d="m18 22 4-4"/><path d="m2 6 4-4"/><path d="m3 10 7-7"/><path d="m14 21 7-7"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></symbol>
+</svg>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- 5.0 Barra superior -->
+<header class="topbar">
+  <div class="wrap topbar__in">
+    <a class="logo" href="#top" aria-label="BULK PRO, inicio">
+      <!-- [LOGO_URL]: si hay logo, sustituir este texto por <img src="assets/img/logo.webp" alt="BULK PRO"> -->
+      <span class="logo__bulk">BULK</span><span class="logo__pro">PRO</span>
+    </a>
+    <a class="btn btn--sm" href="#inscripcion" data-cta="barra-superior">Quiero ser tester</a>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- 5.1 Hero -->
+  <section class="hero" id="top" aria-labelledby="hero-titulo">
+    <div class="wrap hero__in">
+      <div class="hero__copy">
+        <p class="tag">Lanzamiento · Beta privada</p>
+        <h1 id="hero-titulo" class="hero__title">El problema no es tu rutina. <span class="hero__title-b">Es dónde la llevas.</span></h1>
+        <p class="hero__sub">Cada serie que no registras bien es progreso que no puedes medir. BULK PRO convierte tu entrenamiento periodizado en un sistema que trabaja por ti, en el gimnasio y entre series.</p>
+        <div class="hero__cta">
+          <a class="btn btn--lg btn--shine" href="#inscripcion" data-cta="hero">Quiero ser tester gratis</a>
+          <p class="micro">Solo 20 plazas · Sin costo · Empieza el 1 de enero · Android (iPhone en lista de espera)</p>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <!-- Pantalla de sesión en curso. Cuando exista la captura real (assets/img/capturas/sesion_en_curso.webp),
+             sustituir el bloque .app por <img src="assets/img/capturas/sesion_en_curso.webp" alt="..."> -->
+        <div class="phone phone--hero" role="img" aria-label="Pantalla de BULK PRO con la sesión en curso: press de banca, serie 3 de 4, 82 kg calculados y el temporizador de pausa en marcha">
+          <div class="phone__screen">
+            <div class="app" aria-hidden="true">
+              <div class="app__status"><span>9:41</span><span class="app__island"></span><span>●●● 87%</span></div>
+              <div class="app__head">
+                <p class="app__crumb">Mesociclo 2 · Semana 3</p>
+                <p class="app__session">Sesión B · Torso</p>
+              </div>
+              <div class="app__exercise">
+                <div class="app__ex-top">
+                  <p class="app__ex-name">Press de banca</p>
+                  <p class="app__ex-set">Serie 3 de 4</p>
+                </div>
+                <p class="app__target">6 reps · 77,5 % 1RM · tempo 3-1-1</p>
+                <div class="app__load">
+                  <p class="app__kg"><span class="num">82</span><small>kg</small></p>
+                  <p class="app__calc">1RM 106 kg × 77,5 %<br>redondeado al kilo</p>
+                </div>
+              </div>
+              <div class="app__rest">
+                <svg class="ring" viewBox="0 0 120 120">
+                  <circle class="ring__track" cx="60" cy="60" r="52"/>
+                  <circle class="ring__bar" cx="60" cy="60" r="52"/>
+                </svg>
+                <div class="ring__label">
+                  <p class="ring__time num" data-hero-timer>01:30</p>
+                  <p class="ring__cap">Pausa</p>
+                </div>
+              </div>
+              <ol class="app__sets">
+                <li class="is-done"><span>1</span><span class="num">82 kg × 6</span><svg class="ico"><use href="#i-check"/></svg></li>
+                <li class="is-done"><span>2</span><span class="num">82 kg × 6</span><svg class="ico"><use href="#i-check"/></svg></li>
+                <li class="is-now"><span>3</span><span class="num">82 kg × 6</span><span class="app__dot"></span></li>
+                <li><span>4</span><span class="num">82 kg × 6</span><span></span></li>
+              </ol>
+              <p class="app__next"><span>Siguiente</span><b>Remo con barra · 4 × 8</b></p>
+              <div class="app__btn">Registrar serie</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5.2 El problema -->
+  <section class="sec sec--problem" aria-labelledby="problema-titulo">
+    <div class="wrap">
+      <h2 id="problema-titulo" class="h2 reveal">Lo que tu sistema actual te está costando (y no lo ves)</h2>
+      <div class="pains">
+        <article class="pain reveal">
+          <svg class="ico ico--pain"><use href="#i-history"/></svg>
+          <h3>No sabes si estás progresando.</h3>
+          <p>Sin historial claro, cada mesociclo empieza de cero en tu cabeza.</p>
+        </article>
+        <article class="pain reveal">
+          <svg class="ico ico--pain"><use href="#i-timer"/></svg>
+          <h3>Tus pausas mienten.</h3>
+          <p>Las cuentas «a ojo» y se alargan o se acortan, y el estímulo cambia.</p>
+        </article>
+        <article class="pain reveal">
+          <svg class="ico ico--pain"><use href="#i-calc"/></svg>
+          <h3>Calculas cargas sudando.</h3>
+          <p>El 77,5 % de tu 1RM, con el celular en una mano y la barra esperando.</p>
+        </article>
+        <article class="pain reveal">
+          <svg class="ico ico--pain"><use href="#i-table"/></svg>
+          <h3>Tu Excel no cabe en tu celular.</h3>
+          <p>Hacer zoom, buscar la celda y perder la concentración entre series.</p>
+        </article>
+      </div>
+      <p class="bridge reveal">Meses de esfuerzo real… medidos con herramientas que no fueron hechas para entrenar.</p>
+    </div>
+  </section>
+
+  <!-- 5.3 El costo real -->
+  <section class="sec sec--cost" aria-labelledby="costo-titulo">
+    <div class="wrap cost">
+      <div class="cost__figures reveal" aria-hidden="true">
+        <p class="cost__fig"><span class="num">150+</span> sesiones al año</p>
+        <p class="cost__fig cost__fig--zero"><span class="num">0</span> datos útiles</p>
+      </div>
+      <div class="cost__text reveal">
+        <h2 id="costo-titulo" class="h2">Estás entrenando a ciegas</h2>
+        <p class="lead">Un año de entrenamiento son más de 150 sesiones. Si no puedes responder en 5 segundos cuál es tu maximal actual en sentadilla o cómo evolucionó tu press en el último mesociclo, estás entrenando a ciegas.</p>
+        <p class="cost__ask">¿Cuánto levantaste en sentadilla hace 3 meses?</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5.4 La solución -->
+  <section class="sec sec--idea" aria-labelledby="idea-titulo">
+    <div class="wrap idea reveal">
+      <h2 id="idea-titulo" class="h2 h2--xl">Los atletas que progresan año tras año no recuerdan: miden.</h2>
+      <p class="lead">Un entrenamiento periodizado necesita un sistema periodizado: un plan que sepa en qué semana estás, qué carga toca, cuánto descansar y qué hiciste la última vez.</p>
+      <p class="idea__turn">Por eso creamos BULK PRO. La hicimos atletas que entrenan con método, para atletas que entrenan con método.</p>
+    </div>
+  </section>
+
+  <!-- 5.5 Así lo resuelve -->
+  <section class="sec sec--solve" aria-labelledby="solve-titulo">
+    <div class="wrap">
+      <h2 id="solve-titulo" class="h2 reveal">Tu método. Tu plan. En tu bolsillo.</h2>
+
+      <div class="vs reveal">
+        <div class="vs__col vs__col--sheet">
+          <h3 class="vs__title"><svg class="ico"><use href="#i-table"/></svg>Tu Excel hoy</h3>
+          <div class="sheet" role="list">
+            <div class="sheet__head" aria-hidden="true"><span></span><span>A</span></div>
+            <div class="sheet__row" role="listitem"><span class="sheet__n" aria-hidden="true">1</span><span>Buscar la celda del día</span></div>
+            <div class="sheet__row" role="listitem"><span class="sheet__n" aria-hidden="true">2</span><span>Calcular el % de tu 1RM</span></div>
+            <div class="sheet__row" role="listitem"><span class="sheet__n" aria-hidden="true">3</span><span>Contar la pausa con el reloj</span></div>
+            <div class="sheet__row" role="listitem"><span class="sheet__n" aria-hidden="true">4</span><span>Historial disperso</span></div>
+            <div class="sheet__row" role="listitem"><span class="sheet__n" aria-hidden="true">5</span><span>Sin señal, sin planilla</span></div>
+          </div>
+        </div>
+        <div class="vs__col vs__col--app">
+          <h3 class="vs__title"><svg class="ico"><use href="#i-dumbbell"/></svg>Con BULK PRO</h3>
+          <ul class="wins">
+            <li><svg class="ico"><use href="#i-check"/></svg>Abres la app y ya está la sesión de hoy</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Los kg ya vienen calculados</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>El temporizador arranca solo y te avisa</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Gráficos de tu progreso por ejercicio</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Funciona sin conexión</li>
+          </ul>
+        </div>
+      </div>
+
+      <ol class="pillars">
+        <li class="pillar reveal">
+          <div class="phone phone--sm" data-captura="plan_mesociclo">
+            <div class="phone__screen">
+              <div class="shot-pending"><svg class="ico"><use href="#i-image"/></svg><span>CAPTURA:<br>plan_mesociclo.png</span></div>
+            </div>
+          </div>
+          <div class="pillar__text">
+            <p class="pillar__step"><span class="num">1</span> Planifica</p>
+            <p>Macrociclos, mesociclos y semanas, desde plantillas listas por nivel o desde cero.</p>
+          </div>
+        </li>
+        <li class="pillar reveal">
+          <div class="phone phone--sm" data-captura="registro_serie">
+            <div class="phone__screen">
+              <div class="shot-pending"><svg class="ico"><use href="#i-image"/></svg><span>CAPTURA:<br>registro_serie.png</span></div>
+            </div>
+          </div>
+          <div class="pillar__text">
+            <p class="pillar__step"><span class="num">2</span> Entrena</p>
+            <p>Registro en segundos entre series, temporizadores inteligentes y técnicas avanzadas: drop set, rest-pause, clusters, superseries.</p>
+          </div>
+        </li>
+        <li class="pillar reveal">
+          <div class="phone phone--sm" data-captura="progreso_graficos">
+            <div class="phone__screen">
+              <div class="shot-pending"><svg class="ico"><use href="#i-image"/></svg><span>CAPTURA:<br>progreso_graficos.png</span></div>
+            </div>
+          </div>
+          <div class="pillar__text">
+            <p class="pillar__step"><span class="num">3</span> Progresa</p>
+            <p>Maximales, gráficos, calendario y diario del mesociclo: sueño, agujetas, agua, pasos, peso y % de grasa.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="cta-row reveal">
+        <a class="btn btn--lg btn--shine" href="#inscripcion" data-cta="solucion">Quiero probarla antes que nadie</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5.6 Funciones -->
+  <section class="sec sec--features" aria-labelledby="funciones-titulo">
+    <div class="wrap">
+      <h2 id="funciones-titulo" class="h2 reveal">Todo lo que necesitas entre series, y nada más</h2>
+      <ul class="features">
+        <li class="feat reveal"><svg class="ico"><use href="#i-calc"/></svg><h3>Carga calculada</h3><p>Tu maximal por el % de la serie, redondeado al kilo.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-timer"/></svg><h3>Temporizadores especializados</h3><p>Pausas por ejercicio y semana, clusters y rest-pause. El aviso baja la música en vez de cortarla.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-layers"/></svg><h3>Técnicas avanzadas</h3><p>Drop sets con cada descarga anotada, stripping, isometrías, series por tiempo y más.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-trophy"/></svg><h3>Maximales con ramping</h3><p>Un test fallido nunca te baja el maximal vigente.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-chart"/></svg><h3>Gráficos de progreso</h3><p>Evolución por ejercicio, 1RM estimado, volumen y calendario de sesiones.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-swap"/></svg><h3>«Cambiar solo hoy»</h3><p>¿Máquina ocupada? Cambias el ejercicio de hoy sin romper el plan.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-book"/></svg><h3>Ficha de cada ejercicio</h3><p>Imagen, nota técnica y 3 alternativas por ejercicio.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-food"/></svg><h3>Nutrición ON/OFF</h3><p>Macros sobre masa magra, kcal de entreno y descanso, y una tabla de más de 220 alimentos.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-pulse"/></svg><h3>BULK / CUT y potencial genético</h3><p>Proyección semanal, FFMI, peso máximo alcanzable, medidas ideales y niveles de fuerza.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-wifioff"/></svg><h3>Sin conexión</h3><p>Registras la sesión aunque el gimnasio no tenga señal. En tema oscuro, con tu color de acento.</p></li>
+      </ul>
+      <div class="cta-row reveal">
+        <a class="btn btn--lg btn--shine" href="#inscripcion" data-cta="funciones">Reservar mi plaza</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5.7 Para coaches -->
+  <section class="sec sec--coach" aria-labelledby="coach-titulo">
+    <div class="wrap coach reveal">
+      <svg class="ico coach__ico"><use href="#i-users"/></svg>
+      <div class="coach__text">
+        <h2 id="coach-titulo" class="h3">¿Entrenas a otros?</h2>
+        <p>Con el modo coach ves el plan y el progreso real de cada atleta, sin perseguir planillas por WhatsApp.</p>
+      </div>
+      <a class="btn btn--ghost" href="#inscripcion" data-cta="coach" data-coach>Inscribirme como coach</a>
+    </div>
+  </section>
+
+  <!-- 5.8 Qué significa ser tester -->
+  <section class="sec sec--offer" aria-labelledby="oferta-titulo">
+    <div class="wrap offer">
+      <div class="offer__main reveal">
+        <h2 id="oferta-titulo" class="h2">Buscamos solo 20 atletas para la beta privada</h2>
+        <ul class="perks">
+          <li><svg class="ico"><use href="#i-check"/></svg><span>Acceso a BULK PRO <strong>antes del lanzamiento público</strong>.</span></li>
+          <li><svg class="ico"><use href="#i-check"/></svg><span><strong>Sin costo</strong> durante toda la beta.</span></li>
+          <li><svg class="ico"><use href="#i-check"/></svg><span>Tu opinión <strong>decide</strong> las próximas funciones, con canal directo con el equipo.</span></li>
+          <li><svg class="ico"><use href="#i-check"/></svg><span>Reconocimiento como <strong>tester fundador</strong>.</span></li>
+          <!-- [BENEFICIO_EXTRA_TESTERS]: añadir aquí un <li> solo si existe un beneficio adicional real -->
+        </ul>
+        <div class="ask">
+          <h3>Lo que te pedimos a cambio</h3>
+          <!-- [DURACION_BETA]: cuando esté definida, cambiar «durante la beta» por la duración (p. ej. «durante 4 semanas») -->
+          <p>Usar la app en tus entrenamientos reales durante la beta y contarnos qué mejorarías.</p>
+        </div>
+      </div>
+      <div class="offer__date reveal">
+        <p class="offer__when">La beta empieza el <strong>1 de enero de 2027</strong></p>
+        <div class="countdown" data-countdown="2027-01-01T00:00:00-05:00" aria-live="off">
+          <div class="countdown__grid" role="timer" aria-label="Tiempo restante para el inicio de la beta">
+            <div class="cd"><span class="num" data-cd="d">--</span><small>días</small></div>
+            <div class="cd"><span class="num" data-cd="h">--</span><small>horas</small></div>
+            <div class="cd"><span class="num" data-cd="m">--</span><small>min</small></div>
+            <div class="cd"><span class="num" data-cd="s">--</span><small>seg</small></div>
+          </div>
+          <p class="countdown__done" hidden>La beta ya empezó. Quedan plazas mientras el formulario siga abierto.</p>
+        </div>
+        <p class="micro">Hora de Colombia (UTC−5)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5.9 Formulario: Google Form embebido -->
+  <section class="sec sec--form" id="inscripcion" aria-labelledby="form-titulo">
+    <div class="wrap form-wrap">
+      <h2 id="form-titulo" class="h2">Reserva tu plaza de tester fundador</h2>
+      <ul class="form-points">
+        <li><svg class="ico"><use href="#i-timer"/></svg>2 minutos</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Gratis, sin tarjeta</li>
+        <li><svg class="ico"><use href="#i-users"/></svg>Solo 20 plazas</li>
+      </ul>
+
+      <div class="form-card">
+        <!-- PEGAR AQUÍ LA URL DEL GOOGLE FORM -->
+        <!-- data-form-url: la URL de Google Forms (…/viewform). La página añade ?embedded=true sola.
+             data-entry-origen: número de entry de la pregunta «Origen» (opcional, precarga utm_source).
+             data-entry-nivel: número de entry de «Tu nivel» (opcional, para el botón de coaches). -->
+        <iframe class="gform"
+                data-form-url=""
+                data-entry-origen=""
+                data-entry-nivel=""
+                width="100%" frameborder="0" marginheight="0" marginwidth="0" loading="lazy"
+                title="Formulario de inscripción de testers de BULK PRO" hidden></iframe>
+        <div class="form-pending" role="status">
+          <svg class="ico"><use href="#i-clipboard"/></svg>
+          <p><strong>Formulario: pendiente de enlazar</strong></p>
+          <p>Aquí aparecerá el formulario de inscripción.</p>
+        </div>
+      </div>
+
+      <p class="micro form-note">Tus datos solo se usan para la beta. No los vendemos ni los compartimos.</p>
+      <p class="form-fallback" hidden>
+        <a href="#" target="_blank" rel="noopener" data-form-fallback>¿No ves el formulario? Ábrelo aquí<svg class="ico"><use href="#i-external"/></svg></a>
+      </p>
+    </div>
+  </section>
+
+  <!-- 5.10 Preguntas frecuentes -->
+  <section class="sec sec--faq" aria-labelledby="faq-titulo">
+    <div class="wrap faq">
+      <h2 id="faq-titulo" class="h2 reveal">Preguntas frecuentes</h2>
+      <div class="faq__list reveal">
+        <details><summary>¿Cuánto cuesta?<svg class="ico"><use href="#i-chevron"/></svg></summary><p>Nada. La beta es gratuita.</p></details>
+        <details><summary>¿Necesito saber de periodización?<svg class="ico"><use href="#i-chevron"/></svg></summary><p>No. Hay plantillas listas por nivel y una guía dentro de la app.</p></details>
+        <details><summary>¿Funciona en iPhone?<svg class="ico"><use href="#i-chevron"/></svg></summary><p>La beta empieza en Android. Si tienes iPhone, inscríbete y quedarás en la lista de espera de iOS.</p></details>
+        <details><summary>¿Funciona sin internet?<svg class="ico"><use href="#i-chevron"/></svg></summary><p>Sí, el registro de la sesión funciona sin conexión.</p></details>
+        <details><summary>¿Qué hacen con mis datos?<svg class="ico"><use href="#i-chevron"/></svg></summary><p>Solo los usamos para la beta. No los vendemos ni los compartimos.</p></details>
+        <details><summary>¿Puedo usar mi propia rutina?<svg class="ico"><use href="#i-chevron"/></svg></summary><p>Sí: puedes crear tus mesociclos desde cero.</p></details>
+        <details><summary>¿Sirve para coaches?<svg class="ico"><use href="#i-chevron"/></svg></summary><p>Sí, hay un modo coach para seguir el plan y el progreso de tus atletas.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5.11 Cierre -->
+  <section class="sec sec--close" aria-labelledby="cierre-titulo">
+    <div class="wrap close reveal">
+      <h2 id="cierre-titulo" class="h2 h2--xl">Dentro de un año vas a querer saber exactamente cuánto progresaste.</h2>
+      <p class="lead">Empieza a medirlo bien desde la beta.</p>
+      <a class="btn btn--lg btn--shine" href="#inscripcion" data-cta="cierre">Quiero ser tester gratis</a>
+      <p class="micro">Solo 20 plazas. La beta empieza el 1 de enero.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- 5.12 Pie de página -->
+<footer class="footer">
+  <div class="wrap footer__in">
+    <p class="logo logo--footer"><span class="logo__bulk">BULK</span><span class="logo__pro">PRO</span></p>
+    <p>BULK PRO es un desarrollo de <a href="https://cuarsa.com" target="_blank" rel="noopener">CUARSA</a></p>
+    <ul class="footer__links">
+      <!-- [URL_PRIVACIDAD] · [EMAIL_CONTACTO] · [REDES]: sustituir los href="#" cuando estén definidos -->
+      <li><a href="#" data-pendiente>Política de privacidad</a></li>
+      <li><a href="#" data-pendiente>Contacto</a></li>
+    </ul>
+    <p class="micro">© 2026 CUARSA</p>
+  </div>
+</footer>
+
+<!-- 5.13 Barra fija de CTA en el celular -->
+<div class="mbar" aria-hidden="true">
+  <a class="btn btn--block" href="#inscripcion" data-cta="barra-movil" tabindex="-1">Quiero ser tester</a>
+</div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
