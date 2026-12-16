@@ -37,6 +37,7 @@
   CONFIGURACIÓN (todo se rellena aquí, en el <body>):
   data-analytics-id → ID de GA4 (G-XXXXXXX) o del Meta Pixel (solo números). Vacío = los eventos se guardan en dataLayer sin enviarse.
   La URL del Google Form y los entry.ID van en el iframe de la sección #inscripcion.
+  Mientras data-form-url esté vacío, todos los CTA (data-wa) abren WhatsApp al +57 316 854 6718 con el mensaje listo.
 -->
 <body data-analytics-id="">
 
@@ -60,6 +61,7 @@
   <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11"/><path d="m21 21-1-1"/><path d="m3 3 1 1"/><path d="m18 22 4-4"/><path d="m2 6 4-4"/><path d="m3 10 7-7"/><path d="m14 21 7-7"/></symbol>
   <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
   <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3.5 20.5 5 16.2A8.5 8.5 0 1 1 8 19.1Z"/><path d="M9 8.6c0 3.3 3.1 6.4 6.4 6.4l1.1-1.6-2-.9-.9.9a4.6 4.6 0 0 1-2.9-2.9l.9-.9-.9-2L9 8.6Z"/></symbol>
   <symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></symbol>
 </svg>
 
@@ -71,7 +73,7 @@
     <a class="logo" href="#top">
       <img src="assets/img/logo-horizontal.webp" width="191" height="48" alt="BULK PRO, inicio">
     </a>
-    <a class="btn btn--sm" href="#inscripcion" data-cta="barra-superior">Quiero ser tester</a>
+    <a class="btn btn--sm" href="https://wa.me/573168546718?text=Quiero%20participar%20como%20Tester%20de%20BULK%20PRO%2C%20mi%20correo%20de%20Gmail%20es%3A%20" target="_blank" rel="noopener" data-wa data-cta="barra-superior">Quiero ser tester</a>
   </div>
 </header>
 
@@ -85,7 +87,7 @@
         <h1 id="hero-titulo" class="hero__title">El problema no es tu rutina. <span class="hero__title-b">Es dónde la llevas.</span></h1>
         <p class="hero__sub">Cada serie que no registras bien es progreso que no puedes medir. BULK PRO convierte tu entrenamiento periodizado en un sistema que trabaja por ti, en el gimnasio y entre series.</p>
         <div class="hero__cta">
-          <a class="btn btn--lg btn--shine" href="#inscripcion" data-cta="hero">Quiero ser tester gratis</a>
+          <a class="btn btn--lg btn--shine" href="https://wa.me/573168546718?text=Quiero%20participar%20como%20Tester%20de%20BULK%20PRO%2C%20mi%20correo%20de%20Gmail%20es%3A%20" target="_blank" rel="noopener" data-wa data-cta="hero">Quiero ser tester gratis</a>
           <p class="micro">Solo 20 plazas · Sin costo · Empieza el 1 de enero · Android (iPhone en lista de espera)</p>
         </div>
       </div>
@@ -225,7 +227,7 @@
       </ol>
 
       <div class="cta-row reveal">
-        <a class="btn btn--lg btn--shine" href="#inscripcion" data-cta="solucion">Quiero probarla antes que nadie</a>
+        <a class="btn btn--lg btn--shine" href="https://wa.me/573168546718?text=Quiero%20participar%20como%20Tester%20de%20BULK%20PRO%2C%20mi%20correo%20de%20Gmail%20es%3A%20" target="_blank" rel="noopener" data-wa data-cta="solucion">Quiero probarla antes que nadie</a>
       </div>
     </div>
   </section>
@@ -269,7 +271,7 @@
         </div>
       </div>
       <div class="cta-row reveal">
-        <a class="btn btn--lg btn--shine" href="#inscripcion" data-cta="funciones">Reservar mi plaza</a>
+        <a class="btn btn--lg btn--shine" href="https://wa.me/573168546718?text=Quiero%20participar%20como%20Tester%20de%20BULK%20PRO%2C%20mi%20correo%20de%20Gmail%20es%3A%20" target="_blank" rel="noopener" data-wa data-cta="funciones">Reservar mi plaza</a>
       </div>
     </div>
   </section>
@@ -282,7 +284,7 @@
         <h2 id="coach-titulo" class="h3">¿Entrenas a otros?</h2>
         <p>Con el modo coach ves el plan y el progreso real de cada atleta, sin perseguir planillas por WhatsApp.</p>
       </div>
-      <a class="btn btn--ghost" href="#inscripcion" data-cta="coach" data-coach>Inscribirme como coach</a>
+      <a class="btn btn--ghost" href="https://wa.me/573168546718?text=Quiero%20participar%20como%20Tester%20de%20BULK%20PRO%2C%20mi%20correo%20de%20Gmail%20es%3A%20" target="_blank" rel="noopener" data-wa data-cta="coach" data-coach>Inscribirme como coach</a>
     </div>
   </section>
 
@@ -325,7 +327,7 @@
     <div class="wrap form-wrap">
       <h2 id="form-titulo" class="h2">Reserva tu plaza de tester fundador</h2>
       <ul class="form-points">
-        <li><svg class="ico"><use href="#i-timer"/></svg>2 minutos</li>
+        <li><svg class="ico"><use href="#i-timer"/></svg>1 minuto</li>
         <li><svg class="ico"><use href="#i-check"/></svg>Gratis, sin tarjeta</li>
         <li><svg class="ico"><use href="#i-users"/></svg>Solo 20 plazas</li>
       </ul>
@@ -341,10 +343,15 @@
                 data-entry-nivel=""
                 width="100%" frameborder="0" marginheight="0" marginwidth="0" loading="lazy"
                 title="Formulario de inscripción de testers de BULK PRO" hidden></iframe>
-        <div class="form-pending" role="status">
-          <svg class="ico"><use href="#i-clipboard"/></svg>
-          <p><strong>Formulario: pendiente de enlazar</strong></p>
-          <p>Aquí aparecerá el formulario de inscripción.</p>
+        <!-- Inscripción por WhatsApp (mientras no haya Google Form). Si se rellena data-form-url, el iframe reemplaza esta tarjeta. -->
+        <div class="form-pending wa-card">
+          <svg class="ico wa-card__ico"><use href="#i-whatsapp"/></svg>
+          <ol class="wa-steps">
+            <li><span class="num">1</span>Toca el botón: se abre WhatsApp con el mensaje listo.</li>
+            <li><span class="num">2</span>Escribe tu correo de Gmail al final y envíalo. Es la cuenta que Google Play necesita para darte acceso a la beta.</li>
+            <li><span class="num">3</span>Antes del 1 de enero te escribimos con el enlace de descarga.</li>
+          </ol>
+          <a class="btn btn--lg btn--shine" href="https://wa.me/573168546718?text=Quiero%20participar%20como%20Tester%20de%20BULK%20PRO%2C%20mi%20correo%20de%20Gmail%20es%3A%20" target="_blank" rel="noopener" data-wa data-cta="inscripcion"><svg class="ico"><use href="#i-whatsapp"/></svg>Reservar mi plaza por WhatsApp</a>
         </div>
       </div>
 
@@ -376,7 +383,7 @@
     <div class="wrap close reveal">
       <h2 id="cierre-titulo" class="h2 h2--xl">Dentro de un año vas a querer saber exactamente cuánto progresaste.</h2>
       <p class="lead">Empieza a medirlo bien desde la beta.</p>
-      <a class="btn btn--lg btn--shine" href="#inscripcion" data-cta="cierre">Quiero ser tester gratis</a>
+      <a class="btn btn--lg btn--shine" href="https://wa.me/573168546718?text=Quiero%20participar%20como%20Tester%20de%20BULK%20PRO%2C%20mi%20correo%20de%20Gmail%20es%3A%20" target="_blank" rel="noopener" data-wa data-cta="cierre">Quiero ser tester gratis</a>
       <p class="micro">Solo 20 plazas. La beta empieza el 1 de enero.</p>
     </div>
   </section>
@@ -399,7 +406,7 @@
 
 <!-- 5.13 Barra fija de CTA en el celular -->
 <div class="mbar" aria-hidden="true">
-  <a class="btn btn--block" href="#inscripcion" data-cta="barra-movil" tabindex="-1">Quiero ser tester</a>
+  <a class="btn btn--block" href="https://wa.me/573168546718?text=Quiero%20participar%20como%20Tester%20de%20BULK%20PRO%2C%20mi%20correo%20de%20Gmail%20es%3A%20" target="_blank" rel="noopener" data-wa data-cta="barra-movil" tabindex="-1">Quiero ser tester</a>
 </div>
 
 <script src="assets/js/main.js" defer></script>

@@ -399,6 +399,17 @@ strong { font-weight: 600; color: var(--tiza); }
 .form-fallback a { display: inline-flex; align-items: center; gap: 6px; color: var(--brasa); font-weight: 600; text-underline-offset: 3px; }
 .form-fallback .ico { width: 16px; height: 16px; }
 
+/* Inscripción por WhatsApp */
+.wa-card { min-height: 0; gap: 24px; padding: 32px 24px; border-style: solid; border-color: transparent; text-align: left; justify-items: center; }
+.wa-card__ico { width: 44px; height: 44px; color: var(--quemado); margin: 0; }
+.wa-steps { display: grid; gap: 14px; max-width: 46ch; color: #3b4349; font-size: 16px; }
+.wa-steps li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; align-items: start; }
+.wa-steps .num {
+  display: inline-grid; place-content: center; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--grafito); color: var(--tiza); font-weight: 700; font-size: 14px;
+}
+.wa-card .btn .ico { width: 22px; height: 22px; margin: 0; color: inherit; stroke-width: 2; }
+
 /* FAQ */
 .sec--faq { background: var(--grafito); padding-top: 0; }
 .faq { max-width: 820px; }

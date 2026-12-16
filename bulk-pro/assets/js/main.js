@@ -79,6 +79,15 @@
     }
   }
 
+  // Con Google Form enlazado, los CTA vuelven a llevar al formulario en vez de a WhatsApp
+  if (formUrl) {
+    $$('[data-wa]').forEach(function (a) {
+      a.href = '#inscripcion';
+      a.removeAttribute('target');
+      a.removeAttribute('rel');
+    });
+  }
+
   if (fallbackLink) {
     fallbackLink.addEventListener('click', function () { track('form_fallback_click'); });
   }
@@ -98,7 +107,6 @@
         iframe.src = buildFormUrl({ embedded: true, coach: true });
         if (fallbackLink) fallbackLink.href = buildFormUrl({ embedded: false, coach: true });
       }
-      // el ancla #inscripcion hace el scroll
     });
   });
 
