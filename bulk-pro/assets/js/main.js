@@ -165,43 +165,9 @@
   }
 
   /* =====================================================
-     Temporizador del mockup (01:30 → 00:00 en bucle)
-     ===================================================== */
-  var timerEl = $('[data-hero-timer]');
-  var ringBar = $('.ring__bar');
-  var REST = 90;
-  var CIRC = 2 * Math.PI * 52;
-
-  function fmt(n) { return (n < 10 ? '0' : '') + n; }
-  function paintTimer(left) {
-    if (timerEl) timerEl.textContent = fmt(Math.floor(left / 60)) + ':' + fmt(left % 60);
-    if (ringBar) ringBar.style.strokeDashoffset = (CIRC * (1 - left / REST)).toFixed(2);
-  }
-
-  if (timerEl) {
-    if (reduceMotion) {
-      paintTimer(72);
-    } else {
-      var left = REST;
-      paintTimer(left);
-      setInterval(function () {
-        left = left <= 0 ? REST : left - 1;
-        if (left === REST && ringBar) {
-          // reinicio sin animar el regreso del anillo
-          ringBar.style.transition = 'none';
-          paintTimer(left);
-          void ringBar.getBoundingClientRect();
-          ringBar.style.transition = '';
-        } else {
-          paintTimer(left);
-        }
-      }, 1000);
-    }
-  }
-
-  /* =====================================================
      Cuenta regresiva al inicio de la beta
      ===================================================== */
+  function fmt(n) { return (n < 10 ? '0' : '') + n; }
   var cd = $('[data-countdown]');
   if (cd) {
     var target = new Date(cd.getAttribute('data-countdown')).getTime();

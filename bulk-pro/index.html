@@ -25,6 +25,7 @@
   <meta name="twitter:image" content="https://oskar55.github.io/propuestas/bulk-pro/assets/img/og-bulk-pro.png">
 
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,9 +68,8 @@
 <!-- 5.0 Barra superior -->
 <header class="topbar">
   <div class="wrap topbar__in">
-    <a class="logo" href="#top" aria-label="BULK PRO, inicio">
-      <!-- [LOGO_URL]: si hay logo, sustituir este texto por <img src="assets/img/logo.webp" alt="BULK PRO"> -->
-      <span class="logo__bulk">BULK</span><span class="logo__pro">PRO</span>
+    <a class="logo" href="#top">
+      <img src="assets/img/logo-horizontal.webp" width="191" height="48" alt="BULK PRO, inicio">
     </a>
     <a class="btn btn--sm" href="#inscripcion" data-cta="barra-superior">Quiero ser tester</a>
   </div>
@@ -91,46 +91,14 @@
       </div>
 
       <div class="hero__visual">
-        <!-- Pantalla de sesión en curso. Cuando exista la captura real (assets/img/capturas/sesion_en_curso.webp),
-             sustituir el bloque .app por <img src="assets/img/capturas/sesion_en_curso.webp" alt="..."> -->
-        <div class="phone phone--hero" role="img" aria-label="Pantalla de BULK PRO con la sesión en curso: press de banca, serie 3 de 4, 82 kg calculados y el temporizador de pausa en marcha">
+        <div class="phone phone--back">
           <div class="phone__screen">
-            <div class="app" aria-hidden="true">
-              <div class="app__status"><span>9:41</span><span class="app__island"></span><span>●●● 87%</span></div>
-              <div class="app__head">
-                <p class="app__crumb">Mesociclo 2 · Semana 3</p>
-                <p class="app__session">Sesión B · Torso</p>
-              </div>
-              <div class="app__exercise">
-                <div class="app__ex-top">
-                  <p class="app__ex-name">Press de banca</p>
-                  <p class="app__ex-set">Serie 3 de 4</p>
-                </div>
-                <p class="app__target">6 reps · 77,5 % 1RM · tempo 3-1-1</p>
-                <div class="app__load">
-                  <p class="app__kg"><span class="num">82</span><small>kg</small></p>
-                  <p class="app__calc">1RM 106 kg × 77,5 %<br>redondeado al kilo</p>
-                </div>
-              </div>
-              <div class="app__rest">
-                <svg class="ring" viewBox="0 0 120 120">
-                  <circle class="ring__track" cx="60" cy="60" r="52"/>
-                  <circle class="ring__bar" cx="60" cy="60" r="52"/>
-                </svg>
-                <div class="ring__label">
-                  <p class="ring__time num" data-hero-timer>01:30</p>
-                  <p class="ring__cap">Pausa</p>
-                </div>
-              </div>
-              <ol class="app__sets">
-                <li class="is-done"><span>1</span><span class="num">82 kg × 6</span><svg class="ico"><use href="#i-check"/></svg></li>
-                <li class="is-done"><span>2</span><span class="num">82 kg × 6</span><svg class="ico"><use href="#i-check"/></svg></li>
-                <li class="is-now"><span>3</span><span class="num">82 kg × 6</span><span class="app__dot"></span></li>
-                <li><span>4</span><span class="num">82 kg × 6</span><span></span></li>
-              </ol>
-              <p class="app__next"><span>Siguiente</span><b>Remo con barra · 4 × 8</b></p>
-              <div class="app__btn">Registrar serie</div>
-            </div>
+            <img src="assets/img/capturas/temporizador.webp" width="576" height="1225" alt="Pantalla de descanso de BULK PRO: cuenta atrás de 2:55 y la siguiente serie, 85 kg por 4">
+          </div>
+        </div>
+        <div class="phone phone--hero">
+          <div class="phone__screen">
+            <img src="assets/img/capturas/sesion-en-curso.webp" width="464" height="1126" fetchpriority="high" alt="Sesión en curso en BULK PRO: sentadilla, 4 series de 4 al 85 % del 1RM, 85 kg calculados, calentamiento sugerido y botón para registrar la serie">
           </div>
         </div>
       </div>
@@ -214,7 +182,7 @@
             <li><svg class="ico"><use href="#i-check"/></svg>Abres la app y ya está la sesión de hoy</li>
             <li><svg class="ico"><use href="#i-check"/></svg>Los kg ya vienen calculados</li>
             <li><svg class="ico"><use href="#i-check"/></svg>El temporizador arranca solo y te avisa</li>
-            <li><svg class="ico"><use href="#i-check"/></svg>Gráficos de tu progreso por ejercicio</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Lo que hiciste frente a lo que pedía el plan, en gráficos</li>
             <li><svg class="ico"><use href="#i-check"/></svg>Funciona sin conexión</li>
           </ul>
         </div>
@@ -222,36 +190,36 @@
 
       <ol class="pillars">
         <li class="pillar reveal">
-          <div class="phone phone--sm" data-captura="plan_mesociclo">
+          <div class="phone phone--sm">
             <div class="phone__screen">
-              <div class="shot-pending"><svg class="ico"><use href="#i-image"/></svg><span>CAPTURA:<br>plan_mesociclo.png</span></div>
+              <img src="assets/img/capturas/hoy.webp" width="510" height="1085" loading="lazy" decoding="async" alt="Pantalla Hoy de BULK PRO: hoy toca la sesión A del mesociclo Fuerza 1, microciclo 3, con el avance del mesociclo en curso">
             </div>
           </div>
           <div class="pillar__text">
             <p class="pillar__step"><span class="num">1</span> Planifica</p>
-            <p>Macrociclos, mesociclos y semanas, desde plantillas listas por nivel o desde cero.</p>
+            <p>Macrociclo, mesociclos y microciclos, desde plantillas listas por nivel o desde cero. Cada día la app te dice qué sesión toca.</p>
           </div>
         </li>
         <li class="pillar reveal">
-          <div class="phone phone--sm" data-captura="registro_serie">
+          <div class="phone phone--sm">
             <div class="phone__screen">
-              <div class="shot-pending"><svg class="ico"><use href="#i-image"/></svg><span>CAPTURA:<br>registro_serie.png</span></div>
+              <img src="assets/img/capturas/test-de-fuerza.webp" width="412" height="877" loading="lazy" decoding="async" alt="Test de fuerza en BULK PRO: cinco aproximaciones en ramping con su RPE y el maximal válido de 60 kg en press banca">
             </div>
           </div>
           <div class="pillar__text">
             <p class="pillar__step"><span class="num">2</span> Entrena</p>
-            <p>Registro en segundos entre series, temporizadores inteligentes y técnicas avanzadas: drop set, rest-pause, clusters, superseries.</p>
+            <p>Registro en segundos entre series, calentamiento sugerido, temporizadores y técnicas avanzadas. Los tests de fuerza validan tu maximal solos.</p>
           </div>
         </li>
         <li class="pillar reveal">
-          <div class="phone phone--sm" data-captura="progreso_graficos">
+          <div class="phone phone--sm">
             <div class="phone__screen">
-              <div class="shot-pending"><svg class="ico"><use href="#i-image"/></svg><span>CAPTURA:<br>progreso_graficos.png</span></div>
+              <img src="assets/img/capturas/progreso-fuerza.webp" width="576" height="1225" loading="lazy" decoding="async" alt="Gráficos de progreso en BULK PRO: kg realizados frente a prescritos y series que alcanzaron el objetivo, por microciclo">
             </div>
           </div>
           <div class="pillar__text">
             <p class="pillar__step"><span class="num">3</span> Progresa</p>
-            <p>Maximales, gráficos, calendario y diario del mesociclo: sueño, agujetas, agua, pasos, peso y % de grasa.</p>
+            <p>Kg realizados frente a prescritos, 1RM estimado, series que llegaron al objetivo y diario de hábitos.</p>
           </div>
         </li>
       </ol>
@@ -267,17 +235,39 @@
     <div class="wrap">
       <h2 id="funciones-titulo" class="h2 reveal">Todo lo que necesitas entre series, y nada más</h2>
       <ul class="features">
-        <li class="feat reveal"><svg class="ico"><use href="#i-calc"/></svg><h3>Carga calculada</h3><p>Tu maximal por el % de la serie, redondeado al kilo.</p></li>
-        <li class="feat reveal"><svg class="ico"><use href="#i-timer"/></svg><h3>Temporizadores especializados</h3><p>Pausas por ejercicio y semana, clusters y rest-pause. El aviso baja la música en vez de cortarla.</p></li>
-        <li class="feat reveal"><svg class="ico"><use href="#i-layers"/></svg><h3>Técnicas avanzadas</h3><p>Drop sets con cada descarga anotada, stripping, isometrías, series por tiempo y más.</p></li>
-        <li class="feat reveal"><svg class="ico"><use href="#i-trophy"/></svg><h3>Maximales con ramping</h3><p>Un test fallido nunca te baja el maximal vigente.</p></li>
-        <li class="feat reveal"><svg class="ico"><use href="#i-chart"/></svg><h3>Gráficos de progreso</h3><p>Evolución por ejercicio, 1RM estimado, volumen y calendario de sesiones.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-calc"/></svg><h3>Carga calculada</h3><p>Tu maximal por el % de la serie, redondeado al kilo, con series de calentamiento sugeridas.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-timer"/></svg><h3>Temporizadores especializados</h3><p>Pausas por ejercicio y microciclo, clusters y rest-pause, con ±30 s. El aviso baja la música en vez de cortarla.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-layers"/></svg><h3>Técnicas avanzadas</h3><p>Drop sets con cada descarga anotada, superseries, stripping, isometrías, series por tiempo y más.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-trophy"/></svg><h3>Tests de fuerza</h3><p>Aproximaciones en ramping con RPE. Un test que no supera tu maximal no cambia nada.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-chart"/></svg><h3>Gráficos de progreso</h3><p>1RM estimado, realizado frente a prescrito, duración de las sesiones, RPE y calidad del entrenamiento.</p></li>
         <li class="feat reveal"><svg class="ico"><use href="#i-swap"/></svg><h3>«Cambiar solo hoy»</h3><p>¿Máquina ocupada? Cambias el ejercicio de hoy sin romper el plan.</p></li>
-        <li class="feat reveal"><svg class="ico"><use href="#i-book"/></svg><h3>Ficha de cada ejercicio</h3><p>Imagen, nota técnica y 3 alternativas por ejercicio.</p></li>
-        <li class="feat reveal"><svg class="ico"><use href="#i-food"/></svg><h3>Nutrición ON/OFF</h3><p>Macros sobre masa magra, kcal de entreno y descanso, y una tabla de más de 220 alimentos.</p></li>
-        <li class="feat reveal"><svg class="ico"><use href="#i-pulse"/></svg><h3>BULK / CUT y potencial genético</h3><p>Proyección semanal, FFMI, peso máximo alcanzable, medidas ideales y niveles de fuerza.</p></li>
-        <li class="feat reveal"><svg class="ico"><use href="#i-wifioff"/></svg><h3>Sin conexión</h3><p>Registras la sesión aunque el gimnasio no tenga señal. En tema oscuro, con tu color de acento.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-book"/></svg><h3>Catálogo de ejercicios</h3><p>Buscador, imagen y nota técnica, alternativas, y puedes crear los tuyos.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-history"/></svg><h3>Diario de hábitos</h3><p>Sueño, condición psicológica, agujetas, agua, pasos, ganas de entrenar, peso y % de grasa.</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-food"/></svg><h3>Herramientas de apoyo</h3><p>Nutrición ON/OFF con más de 220 alimentos, composición corporal BULK / CUT y potencial genético (FFMI).</p></li>
+        <li class="feat reveal"><svg class="ico"><use href="#i-wifioff"/></svg><h3>Sin conexión</h3><p>Registras la sesión aunque el gimnasio no tenga señal.</p></li>
       </ul>
+      <div class="gallery reveal">
+        <h3 class="gallery__title">Capturas reales de la beta</h3>
+        <p class="micro gallery__note">Así se ve hoy en Android. El color de acento lo eliges tú: en estas capturas, azul.</p>
+        <div class="gallery__track">
+          <figure class="shot">
+            <div class="phone phone--xs"><div class="phone__screen"><img src="assets/img/capturas/diario-de-habitos.webp" width="576" height="1225" loading="lazy" decoding="async" alt="Diario de hábitos con % de grasa, peso, sueño, agujetas, agua y ganas de entrenar del día"></div></div>
+            <figcaption>Diario de hábitos</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone phone--xs"><div class="phone__screen"><img src="assets/img/capturas/progreso-cuerpo.webp" width="441" height="938" loading="lazy" decoding="async" alt="Gráficos de peso corporal en ayunas y % de grasa a lo largo del periodo"></div></div>
+            <figcaption>Peso y % de grasa</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone phone--xs"><div class="phone__screen"><img src="assets/img/capturas/logros.webp" width="576" height="1225" loading="lazy" decoding="async" alt="Logros desbloqueados al validar maximales y registrar la primera superserie"></div></div>
+            <figcaption>Logros</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone phone--xs"><div class="phone__screen"><img src="assets/img/capturas/catalogo-ejercicios.webp" width="576" height="1225" loading="lazy" decoding="async" alt="Catálogo de ejercicios con buscador, imagen y número de alternativas de cada uno"></div></div>
+            <figcaption>Catálogo de ejercicios</figcaption>
+          </figure>
+        </div>
+      </div>
       <div class="cta-row reveal">
         <a class="btn btn--lg btn--shine" href="#inscripcion" data-cta="funciones">Reservar mi plaza</a>
       </div>
@@ -371,7 +361,7 @@
       <h2 id="faq-titulo" class="h2 reveal">Preguntas frecuentes</h2>
       <div class="faq__list reveal">
         <details><summary>¿Cuánto cuesta?<svg class="ico"><use href="#i-chevron"/></svg></summary><p>Nada. La beta es gratuita.</p></details>
-        <details><summary>¿Necesito saber de periodización?<svg class="ico"><use href="#i-chevron"/></svg></summary><p>No. Hay plantillas listas por nivel y una guía dentro de la app.</p></details>
+        <details><summary>¿Necesito saber de periodización?<svg class="ico"><use href="#i-chevron"/></svg></summary><p>No. Hay plantillas listas por nivel, una guía («Cómo usar BULK PRO») y ayuda en cada pantalla.</p></details>
         <details><summary>¿Funciona en iPhone?<svg class="ico"><use href="#i-chevron"/></svg></summary><p>La beta empieza en Android. Si tienes iPhone, inscríbete y quedarás en la lista de espera de iOS.</p></details>
         <details><summary>¿Funciona sin internet?<svg class="ico"><use href="#i-chevron"/></svg></summary><p>Sí, el registro de la sesión funciona sin conexión.</p></details>
         <details><summary>¿Qué hacen con mis datos?<svg class="ico"><use href="#i-chevron"/></svg></summary><p>Solo los usamos para la beta. No los vendemos ni los compartimos.</p></details>
@@ -396,7 +386,7 @@
 <!-- 5.12 Pie de página -->
 <footer class="footer">
   <div class="wrap footer__in">
-    <p class="logo logo--footer"><span class="logo__bulk">BULK</span><span class="logo__pro">PRO</span></p>
+    <p class="logo logo--footer"><img src="assets/img/logo-horizontal.webp" width="160" height="40" alt="BULK PRO" loading="lazy"></p>
     <p>BULK PRO es un desarrollo de <a href="https://cuarsa.com" target="_blank" rel="noopener">CUARSA</a></p>
     <ul class="footer__links">
       <!-- [URL_PRIVACIDAD] · [EMAIL_CONTACTO] · [REDES]: sustituir los href="#" cuando estén definidos -->

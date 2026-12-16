@@ -72,7 +72,7 @@ strong { font-weight: 600; color: var(--tiza); }
 .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
 
 /* ---------- Tipografía ---------- */
-.h2, .h3, .hero__title, .bridge, .logo, .pillar__step, .cost__fig, .cd .num {
+.h2, .h3, .hero__title, .bridge, .pillar__step, .cost__fig, .cd .num {
   font-family: var(--f-title);
   font-weight: 800;
   text-transform: uppercase;
@@ -138,8 +138,8 @@ strong { font-weight: 600; color: var(--tiza); }
   border-bottom: 1px solid rgba(52, 60, 67, 0.6);
 }
 .topbar__in { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-.logo { display: inline-flex; gap: 6px; font-size: 26px; text-decoration: none; line-height: 1; }
-.logo__pro { color: var(--naranja); }
+.logo { display: inline-flex; align-items: center; text-decoration: none; }
+.logo img { height: 40px; width: auto; }
 
 /* ---------- Hero ---------- */
 .hero {
@@ -181,84 +181,42 @@ strong { font-weight: 600; color: var(--tiza); }
 /* ---------- Celular ---------- */
 .phone {
   position: relative;
-  width: min(300px, 80vw);
-  aspect-ratio: 9 / 19.5;
-  padding: 9px;
+  width: min(290px, 72vw);
+  padding: 8px;
   background: linear-gradient(160deg, #2a3137, #0a0c0e 60%);
-  border-radius: 46px;
+  border-radius: 42px;
   box-shadow:
     0 0 0 1px var(--hierro),
     0 50px 90px -30px rgba(0, 0, 0, 0.85),
     0 30px 120px -40px rgba(232, 93, 4, 0.35);
 }
+.phone::before { /* isla de la cámara */
+  content: ""; position: absolute; z-index: 2; top: 16px; left: 50%;
+  width: 26%; height: 18px; transform: translateX(-50%);
+  background: #000; border-radius: 99px;
+}
 .phone__screen {
-  height: 100%; overflow: hidden;
-  background: var(--grafito);
-  border-radius: 37px;
+  overflow: hidden;
+  padding-top: 30px;               /* espacio de la barra de estado */
+  background: #101113;             /* fondo de la app */
+  border-radius: 34px;
 }
-.phone--sm { width: min(230px, 56vw); border-radius: 38px; padding: 7px; }
-.phone--sm .phone__screen { border-radius: 31px; }
-.phone img { width: 100%; height: 100%; object-fit: cover; }
+.phone__screen img { width: 100%; height: auto; }
+.phone--sm { width: min(230px, 60vw); border-radius: 36px; padding: 7px; }
+.phone--sm .phone__screen { border-radius: 29px; padding-top: 26px; }
+.phone--sm::before { top: 14px; height: 15px; }
+.phone--xs { width: 100%; border-radius: 30px; padding: 6px; box-shadow: 0 0 0 1px var(--hierro), 0 30px 60px -30px rgba(0,0,0,.8); }
+.phone--xs .phone__screen { border-radius: 24px; padding-top: 22px; }
+.phone--xs::before { top: 12px; height: 13px; }
 
-/* Pantalla de la app (hero) */
-.app {
-  height: 100%;
-  display: flex; flex-direction: column; gap: 12px;
-  padding: 10px 16px 16px;
-  font-size: 12px; line-height: 1.35;
-  background: radial-gradient(120% 60% at 50% 0%, rgba(232, 93, 4, 0.10), transparent 70%), var(--grafito);
-}
-.app__status { display: flex; justify-content: space-between; align-items: center; font-size: 11px; font-weight: 600; color: var(--tiza); padding: 2px 8px 0; }
-.app__island { width: 76px; height: 22px; border-radius: 99px; background: #000; }
-.app__crumb { color: var(--niebla); font-size: 11px; }
-.app__session { font-family: var(--f-title); font-weight: 700; font-size: 20px; text-transform: uppercase; letter-spacing: 0.02em; }
-.app__exercise { background: var(--carbon); border: 1px solid var(--hierro); border-radius: 14px; padding: 12px; display: grid; gap: 6px; }
-.app__ex-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
-.app__ex-name { font-weight: 600; font-size: 14px; }
-.app__ex-set { color: var(--naranja); font-weight: 600; font-size: 11px; white-space: nowrap; }
-.app__target { color: var(--niebla); font-size: 11px; }
-.app__load { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; margin-top: 2px; }
-.app__kg { font-family: var(--f-title); font-weight: 800; font-size: 46px; line-height: 0.9; }
-.app__kg small { font-size: 18px; margin-left: 4px; color: var(--niebla); }
-.app__calc { color: var(--pizarra); font-size: 10px; text-align: right; }
-.app__rest { position: relative; width: 132px; height: 132px; margin: 0 auto; }
-.ring { width: 100%; height: 100%; transform: rotate(-90deg); }
-.ring circle { fill: none; stroke-width: 8; }
-.ring__track { stroke: var(--acero); }
-.ring__bar {
-  stroke: var(--naranja); stroke-linecap: round;
-  stroke-dasharray: 326.73; stroke-dashoffset: 0;
-  transition: stroke-dashoffset 1s linear;
-}
-.ring__label { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
-.ring__time { font-family: var(--f-title); font-weight: 800; font-size: 34px; line-height: 1; }
-.ring__cap { color: var(--niebla); font-size: 11px; }
-.app__sets { display: grid; gap: 6px; }
-.app__sets li {
-  display: grid; grid-template-columns: 22px 1fr 18px; align-items: center; gap: 8px;
-  padding: 7px 10px; border-radius: 10px; background: var(--carbon); color: var(--pizarra);
-}
-.app__sets li > span:first-child { font-weight: 600; }
-.app__sets .ico { width: 16px; height: 16px; color: var(--verde); }
-.app__sets .is-done { color: var(--niebla); }
-.app__sets .is-now { background: var(--acero); color: var(--tiza); box-shadow: inset 0 0 0 1px rgba(232, 93, 4, 0.6); }
-.app__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--naranja); justify-self: center; }
-.app__next { display: flex; justify-content: space-between; color: var(--pizarra); font-size: 11px; padding: 0 4px; }
-.app__next b { color: var(--niebla); font-weight: 600; }
-.app__btn {
-  margin-top: auto;
-  background: var(--naranja); color: var(--grafito);
-  font-weight: 700; font-size: 13px; text-align: center;
-  padding: 11px; border-radius: 12px;
-}
-
-/* Marcador de captura pendiente */
-.shot-pending {
-  height: 100%; margin: 0;
-  display: grid; place-content: center; justify-items: center; gap: 10px; text-align: center;
-  color: var(--pizarra); font-size: 12px; font-weight: 600; letter-spacing: 0.02em;
-  background: repeating-linear-gradient(135deg, var(--carbon) 0 12px, #1b2023 12px 24px);
-  border: 1.5px dashed var(--hierro); border-radius: inherit;
+/* Hero: sesión delante, descanso detrás */
+.hero__visual { position: relative; width: min(460px, 100%); margin: 0 auto; justify-content: flex-start; }
+.phone--hero { z-index: 1; width: min(270px, 64vw); }
+.phone--back {
+  position: absolute; right: 0; top: 64px;
+  width: min(230px, 52vw);
+  transform: rotate(4deg);
+  box-shadow: 0 0 0 1px var(--hierro), 0 40px 80px -30px rgba(0, 0, 0, 0.9);
 }
 
 /* ---------- Secciones ---------- */
@@ -355,6 +313,24 @@ strong { font-weight: 600; color: var(--tiza); }
 .feat .ico { color: var(--naranja); margin-bottom: 4px; }
 .feat h3 { font-size: 16px; font-weight: 600; line-height: 1.3; }
 .feat p { color: var(--niebla); font-size: 14px; line-height: 1.5; }
+
+/* Galería de capturas */
+.gallery { margin-top: 72px; }
+.gallery__title { font-family: var(--f-title); font-weight: 800; text-transform: uppercase; letter-spacing: 0.02em; font-size: clamp(22px, 1rem + 1vw, 28px); }
+.gallery__note { margin: 6px 0 28px; }
+.gallery__track {
+  display: grid; grid-auto-flow: column; grid-auto-columns: 58%;
+  gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory;
+  padding: 4px 4px 20px; margin: 0 calc(var(--gutter) * -1); padding-inline: var(--gutter);
+  scrollbar-width: thin;
+}
+.shot { margin: 0; scroll-snap-align: start; display: grid; gap: 12px; align-content: start; justify-items: center; }
+.shot .phone--xs { max-width: 220px; }
+.shot figcaption { color: var(--niebla); font-size: 14px; font-weight: 500; text-align: center; }
+@media (min-width: 640px) { .gallery__track { grid-auto-columns: 36%; } }
+@media (min-width: 1000px) {
+  .gallery__track { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); overflow: visible; margin: 0; padding: 0; gap: 28px; }
+}
 
 /* Coaches */
 .sec--coach { padding-top: 0; }
@@ -453,7 +429,7 @@ strong { font-weight: 600; color: var(--tiza); }
 @media (min-width: 768px) { .footer { padding-bottom: 40px; } }
 .footer__in { display: grid; gap: 14px; justify-items: center; text-align: center; }
 @media (min-width: 900px) { .footer__in { grid-template-columns: auto 1fr auto auto; justify-items: start; text-align: left; gap: 32px; align-items: center; } }
-.logo--footer { font-size: 22px; color: var(--tiza); }
+.logo--footer img { height: 36px; }
 .footer a { color: var(--tiza); text-underline-offset: 3px; }
 .footer a:hover { color: var(--brasa); }
 .footer__links { display: flex; gap: 20px; }
