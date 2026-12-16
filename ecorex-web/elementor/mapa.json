@@ -1,0 +1,6032 @@
+{
+ "tokens": {
+  "colores": {
+   "Petróleo (primario)": "#073B4A",
+   "Señal (acento)": "#FFC61A",
+   "Tinta (texto)": "#06252F",
+   "Vapor (fondo)": "#E6EFF0",
+   "Vía (secundario)": "#2A7285",
+   "Gris (texto suave)": "#3E5F69"
+  },
+  "fuentes": {
+   "titulos": "Barlow Semi Condensed 700 y 600",
+   "texto": "Barlow 400, 500 y 600"
+  },
+  "ancho": 1264,
+  "radio": 4
+ },
+ "paginas": [
+  {
+   "ruta": "contacto",
+   "titulo": "Agendar demostración | ECOREX",
+   "descripcion": "Cuéntenos qué proceso se le enreda y agende una demostración de ECOREX.",
+   "secciones": [
+    {
+     "nombre": "Contacto",
+     "id": "",
+     "clases": "seccion en-petroleo portada contacto",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h1",
+           "texto": "Cuéntenos qué se le enreda"
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Con eso preparamos la demostración: un recorrido por un proceso parecido al suyo, con datos de ejemplo."
+          },
+          {
+           "widget": "container",
+           "clases": "ruta",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "parada",
+             "hijos": [
+              {
+               "widget": "container",
+               "clases": "",
+               "hijos": [
+                {
+                 "widget": "heading",
+                 "etiqueta": "h3",
+                 "texto": "Nos cuenta el proceso"
+                },
+                {
+                 "widget": "text-editor",
+                 "texto": "Cómo lo hacen hoy y dónde se frena"
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "widget": "container",
+             "clases": "parada",
+             "hijos": [
+              {
+               "widget": "container",
+               "clases": "",
+               "hijos": [
+                {
+                 "widget": "heading",
+                 "etiqueta": "h3",
+                 "texto": "Acordamos la hora"
+                },
+                {
+                 "widget": "text-editor",
+                 "texto": "Por WhatsApp"
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "widget": "container",
+             "clases": "parada es-actual",
+             "hijos": [
+              {
+               "widget": "container",
+               "clases": "placa",
+               "hijos": [
+                {
+                 "widget": "heading",
+                 "etiqueta": "h3",
+                 "texto": "Lo ve funcionando"
+                },
+                {
+                 "widget": "text-editor",
+                 "texto": "Y le decimos si le sirve."
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "form",
+           "clases": "formulario",
+           "campos": [
+            {
+             "etiqueta": "Nombre",
+             "tipo": "text",
+             "obligatorio": true
+            },
+            {
+             "etiqueta": "Empresa",
+             "tipo": "text",
+             "obligatorio": true
+            },
+            {
+             "etiqueta": "Celular con WhatsApp",
+             "tipo": "tel",
+             "obligatorio": true
+            },
+            {
+             "etiqueta": "¿Por dónde quiere empezar?",
+             "tipo": "select",
+             "obligatorio": false
+            },
+            {
+             "etiqueta": "¿Cómo lo hacen hoy? (opcional)",
+             "tipo": "textarea",
+             "obligatorio": false
+            }
+           ]
+          },
+          {
+           "widget": "text-editor",
+           "clases": "nota",
+           "texto": "También puede escribir a comercial@bitcode.com.co o al WhatsApp 315 520 2090. Bitcode está en Cali, Valle del Cauca."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "implementacion",
+   "titulo": "Implementación | ECOREX",
+   "descripcion": "Cómo se implementa ECOREX: tres etapas, qué incluye, cuánto tarda cada producto y qué necesita poner su empresa.",
+   "secciones": [
+    {
+     "nombre": "Portada",
+     "id": "",
+     "clases": "seccion en-petroleo portada simple",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h1",
+         "texto": "Primero el proceso. Después la herramienta."
+        },
+        {
+         "widget": "text-editor",
+         "clases": "bajada",
+         "texto": "No se automatiza un proceso que nadie ha acordado. Por eso se empieza con el que más duele, se prueba y solo se publica cuando su dueño lo aprueba."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Etapas",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Tres etapas"
+        },
+        {
+         "widget": "container",
+         "clases": "etapas",
+         "hijos": [
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Entender el proceso"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Nos sentamos con el dueño del proceso: pasos, responsables, decisiones y formatos. Se anota cómo está hoy para poder comparar después."
+            },
+            {
+             "widget": "icon-list",
+             "clases": "puntos",
+             "items": [
+              "Diagrama del proceso aprobado",
+              "Línea base para medir"
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Configurar y probar"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Se arman flujos, formularios, plazos y avisos. Las pruebas se hacen con casos de prueba, nunca con sus clientes."
+            },
+            {
+             "widget": "icon-list",
+             "clases": "puntos",
+             "items": [
+              "Flujos y formularios listos",
+              "Acta de pruebas firmada"
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Salir en vivo y acompañar"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Se capacita a cada rol, se pone en marcha y lo acompañamos cuatro semanas para ajustar."
+            },
+            {
+             "widget": "icon-list",
+             "clases": "puntos",
+             "items": [
+              "Hasta 6 horas de capacitación",
+              "4 semanas de acompañamiento"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Plazos",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Cuánto tarda cada uno"
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Semanas hasta la salida en vivo, desde la reunión de inicio y sujetas a la entrega de datos y accesos. El acompañamiento va después."
+          }
+         ]
+        },
+        {
+         "widget": "html",
+         "clases": "tabla",
+         "html": "<table class=\"tabla\" data-widget=\"html\"><thead><tr><th scope=\"col\">Producto</th><th scope=\"col\">Semanas</th></tr></thead><tbody><tr><th scope=\"row\"><a class=\"enlace\" href=\"../productos/plataformas-de-clientes/index.html\">Plataformas de clientes</a></th><td>4 (primer portal)</td></tr><tr><th scope=\"row\"><a class=\"enlace\" href=\"../productos/formularios/index.html\">Formularios</a></th><td>4</td></tr><tr><th scope=\"row\"><a class=\"enlace\" href=\"../productos/cotizacion-y-orden-de-trabajo/index.html\">Cotización y orden de trabajo</a></th><td>5</td></tr><tr><th scope=\"row\"><a class=\"enlace\" href=\"../productos/requerimientos-y-compras/index.html\">Requerimientos y compras</a></th><td>5</td></tr><tr><th scope=\"row\"><a class=\"enlace\" href=\"../productos/conciliacion-dian/index.html\">Conciliación DIAN</a></th><td>5</td></tr><tr><th scope=\"row\"><a class=\"enlace\" href=\"../productos/mantenimiento-de-equipos/index.html\">Mantenimiento de equipos</a></th><td>5</td></tr><tr><th scope=\"row\"><a class=\"enlace\" href=\"../productos/agentes-de-ia/index.html\">Agentes de IA</a></th><td>6</td></tr><tr><th scope=\"row\"><a class=\"enlace\" href=\"../productos/flujos-de-trabajo/index.html\">Flujos de trabajo</a></th><td>6</td></tr><tr><th scope=\"row\"><a class=\"enlace\" href=\"../productos/contenedores-de-datos/index.html\">Contenedores de datos</a></th><td>6</td></tr></tbody></table>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Responsabilidades",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué está incluido"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos",
+           "items": [
+            "Configurar el producto dentro del alcance acordado.",
+            "Cargar los datos base desde la plantilla que usted diligencia.",
+            "Capacitar a su equipo, hasta 6 horas.",
+            "Acompañarlo 4 semanas después de la salida en vivo.",
+            "Soporte mientras dure la suscripción."
+           ]
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué pone su empresa"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos",
+           "items": [
+            "Un dueño del proceso que pueda decidir.",
+            "Un administrador que aprenda a ajustarlo.",
+            "Los formatos, listas y accesos que se necesiten.",
+            "Personas disponibles para probar."
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Diagnóstico",
+     "id": "",
+     "clases": "seccion en-petroleo",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-izq",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "¿No tiene claro el proceso? Empiece por un diagnóstico."
+        },
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "text-editor",
+           "texto": "Es opcional y dura una semana. Si contrata la implementación en los 90 días siguientes, su valor se abona completo."
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Lo que cambie después de la entrega se cotiza por solicitud. No hay bolsa de horas que se venza."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Muéstrenos un proceso que se le enreda."
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Lo vemos funcionando en ECOREX, con datos de ejemplo, y le decimos con franqueza si le sirve."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "../contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": ".",
+   "titulo": "ECOREX | Sepa en qué va cada pedido",
+   "descripcion": "ECOREX lleva sus procesos paso a paso: a quién le toca, qué falta y quién aprobó. Para empresas que hoy trabajan con WhatsApp, correo y Excel.",
+   "secciones": [
+    {
+     "nombre": "Bienvenida",
+     "id": "",
+     "clases": "seccion en-petroleo inicio",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h1",
+           "texto": "¿En qué va ese pedido?"
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Si para responder hay que llamar a tres personas, el proceso vive en WhatsApp y en Excel. ECOREX lo lleva paso a paso: a quién le toca, qué falta y quién aprobó."
+          },
+          {
+           "widget": "container",
+           "clases": "botones",
+           "hijos": [
+            {
+             "widget": "button",
+             "clases": "boton",
+             "enlace": "./contacto/index.html",
+             "texto": "Agendar demostración"
+            },
+            {
+             "widget": "button",
+             "clases": "boton borde",
+             "enlace": "#productos",
+             "texto": "Ver los productos"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "ruta con-desvio",
+         "hijos": [
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Llega por WhatsApp"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "El plano y las medidas quedan en el caso"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Se cotiza"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Ítems, IVA y total calculados"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-decision",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "¿El cliente aprueba?"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Si no, vuelve a cotización"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-actual",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "placa",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Aquí va"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Orden de trabajo, en proceso.Le toca al jefe de taller."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-pendiente",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Se entrega"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Hoy y con ECOREX",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "El pedido no se pierde. Se queda quieto en el chat de alguien."
+        },
+        {
+         "widget": "container",
+         "clases": "antes-despues",
+         "hijos": [
+          {
+           "widget": "text-editor",
+           "clases": "hoy",
+           "texto": "El jefe aprueba por chat y nadie guarda la respuesta."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "ahora",
+           "texto": "La aprobación queda en el caso, con nombre, fecha y observación."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "hoy",
+           "texto": "Para saber en qué va un pedido hay que llamar a tres personas."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "ahora",
+           "texto": "Abre el caso y ve el paso, el responsable y desde cuándo lo tiene."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "hoy",
+           "texto": "La cotización se vuelve a digitar para hacer la orden."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "ahora",
+           "texto": "La orden nace con los datos de la cotización."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "hoy",
+           "texto": "El formato se llena en papel y alguien lo pasa a Excel."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "ahora",
+           "texto": "Se llena una vez, desde el celular, y queda numerado."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "hoy",
+           "texto": "Se enteran de la factura cuando el proveedor llama a cobrar."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "ahora",
+           "texto": "Las facturas se traen de la DIAN todos los días y se cruzan con el ERP."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Productos",
+     "id": "productos",
+     "clases": "seccion en-petroleo",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "cabeza",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "¿Por dónde se le enreda?"
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Nueve productos sobre la misma plataforma. Puede empezar por uno y sumar los demás cuando los necesite."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "directorio",
+         "hijos": [
+          {
+           "widget": "container",
+           "clases": "grupo",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Vender"
+            },
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "icon-box",
+               "clases": "destino",
+               "enlace": "./productos/agentes-de-ia/index.html",
+               "texto": "Agentes de IAAtienden el WhatsApp de la empresa y dejan cada caso registrado."
+              },
+              {
+               "widget": "icon-box",
+               "clases": "destino",
+               "enlace": "./productos/cotizacion-y-orden-de-trabajo/index.html",
+               "texto": "Cotización y orden de trabajoPara talleres de lámina: de la cotización a la remisión sin volver a digitar."
+              },
+              {
+               "widget": "icon-box",
+               "clases": "destino",
+               "enlace": "./productos/plataformas-de-clientes/index.html",
+               "texto": "Plataformas de clientesUn robot revisa los portales de sus clientes grandes y arma la oferta."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "grupo",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Comprar y pagar"
+            },
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "icon-box",
+               "clases": "destino",
+               "enlace": "./productos/requerimientos-y-compras/index.html",
+               "texto": "Requerimientos y comprasAgrupa lo que piden las áreas, compara proveedores y arma la orden."
+              },
+              {
+               "widget": "icon-box",
+               "clases": "destino",
+               "enlace": "./productos/conciliacion-dian/index.html",
+               "texto": "Conciliación DIANTrae sus facturas de compra de la DIAN y las cruza con su ERP."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "grupo",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Operar"
+            },
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "icon-box",
+               "clases": "destino",
+               "enlace": "./productos/flujos-de-trabajo/index.html",
+               "texto": "Flujos de trabajoLleva cada caso de un responsable al siguiente, con plazo y aprobación."
+              },
+              {
+               "widget": "icon-box",
+               "clases": "destino",
+               "enlace": "./productos/formularios/index.html",
+               "texto": "FormulariosSus formatos de papel y Excel, numerados y con los cálculos hechos."
+              },
+              {
+               "widget": "icon-box",
+               "clases": "destino",
+               "enlace": "./productos/mantenimiento-de-equipos/index.html",
+               "texto": "Mantenimiento de equiposLa hoja de vida de cada equipo, sus preventivos y lo que está en el taller."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "grupo",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Conectar los datos"
+            },
+            {
+             "widget": "icon-box",
+             "clases": "destino",
+             "enlace": "./productos/contenedores-de-datos/index.html",
+             "texto": "Contenedores de datosTrae los datos de su ERP, de su base local o de Excel y los mantiene al día."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Pantallas reales",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "cabeza",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Así se ve por dentro"
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Pantallas de la aplicación con datos de demostración."
+          }
+         ]
+        },
+        {
+         "widget": "nested-tabs",
+         "pestanas": [
+          {
+           "titulo": "Un caso y su ruta",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "image",
+               "clases": "pantalla ancha",
+               "imagen": "img/pantalla-flujo.webp",
+               "alt": "Tarea con su flujo y el paso actual resaltado"
+              },
+              {
+               "widget": "text-editor",
+               "clases": "pie",
+               "texto": "Cada tarea muestra su flujo. El paso marcado como actual dice quién lo tiene y hace cuánto."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "titulo": "Tablero de trabajo",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "image",
+               "clases": "pantalla ancha",
+               "imagen": "img/pantalla-tablero.webp",
+               "alt": "Tablero de actividades por estado"
+              },
+              {
+               "widget": "text-editor",
+               "clases": "pie",
+               "texto": "La tarjeta se mueve cuando el proceso avanza. También se ve como lista, calendario o Gantt."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "titulo": "Facturas de la DIAN",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "image",
+               "clases": "pantalla ancha",
+               "imagen": "img/pantalla-conciliacion.webp",
+               "alt": "Lista de facturas conciliadas"
+              },
+              {
+               "widget": "text-editor",
+               "clases": "pie",
+               "texto": "De 41 facturas del mes, 29 quedaron conciliadas al aplicar las reglas. El equipo revisa las otras 12."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "titulo": "Hoja de vida de un equipo",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "image",
+               "clases": "pantalla ancha",
+               "imagen": "img/pantalla-hoja-de-vida.webp",
+               "alt": "Hoja de vida de un compresor"
+              },
+              {
+               "widget": "text-editor",
+               "clases": "pie",
+               "texto": "Cuántas veces se ha intervenido, cuántas horas llevó y cuánto ha costado."
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Lo que no hace",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Lo que ECOREX no hace"
+        },
+        {
+         "widget": "container",
+         "clases": "limites",
+         "hijos": [
+          {
+           "widget": "container",
+           "clases": "",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "No reemplaza su ERP."
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Su contabilidad sigue donde está. ECOREX ordena lo que pasa antes: cotizar, aprobar, comprar, producir y entregar."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "La IA propone. Una persona decide."
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Puede leer un PDF, sugerir un proveedor o atender un chat. No decide a quién comprarle ni envía ofertas por usted."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "No todo le va a servir."
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Si su proceso tiene un solo paso o lo hace una sola persona, no necesita un flujo. Se lo diremos en la demostración."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Implementación",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "cabeza",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "De cuatro a seis semanas para salir en vivo"
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Según el producto, contadas desde la reunión de inicio y sujetas a que usted entregue datos y accesos."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "etapas",
+         "hijos": [
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Entender el proceso"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Nos sentamos con el dueño del proceso: pasos, responsables, decisiones y formatos. Se anota cómo está hoy para poder comparar después."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Configurar y probar"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Se arman flujos, formularios, plazos y avisos. Las pruebas se hacen con casos de prueba, nunca con sus clientes."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Salir en vivo y acompañar"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Se capacita a cada rol, se pone en marcha y lo acompañamos cuatro semanas para ajustar."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "widget": "text-editor",
+         "clases": "",
+         "texto": "Ver qué incluye la implementación"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Muéstrenos un proceso que se le enreda."
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Lo vemos funcionando en ECOREX, con datos de ejemplo, y le decimos con franqueza si le sirve."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "./contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "preguntas",
+   "titulo": "Preguntas | ECOREX",
+   "descripcion": "Respuestas directas sobre ECOREX: ERP, plazos, WhatsApp, IA, cobro y soporte.",
+   "secciones": [
+    {
+     "nombre": "Portada",
+     "id": "",
+     "clases": "seccion en-petroleo portada simple",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h1",
+         "texto": "Preguntas que nos hacen"
+        },
+        {
+         "widget": "text-editor",
+         "clases": "bajada",
+         "texto": "Y lo que respondemos, también cuando la respuesta es no."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntas",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "dos ancha-der",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Antes de empezar"
+          },
+          {
+           "widget": "nested-accordion",
+           "clases": "acordeon",
+           "items": [
+            {
+             "titulo": "¿ECOREX reemplaza mi ERP?",
+             "texto": "No. Su ERP lleva la contabilidad y el inventario. ECOREX lleva lo que pasa antes y alrededor: solicitudes, aprobaciones, cotizaciones, compras y formatos."
+            },
+            {
+             "titulo": "Todo lo hacemos por WhatsApp y funciona. ¿Para qué cambiar?",
+             "texto": "No tiene que dejarlo. El aviso y el botón de aprobar llegan por WhatsApp. La diferencia es que la decisión queda registrada y el siguiente paso arranca."
+            },
+            {
+             "titulo": "¿Tengo que contratar los nueve productos?",
+             "texto": "No. Empiece por uno. Los demás se suman cuando los necesite."
+            },
+            {
+             "titulo": "¿Para qué tamaño de empresa es?",
+             "texto": "Está pensado para empresas de 10 a 200 personas con varias áreas que se pasan casos entre sí."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "dos ancha-der",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Implementación"
+          },
+          {
+           "widget": "nested-accordion",
+           "clases": "acordeon",
+           "items": [
+            {
+             "titulo": "¿Cuánto tarda?",
+             "texto": "Entre 4 y 6 semanas hasta la salida en vivo, según el producto y la entrega de datos y accesos."
+            },
+            {
+             "titulo": "¿Necesito un programador?",
+             "texto": "No. Su administrador puede ajustar flujos y formularios. Las conexiones con otros sistemas sí requieren desarrollo y se cotizan."
+            },
+            {
+             "titulo": "¿Y si mi proceso cambia después?",
+             "texto": "Usted publica una versión nueva. Los casos en curso terminan con la anterior. Si prefiere que lo hagamos nosotros, se cotiza por solicitud."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "dos ancha-der",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Uso diario"
+          },
+          {
+           "widget": "nested-accordion",
+           "clases": "acordeon",
+           "items": [
+            {
+             "titulo": "¿Funciona en el celular?",
+             "texto": "Sí, desde el navegador, sin instalar nada. Necesita conexión a internet."
+            },
+            {
+             "titulo": "¿Mis clientes y proveedores necesitan usuario?",
+             "texto": "No. Responden, firman o aprueban con un enlace."
+            },
+            {
+             "titulo": "¿La IA está incluida?",
+             "texto": "Sí, con un cupo mensual por empresa. Si lo supera, hay paquetes adicionales."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "dos ancha-der",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Precio y soporte"
+          },
+          {
+           "widget": "nested-accordion",
+           "clases": "acordeon",
+           "items": [
+            {
+             "titulo": "¿Cómo se cobra?",
+             "texto": "Una implementación que se paga una vez y una suscripción mensual por empresa, con 10 usuarios incluidos."
+            },
+            {
+             "titulo": "¿Cuánto vale?",
+             "texto": "Depende del producto y del alcance. Después de la demostración recibe un valor cerrado."
+            },
+            {
+             "titulo": "¿Cómo es el soporte?",
+             "texto": "Está incluido en la suscripción. La primera respuesta llega en 1 hora hábil si no puede operar un proceso crítico."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "¿Le quedó una duda?"
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Escríbala y la respondemos por WhatsApp o en la demostración."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "../contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "productos/agentes-de-ia",
+   "titulo": "Agentes de IA | ECOREX",
+   "descripcion": "Un asistente virtual atiende el WhatsApp de la empresa, entiende textos, fotos, PDF y notas de voz, pide los datos que faltan y le entrega el caso completo a una persona.",
+   "secciones": [
+    {
+     "nombre": "Portada",
+     "id": "",
+     "clases": "seccion en-petroleo portada",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-izq",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h1",
+           "texto": "Le escriben a las nueve de la noche. El caso amanece registrado."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Un asistente virtual atiende el WhatsApp de la empresa, entiende textos, fotos, PDF y notas de voz, pide los datos que faltan y le entrega el caso completo a una persona."
+          },
+          {
+           "widget": "button",
+           "clases": "boton",
+           "enlace": "../../contacto/index.html",
+           "texto": "Agendar demostración"
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "ruta",
+         "hijos": [
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Escribe el cliente"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Texto, foto, PDF o nota de voz"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "El asistente pide los datos"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Con el guion que usted aprobó"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-decision",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "¿Pide hablar con alguien?"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "El asistente lo acepta y entrega el caso"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-actual",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "placa",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Caso registrado"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Contacto, tarea y archivos, con un responsable."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-pendiente",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Su equipo cotiza"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cómo se ve",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Del chat a un caso que alguien puede atender"
+        },
+        {
+         "widget": "html",
+         "clases": "escena",
+         "html": "<div class=\"escena\"><div class=\"maqueta chat\"><p class=\"ella\">Buenas noches. ¿Ustedes hacen bases en lámina? Le mando el plano.</p><p class=\"ella\">plano-base.pdf</p><p class=\"bot\">Buenas noches, soy el asistente virtual. Recibí el plano. ¿Cuántas unidades necesita y para qué fecha?</p><p class=\"ella\">12, para el viernes 22</p><p class=\"bot\">Gracias. Dejo su solicitud con un asesor para que le envíe la cotización.</p></div><div class=\"paso\" aria-hidden=\"true\"></div><div class=\"maqueta ficha\"><h3>Solicitud de cotización</h3><dl><dt>Pieza</dt><dd>Base en lámina</dd><dt>Cantidad</dt><dd>12 unidades</dd><dt>Para</dt><dd>Viernes 22</dd><dt>Archivo</dt><dd>plano-base.pdf</dd><dt>Le toca a</dt><dd>Asesor comercial</dd></dl></div></div>"
+        },
+        {
+         "widget": "text-editor",
+         "clases": "pie",
+         "texto": "Ilustración con datos de ejemplo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Qué hace",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Qué hace"
+        },
+        {
+         "widget": "container",
+         "clases": "hace",
+         "hijos": [
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Responde a cualquier hora"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Con el tono, las preguntas y las reglas que usted define en el guion."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Lee lo que le mandan"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Fotos, PDF y notas de voz, además del texto."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Deja el caso en el proceso"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Crea el contacto, la tarea con su lista de chequeo o el formulario lleno."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Reparte entre asesores"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Asigna los casos por turnos a las personas que usted escoja."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Se calla cuando toca"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Si una persona toma la conversación, el asistente deja de responder."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Guarda la bitácora"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Puede revisar qué dijo el asistente a cada contacto y cuánta IA consumió."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Condiciones",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué necesita de su parte"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos",
+           "items": [
+            "Una línea oficial de WhatsApp Business. Las conversaciones que cobra Meta van por su cuenta.",
+            "Su protocolo de atención o conversaciones de ejemplo para escribir el guion.",
+            "Alguien que reciba y atienda los casos."
+           ]
+          },
+          {
+           "widget": "text-editor",
+           "clases": "",
+           "texto": "Salida en vivo: 6 semanas desde la reunión de inicio, sujeto a la entrega de datos y accesos."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué no hace"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos no",
+           "items": [
+            "No da precios ni negocia: así se escribe en su guion.",
+            "No atiende Instagram, Messenger ni el chat de la página web.",
+            "No recibe llamadas."
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntas",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Lo que suelen preguntar"
+        },
+        {
+         "widget": "nested-accordion",
+         "clases": "acordeon",
+         "items": [
+          {
+           "titulo": "¿Y si la IA dice algo que no debe?",
+           "texto": "Con usted se escribe la lista de lo prohibido y se recortan las herramientas que el asistente puede usar. Esas reglas viven en el guion y no son una garantía absoluta. Por eso hay bitácora y un modo en el que el asistente solo sugiere y una persona responde."
+          },
+          {
+           "titulo": "¿Tengo que contratar un proveedor de IA?",
+           "texto": "No. La IA viene incluida en la suscripción con un cupo mensual. Si lo supera, hay paquetes adicionales."
+          },
+          {
+           "titulo": "¿Mis clientes saben que hablan con un asistente?",
+           "texto": "Sí, se presenta como asistente virtual."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Productos relacionados",
+     "id": "",
+     "clases": "seccion en-petroleo",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Se entiende bien con"
+        },
+        {
+         "widget": "container",
+         "clases": "relacionados",
+         "hijos": [
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/cotizacion-y-orden-de-trabajo/index.html",
+           "texto": "Cotización y orden de trabajoPara talleres de lámina: de la cotización a la remisión sin volver a digitar."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/flujos-de-trabajo/index.html",
+           "texto": "Flujos de trabajoLleva cada caso de un responsable al siguiente, con plazo y aprobación."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/formularios/index.html",
+           "texto": "FormulariosSus formatos de papel y Excel, numerados y con los cálculos hechos."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Muéstrenos un proceso que se le enreda."
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Lo vemos funcionando en ECOREX, con datos de ejemplo, y le decimos con franqueza si le sirve."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "../../contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "productos/conciliacion-dian",
+   "titulo": "Conciliación DIAN | ECOREX",
+   "descripcion": "Un robot entra al portal de la DIAN todos los días, trae las facturas electrónicas de compra con su PDF y su XML y las cruza con su ERP. Su equipo se ocupa solo de las que no cuadran.",
+   "secciones": [
+    {
+     "nombre": "Portada",
+     "id": "",
+     "clases": "seccion en-petroleo portada",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-izq",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h1",
+           "texto": "Empiece el día con las facturas ya descargadas."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Un robot entra al portal de la DIAN todos los días, trae las facturas electrónicas de compra con su PDF y su XML y las cruza con su ERP. Su equipo se ocupa solo de las que no cuadran."
+          },
+          {
+           "widget": "button",
+           "clases": "boton",
+           "enlace": "../../contacto/index.html",
+           "texto": "Agendar demostración"
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "ruta",
+         "hijos": [
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "El robot entra a la DIAN"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Todos los días, a la hora programada"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Lee cada factura"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Proveedor, impuestos y orden de compra citada"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-decision",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "¿Cuadra con el ERP?"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Si no, se vuelve tarea con responsable"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-actual",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "placa",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Conciliada"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Con su PDF, su XML y quién la aprobó."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-pendiente",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Lista para contabilidad"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cómo se ve",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "41 facturas, 29 conciliadas al aplicar las reglas"
+        },
+        {
+         "widget": "image",
+         "clases": "pantalla ancha",
+         "imagen": "img/pantalla-conciliacion.webp",
+         "alt": "Pantalla de Conciliación DIAN con la lista de facturas conciliadas, su número de factura y su orden de compra"
+        },
+        {
+         "widget": "text-editor",
+         "clases": "pie",
+         "texto": "Pantalla de la aplicación con datos de demostración."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "En detalle",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Primero simula. Después aplica."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "",
+           "texto": "Antes de escribir un solo dato, ECOREX le muestra cuántas facturas encontró, cuáles aprobaría y qué cambiaría. Si el resultado no le gusta, cierra la ventana y ajusta la regla."
+          }
+         ]
+        },
+        {
+         "widget": "image",
+         "clases": "pantalla ",
+         "imagen": "img/pantalla-simulacion.webp",
+         "alt": "Ventana de simulación de reglas: 41 renglones, 41 encontrados y 29 aprobados"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Qué hace",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Qué hace"
+        },
+        {
+         "widget": "container",
+         "clases": "hace",
+         "hijos": [
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Descarga solo"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Corrida diaria y un barrido semanal para recuperar lo que faltó."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Lee el XML"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Montos, IVA, retenciones, forma de pago y la orden de compra que citó el proveedor."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Cruza con sus reglas"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Se editan sin programar y se prueban antes de aplicarlas."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Marca lo raro"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Si hay dos coincidencias, avisa la inconsistencia y usted escoge."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Convierte la excepción en tarea"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Con responsable, formulario prellenado y el PDF adjunto."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Propone a quién enviarla"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "La IA sugiere el responsable según sus reglas y una persona confirma."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Condiciones",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué necesita de su parte"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos",
+           "items": [
+            "Acceso del representante legal al portal de la DIAN.",
+            "Un buzón de Microsoft 365 donde llegue el enlace de ingreso.",
+            "Un equipo Windows encendido a la hora del robot.",
+            "Las órdenes de compra de su ERP para el cruce."
+           ]
+          },
+          {
+           "widget": "text-editor",
+           "clases": "",
+           "texto": "Salida en vivo: 5 semanas desde la reunión de inicio, sujeto a la entrega de datos y accesos."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué no hace"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos no",
+           "items": [
+            "No garantiza el 100 % de los documentos en cada corrida: depende del portal de la DIAN.",
+            "No es un sistema contable. La entrega automática al suyo se cotiza aparte.",
+            "La comparación con su proveedor tecnológico hoy solo existe para NEWTON."
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntas",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Lo que suelen preguntar"
+        },
+        {
+         "widget": "nested-accordion",
+         "clases": "acordeon",
+         "items": [
+          {
+           "titulo": "Mi ERP ya recibe las facturas. ¿Para qué esto?",
+           "texto": "Recibirlas no es cruzarlas. ECOREX las trae de la DIAN, las compara con sus órdenes de compra y le pone responsable a las que no cuadran. Su ERP sigue contabilizando."
+          },
+          {
+           "titulo": "¿Guardan la clave de la DIAN?",
+           "texto": "No. El ingreso usa el enlace temporal que la DIAN envía al correo de la empresa."
+          },
+          {
+           "titulo": "¿Y si la DIAN cambia el portal?",
+           "texto": "El ajuste del robot está incluido en el soporte."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Productos relacionados",
+     "id": "",
+     "clases": "seccion en-petroleo",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Se entiende bien con"
+        },
+        {
+         "widget": "container",
+         "clases": "relacionados",
+         "hijos": [
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/requerimientos-y-compras/index.html",
+           "texto": "Requerimientos y comprasAgrupa lo que piden las áreas, compara proveedores y arma la orden."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/contenedores-de-datos/index.html",
+           "texto": "Contenedores de datosTrae los datos de su ERP, de su base local o de Excel y los mantiene al día."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/plataformas-de-clientes/index.html",
+           "texto": "Plataformas de clientesUn robot revisa los portales de sus clientes grandes y arma la oferta."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Muéstrenos un proceso que se le enreda."
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Lo vemos funcionando en ECOREX, con datos de ejemplo, y le decimos con franqueza si le sirve."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "../../contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "productos/contenedores-de-datos",
+   "titulo": "Contenedores de datos | ECOREX",
+   "descripcion": "Proveedores, artículos, precios y órdenes llegan a ECOREX desde su ERP, su base local o un Excel, a la hora que usted programe. Se cargan una vez y los usan todos los procesos.",
+   "secciones": [
+    {
+     "nombre": "Portada",
+     "id": "",
+     "clases": "seccion en-petroleo portada",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-izq",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h1",
+           "texto": "Los datos de su ERP, dentro de sus procesos."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Proveedores, artículos, precios y órdenes llegan a ECOREX desde su ERP, su base local o un Excel, a la hora que usted programe. Se cargan una vez y los usan todos los procesos."
+          },
+          {
+           "widget": "button",
+           "clases": "boton",
+           "enlace": "../../contacto/index.html",
+           "texto": "Agendar demostración"
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "ruta",
+         "hijos": [
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "El dato está en su ERP"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "O en una base local, o en Excel"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Se sincroniza"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "A la hora que usted programa"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-decision",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "¿La carga terminó bien?"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "La bitácora guarda cada corrida"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-actual",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "placa",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Tabla lista"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "La usan formularios, reglas y reportes."
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cómo se ve",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Un dato, varios usos"
+        },
+        {
+         "widget": "html",
+         "clases": "embudo",
+         "html": "<div class=\"embudo\"><ul class=\"fuentes\"><li>Siigo o Alegra<small>Por su API</small></li><li>SQL Server, PostgreSQL o MySQL<small>Con un agente en su red</small></li><li>Excel<small>Archivo .xlsx</small></li></ul><div class=\"paso\" aria-hidden=\"true\"></div><div class=\"tanque\"><h3>Tabla de proveedores</h3><p>Se actualiza en el horario que usted programe.</p></div><div class=\"paso\" aria-hidden=\"true\"></div><ul class=\"fuentes\"><li>Listas en formularios<small>Escoger, no escribir</small></li><li>Reglas de conciliación<small>Cruce con la factura</small></li><li>Reportes y agentes de IA<small>Consultas sobre el mismo dato</small></li></ul></div>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Qué hace",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Qué hace"
+        },
+        {
+         "widget": "container",
+         "clases": "hace",
+         "hijos": [
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Se conecta sin programar"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Descubre los campos, propone cómo ubicarlos y muestra una vista previa."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "No abre su red"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Un agente instalado en su oficina sale a buscar a ECOREX. No hay puertos abiertos."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Programa las cargas"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Cada cierto número de minutos, a una hora fija o por calendario."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Guarda la bitácora"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Cuántas filas entraron, cambiaron o se borraron, y qué error hubo."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Resume"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Una tabla puede agrupar y sumar los datos de otra."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Clasifica con IA"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Revisa filas por lotes y les pone la categoría que usted defina."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Condiciones",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué necesita de su parte"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos",
+           "items": [
+            "Acceso a la API de su ERP o un usuario de consulta en su base de datos.",
+            "Un equipo Windows en su red, si la base es local.",
+            "Decidir qué listas son las oficiales."
+           ]
+          },
+          {
+           "widget": "text-editor",
+           "clases": "",
+           "texto": "Salida en vivo: 6 semanas desde la reunión de inicio, sujeto a la entrega de datos y accesos."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué no hace"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos no",
+           "items": [
+            "No es una bodega de datos: está pensado para decenas de miles de filas por tabla.",
+            "No es integración en tiempo real ni escribe en su ERP.",
+            "No envía un correo si una carga falla: se ve en la bitácora."
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntas",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Lo que suelen preguntar"
+        },
+        {
+         "widget": "nested-accordion",
+         "clases": "acordeon",
+         "items": [
+          {
+           "titulo": "Todo está en el ERP. ¿Para qué copiarlo?",
+           "texto": "Para que el formulario, la regla y el reporte usen el mismo dato sin tocar el ERP."
+          },
+          {
+           "titulo": "No vamos a abrir el servidor a internet.",
+           "texto": "No hace falta. El agente sale desde su red y solo consulta."
+          },
+          {
+           "titulo": "¿Cuánto cuesta cada conexión?",
+           "texto": "El módulo está en la suscripción base. Cada conector se cotiza según su complejidad."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Productos relacionados",
+     "id": "",
+     "clases": "seccion en-petroleo",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Se entiende bien con"
+        },
+        {
+         "widget": "container",
+         "clases": "relacionados",
+         "hijos": [
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/conciliacion-dian/index.html",
+           "texto": "Conciliación DIANTrae sus facturas de compra de la DIAN y las cruza con su ERP."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/formularios/index.html",
+           "texto": "FormulariosSus formatos de papel y Excel, numerados y con los cálculos hechos."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/requerimientos-y-compras/index.html",
+           "texto": "Requerimientos y comprasAgrupa lo que piden las áreas, compara proveedores y arma la orden."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Muéstrenos un proceso que se le enreda."
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Lo vemos funcionando en ECOREX, con datos de ejemplo, y le decimos con franqueza si le sirve."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "../../contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "productos/cotizacion-y-orden-de-trabajo",
+   "titulo": "Cotización y orden de trabajo | ECOREX",
+   "descripcion": "Para talleres de corte y doblez y metalmecánica en general. La cotización calcula ítems, lámina, procesos e IVA, y con un botón se convierte en orden de trabajo.",
+   "secciones": [
+    {
+     "nombre": "Portada",
+     "id": "",
+     "clases": "seccion en-petroleo portada",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-izq",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h1",
+           "texto": "Cotice la pieza una vez. La orden sale de ahí."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Para talleres de corte y doblez y metalmecánica en general. La cotización calcula ítems, lámina, procesos e IVA, y con un botón se convierte en orden de trabajo."
+          },
+          {
+           "widget": "button",
+           "clases": "boton",
+           "enlace": "../../contacto/index.html",
+           "texto": "Agendar demostración"
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "ruta",
+         "hijos": [
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Entra el requerimiento"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Por mostrador o por proyecto"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Se arma la cotización"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Ítems, lámina, procesos, croquis e IVA"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-decision",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "¿El cliente aprueba?"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Si no, queda en seguimiento"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-actual",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "placa",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Orden de trabajo"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Nace con los datos de la cotización."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-pendiente",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Entrega con remisión"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cómo se ve",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Los números se escriben una sola vez"
+        },
+        {
+         "widget": "html",
+         "clases": "escena",
+         "html": "<div class=\"escena\"><div class=\"maqueta\"><h3>Cotización</h3><table><thead><tr><th>Ítem</th><th class=\"n\">Cant.</th><th class=\"n oculta\">Valor</th><th class=\"n\">Total</th></tr></thead><tbody><tr><td>Base en lámina de 1/4</td><td class=\"n\">12</td><td class=\"n oculta\">85.000</td><td class=\"n\">1.020.000</td></tr><tr><td>Corte y doblez</td><td class=\"n\">12</td><td class=\"n oculta\">18.000</td><td class=\"n\">216.000</td></tr><tr><td colspan=\"2\">Subtotal</td><td class=\"oculta\"></td><td class=\"n\">1.236.000</td></tr><tr><td colspan=\"2\">IVA 19 %</td><td class=\"oculta\"></td><td class=\"n\">234.840</td></tr><tr class=\"gana\"><td colspan=\"2\">Total</td><td class=\"oculta\"></td><td class=\"n\">1.470.840</td></tr></tbody></table></div><div class=\"paso\" aria-hidden=\"true\"></div><div class=\"maqueta ficha\"><h3>Orden de trabajo</h3><dl><dt>Pieza</dt><dd>Base en lámina de 1/4</dd><dt>Cantidad</dt><dd>12 unidades</dd><dt>Procesos</dt><dd>Corte, doblez</dd><dt>Material</dt><dd>Lo pone el taller</dd><dt>Estado</dt><dd>En proceso</dd></dl></div></div>"
+        },
+        {
+         "widget": "text-editor",
+         "clases": "pie",
+         "texto": "Ilustración con valores de ejemplo, en pesos."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Qué hace",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Qué hace"
+        },
+        {
+         "widget": "container",
+         "clases": "hace",
+         "hijos": [
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Costea por pieza y por proceso"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Material por tipo y espesor, corte, doblez, láser por minuto, rolado y mecanizado."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Calcula el total"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Descuento, IVA y total salen solos. Un descuento puede pedir visto bueno."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Guarda el croquis"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "La pieza se dibuja en la misma cotización."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Convierte en orden con un botón"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "La orden de trabajo hereda los datos y se le marcan los procesos del taller."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Muestra la producción"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Un tablero con cada orden en recibido, en proceso, terminado o entregado."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Imprime los documentos"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Cotización, orden de trabajo, remisión y soporte para contabilidad."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Condiciones",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué necesita de su parte"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos",
+           "items": [
+            "Precios de la lámina por tipo y espesor, y tarifas de sus procesos.",
+            "El directorio de clientes.",
+            "Sus formatos con membrete."
+           ]
+          },
+          {
+           "widget": "text-editor",
+           "clases": "",
+           "texto": "Salida en vivo: 5 semanas desde la reunión de inicio, sujeto a la entrega de datos y accesos."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué no hace"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos no",
+           "items": [
+            "No es un sistema contable. La conexión con el suyo se cotiza aparte.",
+            "El tablero sigue la orden completa, no cada pieza máquina por máquina.",
+            "No trae tablero de indicadores comerciales: se desarrolla si lo necesita."
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntas",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Lo que suelen preguntar"
+        },
+        {
+         "widget": "nested-accordion",
+         "clases": "acordeon",
+         "items": [
+          {
+           "titulo": "Ya tengo un software para cotizar. ¿En qué cambia?",
+           "texto": "En que la cotización no termina en un PDF: se vuelve la orden del taller, pasa por producción y sale con remisión, con los mismos datos."
+          },
+          {
+           "titulo": "¿Sirve si no trabajo lámina?",
+           "texto": "Los formularios, procesos y estados se configuran para cada taller. El costeo está pensado para fabricación bajo pedido."
+          },
+          {
+           "titulo": "¿Reemplaza mi ERP?",
+           "texto": "No. ECOREX cotiza, ordena, produce y entrega. Su ERP sigue contabilizando."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Productos relacionados",
+     "id": "",
+     "clases": "seccion en-petroleo",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Se entiende bien con"
+        },
+        {
+         "widget": "container",
+         "clases": "relacionados",
+         "hijos": [
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/agentes-de-ia/index.html",
+           "texto": "Agentes de IAAtienden el WhatsApp de la empresa y dejan cada caso registrado."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/requerimientos-y-compras/index.html",
+           "texto": "Requerimientos y comprasAgrupa lo que piden las áreas, compara proveedores y arma la orden."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/flujos-de-trabajo/index.html",
+           "texto": "Flujos de trabajoLleva cada caso de un responsable al siguiente, con plazo y aprobación."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Muéstrenos un proceso que se le enreda."
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Lo vemos funcionando en ECOREX, con datos de ejemplo, y le decimos con franqueza si le sirve."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "../../contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "productos/flujos-de-trabajo",
+   "titulo": "Flujos de trabajo | ECOREX",
+   "descripcion": "Usted define los pasos, quién responde, qué formulario se llena y quién aprueba. Cuando llega un caso, ECOREX lo lleva de una persona a la siguiente.",
+   "secciones": [
+    {
+     "nombre": "Portada",
+     "id": "",
+     "clases": "seccion en-petroleo portada",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-izq",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h1",
+           "texto": "Dibuje el proceso una vez. Cada quien sabrá qué le toca."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Usted define los pasos, quién responde, qué formulario se llena y quién aprueba. Cuando llega un caso, ECOREX lo lleva de una persona a la siguiente."
+          },
+          {
+           "widget": "button",
+           "clases": "boton",
+           "enlace": "../../contacto/index.html",
+           "texto": "Agendar demostración"
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "ruta",
+         "hijos": [
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Llega la solicitud"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Se crea la tarea"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Paso con responsable"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Con formulario y plazo"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-decision",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "¿Se aprueba?"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "En su bandeja, o el cliente desde WhatsApp"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-actual",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "placa",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Siguiente paso"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Le avisa a quien sigue."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-pendiente",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Arranca otro proceso"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cómo se ve",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Así se ve un caso en marcha"
+        },
+        {
+         "widget": "image",
+         "clases": "pantalla ancha",
+         "imagen": "img/pantalla-flujo.webp",
+         "alt": "Pantalla de una tarea con su flujo: asignar técnico, diagnosticar, se repara, reparar, entregar y cerrar"
+        },
+        {
+         "widget": "text-editor",
+         "clases": "pie",
+         "texto": "Pantalla de la aplicación con datos de demostración. El paso actual muestra quién lo tiene y desde cuándo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "En detalle",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "El tablero se mueve con el proceso."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "",
+           "texto": "Cada paso mueve la tarjeta. Nadie tiene que acordarse de arrastrarla para que el tablero diga la verdad. El mismo trabajo se puede ver como lista, calendario o Gantt."
+          }
+         ]
+        },
+        {
+         "widget": "image",
+         "clases": "pantalla ancha",
+         "imagen": "img/pantalla-tablero.webp",
+         "alt": "Tablero de actividades con columnas por programar, en ejecución y terminado"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Qué hace",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Qué hace"
+        },
+        {
+         "widget": "container",
+         "clases": "hace",
+         "hijos": [
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Se diseña sin programar"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Pasos, decisiones y finales en un editor visual. También puede pedirle el dibujo a la IA."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Asigna por cargo"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Al cargo, a quien inició el caso o a la persona que se elija en un formulario."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Avisa por WhatsApp o correo"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Cada paso puede enviar su aviso, con el PDF adjunto."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Deja que el cliente decida"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Aprueba o rechaza desde un enlace de un solo uso, con firma u observación."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Calcula los plazos"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "En días calendario o hábiles, con festivos."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Encadena procesos"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Al terminar uno arranca el siguiente, con los datos copiados."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Condiciones",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué necesita de su parte"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos",
+           "items": [
+            "Un dueño por proceso y su organigrama con cargos.",
+            "Los formatos que se llenan en cada paso.",
+            "Una línea de WhatsApp Business, si quiere avisos por ese canal."
+           ]
+          },
+          {
+           "widget": "text-editor",
+           "clases": "",
+           "texto": "Salida en vivo: 6 semanas desde la reunión de inicio, sujeto a la entrega de datos y accesos."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué no hace"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos no",
+           "items": [
+            "No compara montos por su cuenta: una persona decide o un campo define el aprobador.",
+            "No escala solo un paso vencido: se ve al consultar la bandeja.",
+            "No une ramas paralelas que deban esperarse entre sí."
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntas",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Lo que suelen preguntar"
+        },
+        {
+         "widget": "nested-accordion",
+         "clases": "acordeon",
+         "items": [
+          {
+           "titulo": "Ya usamos Trello o Monday. ¿En qué cambia?",
+           "texto": "Allá la persona mueve la tarjeta. Aquí el proceso asigna al responsable, exige el formulario, calcula el plazo y pasa al siguiente. El tablero también está."
+          },
+          {
+           "titulo": "¿Y si el proceso cambia?",
+           "texto": "Usted publica una versión nueva. Los casos que ya iban en camino terminan con la anterior."
+          },
+          {
+           "titulo": "¿La IA puede hacer seguimiento?",
+           "texto": "Sí, como opción que se cotiza aparte. Puede trabajar en un modo en el que propone y una persona confirma."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Productos relacionados",
+     "id": "",
+     "clases": "seccion en-petroleo",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Se entiende bien con"
+        },
+        {
+         "widget": "container",
+         "clases": "relacionados",
+         "hijos": [
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/formularios/index.html",
+           "texto": "FormulariosSus formatos de papel y Excel, numerados y con los cálculos hechos."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/agentes-de-ia/index.html",
+           "texto": "Agentes de IAAtienden el WhatsApp de la empresa y dejan cada caso registrado."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/mantenimiento-de-equipos/index.html",
+           "texto": "Mantenimiento de equiposLa hoja de vida de cada equipo, sus preventivos y lo que está en el taller."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Muéstrenos un proceso que se le enreda."
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Lo vemos funcionando en ECOREX, con datos de ejemplo, y le decimos con franqueza si le sirve."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "../../contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "productos/formularios",
+   "titulo": "Formularios | ECOREX",
+   "descripcion": "Tómele una foto al formato que hoy se llena en papel. La IA arma el formulario, usted lo corrige y desde ese momento calcula, numera y pone a andar el proceso.",
+   "secciones": [
+    {
+     "nombre": "Portada",
+     "id": "",
+     "clases": "seccion en-petroleo portada",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-izq",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h1",
+           "texto": "Que el formato se llene una sola vez."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Tómele una foto al formato que hoy se llena en papel. La IA arma el formulario, usted lo corrige y desde ese momento calcula, numera y pone a andar el proceso."
+          },
+          {
+           "widget": "button",
+           "clases": "boton",
+           "enlace": "../../contacto/index.html",
+           "texto": "Agendar demostración"
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "ruta",
+         "hijos": [
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Foto del formato"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "También sirve el PDF o el Excel"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "La IA lo arma"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Usted lo corrige y lo confirma"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Se llena en celular o PC"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Con fotos, firma y ubicación"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-decision",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "¿Está completo?"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Si falta un dato obligatorio, no pasa"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-actual",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "placa",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Registro numerado"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Con los totales recalculados."
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cómo se ve",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Un formato que hace la cuenta"
+        },
+        {
+         "widget": "image",
+         "clases": "pantalla ancha",
+         "imagen": "img/pantalla-diagnostico.webp",
+         "alt": "Formulario de diagnóstico técnico con hallazgos, causa y tabla de repuestos con subtotales"
+        },
+        {
+         "widget": "text-editor",
+         "clases": "pie",
+         "texto": "Pantalla de la aplicación con datos de demostración. Los subtotales los calcula el sistema."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Qué hace",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Qué hace"
+        },
+        {
+         "widget": "container",
+         "clases": "hace",
+         "hijos": [
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Trae sus datos"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Autocompleta clientes, proveedores y artículos desde sus propias listas."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Numera sin repetir"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Cada registro tiene consecutivo. Anularlo exige motivo y no libera el número."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Recalcula en el servidor"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Nadie puede alterar un total desde su pantalla."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Se comparte por enlace"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Clientes y proveedores responden sin usuario, con un enlace que vence."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Emite el documento"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "PDF con su membrete, tablas y código QR."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Pone a andar el proceso"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Al enviarse crea la tarea o hace avanzar el flujo."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Condiciones",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué necesita de su parte"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos",
+           "items": [
+            "Los formatos actuales y sus reglas.",
+            "Definir quién llena y quién aprueba cada uno.",
+            "Sus listas de clientes, proveedores y artículos."
+           ]
+          },
+          {
+           "widget": "text-editor",
+           "clases": "",
+           "texto": "Salida en vivo: 4 semanas desde la reunión de inicio, sujeto a la entrega de datos y accesos."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué no hace"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos no",
+           "items": [
+            "No funciona sin conexión a internet.",
+            "Cada foto o archivo puede pesar hasta 1 MB.",
+            "No es una herramienta para encuestas masivas."
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntas",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Lo que suelen preguntar"
+        },
+        {
+         "widget": "nested-accordion",
+         "clases": "acordeon",
+         "items": [
+          {
+           "titulo": "Google Forms es gratis. ¿Por qué pagar?",
+           "texto": "Para una encuesta suelta, use Google Forms. La diferencia aparece cuando el formato debe numerar, calcular, traer sus clientes y crear una tarea."
+          },
+          {
+           "titulo": "¿Podemos crear formularios nosotros?",
+           "texto": "Sí. El administrador los arma y los ajusta sin programar."
+          },
+          {
+           "titulo": "¿Los externos pagan licencia?",
+           "texto": "No. Quien responde por enlace no consume usuario."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Productos relacionados",
+     "id": "",
+     "clases": "seccion en-petroleo",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Se entiende bien con"
+        },
+        {
+         "widget": "container",
+         "clases": "relacionados",
+         "hijos": [
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/flujos-de-trabajo/index.html",
+           "texto": "Flujos de trabajoLleva cada caso de un responsable al siguiente, con plazo y aprobación."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/mantenimiento-de-equipos/index.html",
+           "texto": "Mantenimiento de equiposLa hoja de vida de cada equipo, sus preventivos y lo que está en el taller."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/cotizacion-y-orden-de-trabajo/index.html",
+           "texto": "Cotización y orden de trabajoPara talleres de lámina: de la cotización a la remisión sin volver a digitar."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Muéstrenos un proceso que se le enreda."
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Lo vemos funcionando en ECOREX, con datos de ejemplo, y le decimos con franqueza si le sirve."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "../../contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "productos",
+   "titulo": "Productos | ECOREX",
+   "descripcion": "Los nueve productos de ECOREX: agentes de IA, cotización, portales de clientes, compras, conciliación DIAN, flujos, formularios, mantenimiento y datos.",
+   "secciones": [
+    {
+     "nombre": "Portada",
+     "id": "",
+     "clases": "seccion en-petroleo portada simple",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h1",
+         "texto": "Empiece por lo que más le duele"
+        },
+        {
+         "widget": "text-editor",
+         "clases": "bajada",
+         "texto": "Todos comparten la misma plataforma: lo que se registra en uno lo usan los demás. Estos son los nueve, agrupados por el trabajo que resuelven."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Directorio",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "directorio",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "grupo",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Vender"
+          },
+          {
+           "widget": "container",
+           "clases": "",
+           "hijos": [
+            {
+             "widget": "icon-box",
+             "clases": "destino",
+             "enlace": "../productos/agentes-de-ia/index.html",
+             "texto": "Agentes de IAAtienden el WhatsApp de la empresa y dejan cada caso registrado."
+            },
+            {
+             "widget": "icon-box",
+             "clases": "destino",
+             "enlace": "../productos/cotizacion-y-orden-de-trabajo/index.html",
+             "texto": "Cotización y orden de trabajoPara talleres de lámina: de la cotización a la remisión sin volver a digitar."
+            },
+            {
+             "widget": "icon-box",
+             "clases": "destino",
+             "enlace": "../productos/plataformas-de-clientes/index.html",
+             "texto": "Plataformas de clientesUn robot revisa los portales de sus clientes grandes y arma la oferta."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "grupo",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Comprar y pagar"
+          },
+          {
+           "widget": "container",
+           "clases": "",
+           "hijos": [
+            {
+             "widget": "icon-box",
+             "clases": "destino",
+             "enlace": "../productos/requerimientos-y-compras/index.html",
+             "texto": "Requerimientos y comprasAgrupa lo que piden las áreas, compara proveedores y arma la orden."
+            },
+            {
+             "widget": "icon-box",
+             "clases": "destino",
+             "enlace": "../productos/conciliacion-dian/index.html",
+             "texto": "Conciliación DIANTrae sus facturas de compra de la DIAN y las cruza con su ERP."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "grupo",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Operar"
+          },
+          {
+           "widget": "container",
+           "clases": "",
+           "hijos": [
+            {
+             "widget": "icon-box",
+             "clases": "destino",
+             "enlace": "../productos/flujos-de-trabajo/index.html",
+             "texto": "Flujos de trabajoLleva cada caso de un responsable al siguiente, con plazo y aprobación."
+            },
+            {
+             "widget": "icon-box",
+             "clases": "destino",
+             "enlace": "../productos/formularios/index.html",
+             "texto": "FormulariosSus formatos de papel y Excel, numerados y con los cálculos hechos."
+            },
+            {
+             "widget": "icon-box",
+             "clases": "destino",
+             "enlace": "../productos/mantenimiento-de-equipos/index.html",
+             "texto": "Mantenimiento de equiposLa hoja de vida de cada equipo, sus preventivos y lo que está en el taller."
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "grupo",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Conectar los datos"
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../productos/contenedores-de-datos/index.html",
+           "texto": "Contenedores de datosTrae los datos de su ERP, de su base local o de Excel y los mantiene al día."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cuál le sirve",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Si usted dice esto, mire aquí"
+        },
+        {
+         "widget": "html",
+         "clases": "tabla",
+         "html": "<table class=\"tabla\" data-widget=\"html\"><thead><tr><th scope=\"col\">Lo que pasa hoy</th><th scope=\"col\">Producto</th></tr></thead><tbody><tr><th scope=\"row\">«Nos escriben de noche y contestamos al otro día.»</th><td style=\"white-space:normal\"><a class=\"enlace\" href=\"../productos/agentes-de-ia/index.html\">Agentes de IA</a></td></tr><tr><th scope=\"row\">«La cotización está en un Excel y la orden en un cuaderno.»</th><td style=\"white-space:normal\"><a class=\"enlace\" href=\"../productos/cotizacion-y-orden-de-trabajo/index.html\">Cotización y orden de trabajo</a></td></tr><tr><th scope=\"row\">«Vimos el pedido del portal cuando ya había vencido.»</th><td style=\"white-space:normal\"><a class=\"enlace\" href=\"../productos/plataformas-de-clientes/index.html\">Plataformas de clientes</a></td></tr><tr><th scope=\"row\">«Le compramos al de siempre.»</th><td style=\"white-space:normal\"><a class=\"enlace\" href=\"../productos/requerimientos-y-compras/index.html\">Requerimientos y compras</a></td></tr><tr><th scope=\"row\">«Alguien se pasa horas bajando facturas de la DIAN.»</th><td style=\"white-space:normal\"><a class=\"enlace\" href=\"../productos/conciliacion-dian/index.html\">Conciliación DIAN</a></td></tr><tr><th scope=\"row\">«Nadie sabe en qué va.»</th><td style=\"white-space:normal\"><a class=\"enlace\" href=\"../productos/flujos-de-trabajo/index.html\">Flujos de trabajo</a></td></tr><tr><th scope=\"row\">«Se llena en papel y después se pasa a Excel.»</th><td style=\"white-space:normal\"><a class=\"enlace\" href=\"../productos/formularios/index.html\">Formularios</a></td></tr><tr><th scope=\"row\">«Se nos olvidó el preventivo.»</th><td style=\"white-space:normal\"><a class=\"enlace\" href=\"../productos/mantenimiento-de-equipos/index.html\">Mantenimiento de equipos</a></td></tr><tr><th scope=\"row\">«Ese dato toca sacarlo del ERP y pegarlo.»</th><td style=\"white-space:normal\"><a class=\"enlace\" href=\"../productos/contenedores-de-datos/index.html\">Contenedores de datos</a></td></tr></tbody></table>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "¿No sabe cuál escoger?"
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Cuéntenos cómo lo hacen hoy. En la demostración miramos por dónde conviene empezar."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "../contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "productos/mantenimiento-de-equipos",
+   "titulo": "Mantenimiento de equipos | ECOREX",
+   "descripcion": "Equipos propios o de sus clientes, con ficha técnica, historial, preventivos y actas firmadas. Cada falla se vuelve una actividad y su resultado vuelve solo al equipo.",
+   "secciones": [
+    {
+     "nombre": "Portada",
+     "id": "",
+     "clases": "seccion en-petroleo portada",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-izq",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h1",
+           "texto": "La hoja de vida se llena cuando el técnico cierra el trabajo."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Equipos propios o de sus clientes, con ficha técnica, historial, preventivos y actas firmadas. Cada falla se vuelve una actividad y su resultado vuelve solo al equipo."
+          },
+          {
+           "widget": "button",
+           "clases": "boton",
+           "enlace": "../../contacto/index.html",
+           "texto": "Agendar demostración"
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "ruta",
+         "hijos": [
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Se reporta la falla"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Desde el celular, con el código QR del equipo"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Diagnóstico"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Hallazgos, causa y repuestos"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-decision",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "¿Se repara?"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Si no, se da de baja con su acta"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-actual",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "placa",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Reparar y entregar"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Con acta firmada en pantalla."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-pendiente",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Hoja de vida al día"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cómo se ve",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Cuánto ha costado este equipo, en una pantalla"
+        },
+        {
+         "widget": "image",
+         "clases": "pantalla ancha",
+         "imagen": "img/pantalla-hoja-de-vida.webp",
+         "alt": "Hoja de vida de un compresor con intervenciones, horas técnicas, costo acumulado e historial"
+        },
+        {
+         "widget": "text-editor",
+         "clases": "pie",
+         "texto": "Pantalla de la aplicación con datos de demostración."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "En detalle",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "El técnico reporta al pie del equipo."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "",
+           "texto": "Escanea la etiqueta, ve la hoja de vida en el celular y reporta la falla. El estado cambia y la actividad cae en el tablero."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "celulares",
+         "hijos": [
+          {
+           "widget": "image",
+           "clases": "celular",
+           "imagen": "img/celular-hoja-de-vida.webp",
+           "alt": "Hoja de vida de una bomba en el celular"
+          },
+          {
+           "widget": "image",
+           "clases": "celular",
+           "imagen": "img/celular-reporte.webp",
+           "alt": "Reporte de una falla desde el celular"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Qué hace",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Qué hace"
+        },
+        {
+         "widget": "container",
+         "clases": "hace",
+         "hijos": [
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Programa preventivos"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Una vez o cada cierto número de días, semanas o meses. La actividad nace sola en su fecha."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Controla el taller"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Qué equipo está adentro, desde cuándo y quién lo entregó."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Firma actas en pantalla"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "De recepción y de entrega, con comprobante para el cliente."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Suma costos y horas"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Cada intervención alimenta el acumulado del equipo."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Se adapta a cada tipo"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Motores, compresores, aires o plantas, cada uno con su ficha."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Junta varios equipos"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Una sola programación puede cubrir un contrato completo."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Condiciones",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué necesita de su parte"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos",
+           "items": [
+            "La lista de equipos y sus tipos. La carga inicial se cotiza por volumen.",
+            "Los cargos: quién asigna, quién diagnostica y quién entrega.",
+            "Sus formatos de acta, si ya los tiene."
+           ]
+          },
+          {
+           "widget": "text-editor",
+           "clases": "",
+           "texto": "Salida en vivo: 5 semanas desde la reunión de inicio, sujeto a la entrega de datos y accesos."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué no hace"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos no",
+           "items": [
+            "Los preventivos van por calendario, no por horas de uso ni kilometraje.",
+            "No descuenta repuestos del inventario.",
+            "No exporta la hoja de vida a PDF ni guarda manuales adjuntos."
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntas",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Lo que suelen preguntar"
+        },
+        {
+         "widget": "nested-accordion",
+         "clases": "acordeon",
+         "items": [
+          {
+           "titulo": "Ya lo llevamos en Excel. ¿Qué cambia?",
+           "texto": "Excel no avisa el preventivo ni guarda el acta firmada. Aquí el historial se llena al cerrar cada trabajo."
+          },
+          {
+           "titulo": "¿El técnico necesita computador?",
+           "texto": "No. La hoja de vida y los formularios abren en el celular."
+          },
+          {
+           "titulo": "¿Mi cliente puede aprobar la reparación?",
+           "texto": "Sí, con una página de decisión que se configura y se cotiza aparte."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Productos relacionados",
+     "id": "",
+     "clases": "seccion en-petroleo",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Se entiende bien con"
+        },
+        {
+         "widget": "container",
+         "clases": "relacionados",
+         "hijos": [
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/formularios/index.html",
+           "texto": "FormulariosSus formatos de papel y Excel, numerados y con los cálculos hechos."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/flujos-de-trabajo/index.html",
+           "texto": "Flujos de trabajoLleva cada caso de un responsable al siguiente, con plazo y aprobación."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/contenedores-de-datos/index.html",
+           "texto": "Contenedores de datosTrae los datos de su ERP, de su base local o de Excel y los mantiene al día."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Muéstrenos un proceso que se le enreda."
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Lo vemos funcionando en ECOREX, con datos de ejemplo, y le decimos con franqueza si le sirve."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "../../contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "productos/plataformas-de-clientes",
+   "titulo": "Plataformas de clientes | ECOREX",
+   "descripcion": "Un robot revisa los portales de proveedores de sus clientes grandes en el horario que usted defina, crea una tarea por cada pedido nuevo y deja la oferta prellenada.",
+   "secciones": [
+    {
+     "nombre": "Portada",
+     "id": "",
+     "clases": "seccion en-petroleo portada",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-izq",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h1",
+           "texto": "El pedido salió en el portal. Que no dependa de quién entró a mirar."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Un robot revisa los portales de proveedores de sus clientes grandes en el horario que usted defina, crea una tarea por cada pedido nuevo y deja la oferta prellenada."
+          },
+          {
+           "widget": "button",
+           "clases": "boton",
+           "enlace": "../../contacto/index.html",
+           "texto": "Agendar demostración"
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "ruta",
+         "hijos": [
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "El robot revisa el portal"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "En los horarios que usted programa"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Pedido nuevo"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Se vuelve tarea, con plazo y aviso por WhatsApp"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-decision",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "¿Se cotiza?"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Si no, queda escrito el motivo"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-actual",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "placa",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Oferta en borrador"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Ya digitada en el portal, sin enviar."
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-pendiente",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Usted revisa y envía"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cómo se ve",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "La oferta llega con el último precio de cada código"
+        },
+        {
+         "widget": "html",
+         "clases": "maqueta",
+         "html": "<div class=\"maqueta\"><h3>Pedido de ejemplo, vence el viernes a las 4:00 p. m.</h3><table><thead><tr><th>Artículo</th><th class=\"n\">Cant.</th><th class=\"n oculta\">Último precio</th><th class=\"n\">Su oferta</th></tr></thead><tbody><tr><td>Rodamiento 6205</td><td class=\"n\">20</td><td class=\"n oculta\">18.500</td><td class=\"n\">18.500</td></tr><tr class=\"gana\"><td>Correa B-52 (usted la ajustó)</td><td class=\"n\">6</td><td class=\"n oculta\">32.000</td><td class=\"n\">33.500</td></tr><tr><td>Retén 40 x 62</td><td class=\"n\">10</td><td class=\"n oculta\">9.800</td><td class=\"n\">No cotiza</td></tr></tbody></table></div>"
+        },
+        {
+         "widget": "text-editor",
+         "clases": "pie",
+         "texto": "Ilustración con valores de ejemplo, en pesos."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Qué hace",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Qué hace"
+        },
+        {
+         "widget": "container",
+         "clases": "hace",
+         "hijos": [
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Vigila por usted"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Entra al portal a las horas programadas y detecta los pedidos nuevos sin repetirlos."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Avisa al celular"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "El comercial recibe un WhatsApp con el pedido y el cliente."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Prellena la oferta"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Con el último precio cotizado de cada código y el catálogo de precios de su ERP."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "La digita en el portal"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Pasa la oferta como borrador para que una persona la revise."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Guarda el historial"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Qué pidieron, qué se cotizó y a qué precio, por cada cliente grande."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Suma portales"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Un portal nuevo se configura sobre el mismo motor."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Condiciones",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué necesita de su parte"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos",
+           "items": [
+            "Su usuario en cada portal y la confirmación de que el portal permite automatizar.",
+            "Un equipo Windows encendido en los horarios del robot.",
+            "Un responsable comercial por portal."
+           ]
+          },
+          {
+           "widget": "text-editor",
+           "clases": "",
+           "texto": "Salida en vivo: 4 semanas para el primer portal, desde la reunión de inicio, sujeto a la entrega de datos y accesos."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué no hace"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos no",
+           "items": [
+            "No envía la oferta: el envío siempre lo hace una persona.",
+            "No evade captchas ni dobles verificaciones.",
+            "Si el portal cambia su página, el ajuste del robot se cotiza."
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntas",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Lo que suelen preguntar"
+        },
+        {
+         "widget": "nested-accordion",
+         "clases": "acordeon",
+         "items": [
+          {
+           "titulo": "El portal ya me manda correos. ¿Para qué esto?",
+           "texto": "El correo avisa que hay algo. Aquí el pedido llega como tarea, con plazo, responsable y la oferta prellenada."
+          },
+          {
+           "titulo": "¿Es seguro que un robot use mi clave?",
+           "texto": "Usa su propio usuario, en un equipo suyo, con la clave cifrada y limitado a los sitios autorizados."
+          },
+          {
+           "titulo": "¿Funciona con cualquier portal?",
+           "texto": "Primero se revisa si el suyo es viable. Cada portal se cotiza por separado."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Productos relacionados",
+     "id": "",
+     "clases": "seccion en-petroleo",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Se entiende bien con"
+        },
+        {
+         "widget": "container",
+         "clases": "relacionados",
+         "hijos": [
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/conciliacion-dian/index.html",
+           "texto": "Conciliación DIANTrae sus facturas de compra de la DIAN y las cruza con su ERP."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/contenedores-de-datos/index.html",
+           "texto": "Contenedores de datosTrae los datos de su ERP, de su base local o de Excel y los mantiene al día."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/cotizacion-y-orden-de-trabajo/index.html",
+           "texto": "Cotización y orden de trabajoPara talleres de lámina: de la cotización a la remisión sin volver a digitar."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Muéstrenos un proceso que se le enreda."
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Lo vemos funcionando en ECOREX, con datos de ejemplo, y le decimos con franqueza si le sirve."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "../../contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "productos/requerimientos-y-compras",
+   "titulo": "Requerimientos y compras | ECOREX",
+   "descripcion": "Reúna las necesidades de compra, pida precio a varios proveedores a la vez y compárelos con el flete incluido. Queda escrito a quién le compró y por qué.",
+   "secciones": [
+    {
+     "nombre": "Portada",
+     "id": "",
+     "clases": "seccion en-petroleo portada",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-izq",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h1",
+           "texto": "El más barato en la oferta no siempre lo es puesto en planta."
+          },
+          {
+           "widget": "text-editor",
+           "clases": "bajada",
+           "texto": "Reúna las necesidades de compra, pida precio a varios proveedores a la vez y compárelos con el flete incluido. Queda escrito a quién le compró y por qué."
+          },
+          {
+           "widget": "button",
+           "clases": "boton",
+           "enlace": "../../contacto/index.html",
+           "texto": "Agendar demostración"
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "ruta",
+         "hijos": [
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Llega la necesidad"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Compras la registra con su origen"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Se agrupa por producto"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Lo repetido se ve junto"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Se pide precio a varios"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Una solicitud por proveedor"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-decision",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "¿A quién se le compra?"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Precio, flete y último precio pagado"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-actual",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "placa",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Orden por proveedor"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Una sola, con todos sus artículos."
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cómo se ve",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "La comparación que hoy se hace a ojo"
+        },
+        {
+         "widget": "html",
+         "clases": "maqueta",
+         "html": "<div class=\"maqueta\"><h3>Lámina de 1/4, 3 ofertas</h3><table><thead><tr><th>Proveedor</th><th class=\"n oculta\">Precio</th><th class=\"n oculta\">Flete</th><th class=\"n\">Puesto en planta</th></tr></thead><tbody><tr><td>Proveedor A</td><td class=\"n oculta\">412.000</td><td class=\"n oculta\">38.000</td><td class=\"n\">450.000</td></tr><tr><td>Proveedor B, el de menor precio</td><td class=\"n oculta\">398.000</td><td class=\"n oculta\">65.000</td><td class=\"n\">463.000</td></tr><tr class=\"gana\"><td>Proveedor C, recomendado</td><td class=\"n oculta\">430.000</td><td class=\"n oculta\">0</td><td class=\"n\">430.000</td></tr></tbody></table></div>"
+        },
+        {
+         "widget": "text-editor",
+         "clases": "pie",
+         "texto": "Ilustración con valores de ejemplo, en pesos."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Qué hace",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Qué hace"
+        },
+        {
+         "widget": "container",
+         "clases": "hace",
+         "hijos": [
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Agrupa los pedidos"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Junta las necesidades del mismo producto y muestra el total."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Reparte la compra en el tiempo"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Divide una cantidad en varias entregas, cada una con fecha y condiciones."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Cotiza a varios"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Envía la solicitud a los proveedores que usted escoja o a los que sugiere la matriz."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Compara completo"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Precio, flete y la mejor combinación entre proveedores."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Recomienda, si usted quiere"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Un agente de IA señala la mejor oferta y explica la razón. Usted decide."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Recuerda"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Guarda qué proveedor surte cada producto y el último precio."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Condiciones",
+     "id": "",
+     "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué necesita de su parte"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos",
+           "items": [
+            "Un catálogo de artículos con grupo, marca y referencia.",
+            "El directorio de proveedores con su contacto.",
+            "Definir cómo se aprueba y se ejecuta una compra."
+           ]
+          },
+          {
+           "widget": "text-editor",
+           "clases": "",
+           "texto": "Salida en vivo: 5 semanas desde la reunión de inicio, sujeto a la entrega de datos y accesos."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Qué no hace"
+          },
+          {
+           "widget": "icon-list",
+           "clases": "puntos no",
+           "items": [
+            "No reemplaza su ERP ni contabiliza.",
+            "La orden es una actividad interna del proceso, no un documento fiscal.",
+            "Hoy las necesidades las registra Compras. Que entren solas desde un formulario se cotiza aparte."
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntas",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Lo que suelen preguntar"
+        },
+        {
+         "widget": "nested-accordion",
+         "clases": "acordeon",
+         "items": [
+          {
+           "titulo": "Con Excel nos arreglamos. ¿Qué gano?",
+           "texto": "Excel no recuerda a quién le pidió precio, cuánto pagó la última vez ni por qué escogió a ese proveedor. Aquí eso queda en cada compra."
+          },
+          {
+           "titulo": "¿Los proveedores tienen que usar el sistema?",
+           "texto": "No están obligados. Sus ofertas se pueden cargar al comparador."
+          },
+          {
+           "titulo": "¿La IA compra sola?",
+           "texto": "No. Recomienda y explica. La decisión es de una persona."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Productos relacionados",
+     "id": "",
+     "clases": "seccion en-petroleo",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Se entiende bien con"
+        },
+        {
+         "widget": "container",
+         "clases": "relacionados",
+         "hijos": [
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/conciliacion-dian/index.html",
+           "texto": "Conciliación DIANTrae sus facturas de compra de la DIAN y las cruza con su ERP."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/flujos-de-trabajo/index.html",
+           "texto": "Flujos de trabajoLleva cada caso de un responsable al siguiente, con plazo y aprobación."
+          },
+          {
+           "widget": "icon-box",
+           "clases": "destino",
+           "enlace": "../../productos/contenedores-de-datos/index.html",
+           "texto": "Contenedores de datosTrae los datos de su ERP, de su base local o de Excel y los mantiene al día."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Muéstrenos un proceso que se le enreda."
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Lo vemos funcionando en ECOREX, con datos de ejemplo, y le decimos con franqueza si le sirve."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "../../contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ruta": "seguridad",
+   "titulo": "Seguridad y datos | ECOREX",
+   "descripcion": "Dónde están los datos, quién puede verlos, qué sale hacia terceros y qué pasa cuando termina el servicio.",
+   "secciones": [
+    {
+     "nombre": "Portada",
+     "id": "",
+     "clases": "seccion en-petroleo portada simple",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h1",
+         "texto": "Sus datos son suyos"
+        },
+        {
+         "widget": "text-editor",
+         "clases": "bajada",
+         "texto": "Lo que su área de tecnología va a preguntar, respondido antes de la reunión."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Garantías",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "hace",
+       "hijos": [
+        {
+         "widget": "container",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Cada empresa ve solo lo suyo"
+          },
+          {
+           "widget": "text-editor",
+           "texto": "La separación entre empresas se aplica en la aplicación y en la base de datos."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Entramos solo con su permiso"
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Bitcode accede a su información únicamente cuando usted lo autoriza."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Copias diarias y mensuales"
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Las diarias se guardan 7 días y las mensuales, 3 meses."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Si se va, sus datos se van con usted"
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Se conservan 6 meses para que pida la exportación. Después se eliminan."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Queda rastro"
+          },
+          {
+           "widget": "text-editor",
+           "texto": "En los formularios se registra quién creó, cambió, envió o anuló, también cuando fue un agente de IA."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Enlaces que vencen"
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Los enlaces para clientes y proveedores pueden ser de un solo uso, caducar y revocarse."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Robots y conexiones",
+     "id": "",
+     "clases": "seccion en-petroleo",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "junto",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "El robot trabaja en su equipo, con sus permisos"
+          },
+          {
+           "widget": "text-editor",
+           "texto": "Para la DIAN, los portales de clientes y las bases de datos locales se instala un agente en un equipo Windows de su empresa."
+          }
+         ]
+        },
+        {
+         "widget": "container",
+         "clases": "ruta",
+         "hijos": [
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Sale desde su red"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "No hay que abrir puertos de entrada"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Solo ejecuta órdenes firmadas"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Y solo en los sitios autorizados"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Claves cifradas"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "De la DIAN no se guarda ninguna clave"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "clases": "parada es-actual",
+           "hijos": [
+            {
+             "widget": "container",
+             "clases": "placa",
+             "hijos": [
+              {
+               "widget": "heading",
+               "etiqueta": "h3",
+               "texto": "Usted confirma"
+              },
+              {
+               "widget": "text-editor",
+               "texto": "Nada con efecto legal se envía sin una persona."
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntas de tecnología",
+     "id": "",
+     "clases": "seccion ",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "dos ancha-der",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Preguntas de tecnología"
+        },
+        {
+         "widget": "nested-accordion",
+         "clases": "acordeon",
+         "items": [
+          {
+           "titulo": "¿Dónde está alojado?",
+           "texto": "En un servidor en Alemania, Unión Europea."
+          },
+          {
+           "titulo": "¿Qué información sale hacia terceros?",
+           "texto": "Si usa IA, el texto y los archivos de esa tarea se procesan con el proveedor de IA configurado. Los mensajes de WhatsApp pasan por Meta y por el proveedor de su línea. El uso de IA se autoriza por empresa."
+          },
+          {
+           "titulo": "¿Tienen certificaciones ISO 27001 o SOC 2?",
+           "texto": "Hoy no."
+          },
+          {
+           "titulo": "¿Garantizan un porcentaje de disponibilidad?",
+           "texto": "No se compromete un porcentaje. Sí hay tiempos de primera respuesta de soporte, en horas hábiles: 1 hora si no puede operar un proceso crítico, 16 horas si una función importante falla y 24 horas para consultas."
+          },
+          {
+           "titulo": "¿Y la Ley 1581 de protección de datos?",
+           "texto": "La plataforma está orientada a su cumplimiento. Su empresa sigue siendo la responsable del tratamiento y de las autorizaciones de sus contactos."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cierre",
+     "id": "",
+     "clases": "seccion en-amarillo cierre",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "container",
+         "clases": "",
+         "hijos": [
+          {
+           "widget": "heading",
+           "etiqueta": "h2",
+           "texto": "Traiga a su área de tecnología."
+          },
+          {
+           "widget": "text-editor",
+           "texto": "En la demostración respondemos lo que falte, sin rodeos."
+          }
+         ]
+        },
+        {
+         "widget": "button",
+         "clases": "boton oscuro",
+         "enlace": "../contacto/index.html",
+         "texto": "Agendar demostración"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
