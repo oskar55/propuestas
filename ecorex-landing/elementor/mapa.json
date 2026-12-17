@@ -114,8 +114,16 @@
            "hijos": [
             {
              "widget": "container",
-             "clases": "dos ancha-izq",
+             "clases": "caso",
              "hijos": [
+              {
+               "widget": "image",
+               "clases": "retrato",
+               "placa": "Jefe de taller",
+               "video": "pendiente",
+               "imagen": "img/persona-cotizacion-y-orden-de-trabajo.webp",
+               "alt": "Trabajador de un taller mide una estructura metálica"
+              },
               {
                "widget": "container",
                "clases": "junto",
@@ -128,7 +136,7 @@
                 {
                  "widget": "text-editor",
                  "clases": "bajada",
-                 "texto": "Cada pedido lleva un solo hilo: la cotización aprobada se vuelve orden sin volver a digitar y usted ve si está recibida, en proceso, terminada o entregada."
+                 "texto": "La cotización aprobada se vuelve orden sin volver a digitar, y usted ve en qué estado está."
                 }
                ]
               },
@@ -242,8 +250,16 @@
            "hijos": [
             {
              "widget": "container",
-             "clases": "dos ancha-izq",
+             "clases": "caso",
              "hijos": [
+              {
+               "widget": "image",
+               "clases": "retrato",
+               "placa": "Auxiliar de cuentas por pagar",
+               "video": "pendiente",
+               "imagen": "img/persona-conciliacion-dian.webp",
+               "alt": "Mujer en su escritorio frente a un portátil"
+              },
               {
                "widget": "container",
                "clases": "junto",
@@ -256,7 +272,7 @@
                 {
                  "widget": "text-editor",
                  "clases": "bajada",
-                 "texto": "Un robot las trae todos los días con su PDF y su XML y las cruza con sus órdenes de compra. Su equipo revisa solo las que no cuadran."
+                 "texto": "Un robot las trae todos los días y las cruza con sus órdenes de compra. Su equipo revisa solo las que no cuadran."
                 }
                ]
               },
@@ -370,8 +386,16 @@
            "hijos": [
             {
              "widget": "container",
-             "clases": "dos ancha-izq",
+             "clases": "caso",
              "hijos": [
+              {
+               "widget": "image",
+               "clases": "retrato",
+               "placa": "Jefe de compras",
+               "video": "pendiente",
+               "imagen": "img/persona-requerimientos-y-compras.webp",
+               "alt": "Hombre revisa una tableta en una bodega"
+              },
               {
                "widget": "container",
                "clases": "junto",
@@ -487,8 +511,16 @@
            "hijos": [
             {
              "widget": "container",
-             "clases": "dos ancha-izq",
+             "clases": "caso",
              "hijos": [
+              {
+               "widget": "image",
+               "clases": "retrato",
+               "placa": "Asesora comercial",
+               "video": "pendiente",
+               "imagen": "img/persona-agentes-de-ia.webp",
+               "alt": "Asesora sonríe mientras trabaja en un portátil"
+              },
               {
                "widget": "container",
                "clases": "junto",
@@ -501,7 +533,7 @@
                 {
                  "widget": "text-editor",
                  "clases": "bajada",
-                 "texto": "Un asistente virtual atiende el WhatsApp a cualquier hora, pide los datos que faltan y deja el caso registrado para que una persona cotice."
+                 "texto": "Un asistente virtual contesta a cualquier hora, pide lo que falta y deja el caso listo para que una persona cotice."
                 }
                ]
               },
@@ -679,9 +711,89 @@
      ]
     },
     {
-     "nombre": "Cómo se empieza",
+     "nombre": "Por qué es distinto",
      "id": "",
      "clases": "seccion en-vapor",
+     "hijos": [
+      {
+       "widget": "container",
+       "clases": "caja",
+       "hijos": [
+        {
+         "widget": "heading",
+         "etiqueta": "h2",
+         "texto": "Por qué no es otro programa más"
+        },
+        {
+         "widget": "container",
+         "clases": "cuatro",
+         "hijos": [
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Un dato, varios usos"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "El proveedor se escribe una vez. Lo usan la compra, la factura, el formulario y el reporte."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Su gente sigue en WhatsApp"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Los avisos y las aprobaciones llegan ahí. La diferencia es que quedan registrados."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "La IA propone. Una persona decide."
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Lee un plano, sugiere un proveedor o atiende un chat. No compra ni envía ofertas por usted."
+            }
+           ]
+          },
+          {
+           "widget": "container",
+           "hijos": [
+            {
+             "widget": "heading",
+             "etiqueta": "h3",
+             "texto": "Convive con su ERP"
+            },
+            {
+             "widget": "text-editor",
+             "texto": "Su contabilidad sigue donde está. ECOREX ordena lo que pasa antes."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "Cómo se empieza",
+     "id": "",
+     "clases": "seccion ",
      "hijos": [
       {
        "widget": "container",
@@ -706,7 +818,7 @@
             },
             {
              "widget": "text-editor",
-             "texto": "Nos sentamos con el dueño del proceso: pasos, responsables, decisiones y formatos. Se anota cómo está hoy para poder comparar después."
+             "texto": "Con el dueño del proceso: pasos, responsables, decisiones y formatos."
             }
            ]
           },
@@ -720,7 +832,7 @@
             },
             {
              "widget": "text-editor",
-             "texto": "Se arman flujos, formularios, plazos y avisos. Las pruebas se hacen con casos de prueba, nunca con sus clientes."
+             "texto": "Se arman flujos y formularios. Se prueba sin tocar a sus clientes."
             }
            ]
           },
@@ -734,7 +846,7 @@
             },
             {
              "widget": "text-editor",
-             "texto": "Se capacita a cada rol, se pone en marcha y lo acompañamos cuatro semanas para ajustar."
+             "texto": "Se capacita a cada rol y lo acompañamos cuatro semanas."
             }
            ]
           }
@@ -745,9 +857,9 @@
      ]
     },
     {
-     "nombre": "Lo que no hace",
+     "nombre": "Precio",
      "id": "",
-     "clases": "seccion ",
+     "clases": "seccion en-petroleo",
      "hijos": [
       {
        "widget": "container",
@@ -756,54 +868,45 @@
         {
          "widget": "heading",
          "etiqueta": "h2",
-         "texto": "Para que no se lleve sorpresas"
+         "texto": "Una suscripción para toda la empresa"
         },
         {
          "widget": "container",
-         "clases": "limites",
+         "clases": "precio",
          "hijos": [
           {
            "widget": "container",
-           "clases": "",
            "hijos": [
             {
              "widget": "heading",
-             "etiqueta": "h3",
-             "texto": "No reemplaza su ERP."
+             "clases": "cifra",
+             "etiqueta": "p",
+             "texto": "$600.000 al mes por empresa"
             },
             {
              "widget": "text-editor",
-             "texto": "Su contabilidad sigue donde está. ECOREX ordena lo que pasa antes: cotizar, aprobar, comprar, producir y entregar."
+             "clases": "bajada",
+             "texto": "Suscripción base. Seis de los nueve productos ya vienen incluidos."
             }
            ]
           },
           {
            "widget": "container",
-           "clases": "",
            "hijos": [
             {
-             "widget": "heading",
-             "etiqueta": "h3",
-             "texto": "La IA propone. Una persona decide."
+             "widget": "icon-list",
+             "clases": "puntos",
+             "items": [
+              "10 usuarios y 1 TB de almacenamiento.",
+              "Cotización, agentes de IA, flujos, formularios, mantenimiento y datos.",
+              "IA incluida, con un cupo mensual.",
+              "Soporte."
+             ]
             },
             {
              "widget": "text-editor",
-             "texto": "Puede leer un PDF, sugerir un proveedor o atender un chat. No decide a quién comprarle ni envía ofertas por usted."
-            }
-           ]
-          },
-          {
-           "widget": "container",
-           "clases": "",
-           "hijos": [
-            {
-             "widget": "heading",
-             "etiqueta": "h3",
-             "texto": "No todo le va a servir."
-            },
-            {
-             "widget": "text-editor",
-             "texto": "Si su proceso tiene un solo paso o lo hace una sola persona, no necesita un flujo. Se lo diremos en la demostración."
+             "clases": "nota",
+             "texto": "Conciliación DIAN, Compras y Plataformas de clientes suman $50.000 al mes cada uno. La implementación es un pago único y se cotiza según el alcance."
             }
            ]
           }
@@ -816,7 +919,7 @@
     {
      "nombre": "Preguntas",
      "id": "",
-     "clases": "seccion en-vapor",
+     "clases": "seccion ",
      "hijos": [
       {
        "widget": "container",
@@ -833,23 +936,33 @@
          "items": [
           {
            "titulo": "¿Reemplaza mi ERP?",
-           "texto": "No. Su ERP sigue contabilizando. ECOREX lleva las solicitudes, aprobaciones, cotizaciones, compras y formatos."
+           "texto": [
+            "No. Su ERP sigue contabilizando. ECOREX lleva las solicitudes, aprobaciones, cotizaciones, compras y formatos."
+           ]
           },
           {
            "titulo": "¿Tengo que dejar WhatsApp?",
-           "texto": "No. Los avisos y las aprobaciones de sus clientes pueden llegar por WhatsApp. Lo que cambia es que quedan registrados."
+           "texto": [
+            "No. Los avisos y las aprobaciones de sus clientes pueden llegar por WhatsApp. Lo que cambia es que quedan registrados."
+           ]
           },
           {
            "titulo": "¿Cuánto tarda?",
-           "texto": "Entre 4 y 6 semanas hasta la salida en vivo, según el producto y la entrega de datos y accesos."
+           "texto": [
+            "Entre 4 y 6 semanas hasta la salida en vivo, según el producto y la entrega de datos y accesos."
+           ]
           },
           {
-           "titulo": "¿Cuánto vale?",
-           "texto": "Se paga una implementación por una vez y una suscripción mensual por empresa, con 10 usuarios incluidos. Después de la demostración recibe un valor cerrado."
+           "titulo": "¿Y si mi proceso es muy sencillo?",
+           "texto": [
+            "Si tiene un solo paso o lo hace una sola persona, no necesita ECOREX. Se lo diremos en la demostración."
+           ]
           },
           {
            "titulo": "¿La demostración me compromete a algo?",
-           "texto": "No. Ve el proceso funcionando con datos de ejemplo y decide."
+           "texto": [
+            "No. Ve el proceso funcionando con datos de ejemplo y decide."
+           ]
           }
          ]
         }

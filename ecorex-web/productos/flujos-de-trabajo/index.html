@@ -11,8 +11,7 @@
 <meta property="og:title" content="Flujos de trabajo | ECOREX"><meta property="og:description" content="Usted define los pasos, quién responde, qué formulario se llena y quién aprueba. Cuando llega un caso, ECOREX lo lleva de una persona a la siguiente.">
 <meta property="og:url" content="https://oskar55.github.io/propuestas/ecorex-web/productos/flujos-de-trabajo/"><meta property="og:image" content="https://oskar55.github.io/propuestas/ecorex-web/assets/img/og-ecorex.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../assets/img/logo/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../assets/img/logo/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/css/styles.css">
 <script src="../../assets/js/main.js" defer></script>
 </head>
@@ -24,7 +23,7 @@
 <nav class="menu" id="menu" aria-label="Principal" data-widget="mega-menu"><ul>
 <li><button type="button" aria-expanded="false" aria-controls="panel-productos" aria-current="true">Productos</button>
 <div class="panel" id="panel-productos"><div class="caja"><div><h3>Vender</h3><a href="../../productos/agentes-de-ia/index.html">Agentes de IA</a><a href="../../productos/cotizacion-y-orden-de-trabajo/index.html">Cotización y orden de trabajo</a><a href="../../productos/plataformas-de-clientes/index.html">Plataformas de clientes</a></div><div><h3>Comprar y pagar</h3><a href="../../productos/requerimientos-y-compras/index.html">Requerimientos y compras</a><a href="../../productos/conciliacion-dian/index.html">Conciliación DIAN</a></div><div><h3>Operar</h3><a href="../../productos/flujos-de-trabajo/index.html">Flujos de trabajo</a><a href="../../productos/formularios/index.html">Formularios</a><a href="../../productos/mantenimiento-de-equipos/index.html">Mantenimiento de equipos</a></div><div><h3>Conectar los datos</h3><a href="../../productos/contenedores-de-datos/index.html">Contenedores de datos</a></div></div><div class="caja" style="display:block;margin-top:18px"><a class="enlace" href="../../productos/index.html" style="display:inline-block">Comparar todos los productos</a></div></div></li>
-<li><a href="../../implementacion/index.html">Implementación</a></li>
+<li><a href="../../implementacion/index.html">Implementación y precio</a></li>
 <li><a href="../../seguridad/index.html">Seguridad y datos</a></li>
 <li><a href="../../preguntas/index.html">Preguntas</a></li>
 <li><a class="boton" href="../../contacto/index.html">Agendar demostración</a></li>
@@ -43,6 +42,17 @@
 </div>
 </section>
 
+<!-- Sección: Historia -->
+<section class="seccion " data-seccion="Historia" data-widget="container">
+<div class="caja">
+<div class="historia"><figure class="retrato" data-widget="image" data-video=""><img src="../../assets/img/persona-flujos-de-trabajo.webp" alt="Dos compañeras conversan en una bodega con una tabla de apuntes" width="960" height="1200" loading="lazy"><figcaption>Coordinadora de operaciones</figcaption></figure><div class="junto"><h2 data-widget="heading">Su trabajo era preguntar en qué va</h2><ol class="ruta clara" data-widget="container" data-nota="cada parada es un contenedor con un título y un texto">
+  <li class="parada es-antes" data-widget="container"><div><b data-widget="heading">Antes</b><span data-widget="text-editor">Llama a ventas, al taller y a compras. Cuando cuelga, ya cambió.</span></div></li>
+  <li class="parada" data-widget="container"><div><b data-widget="heading">Con ECOREX</b><span data-widget="text-editor">Cada paso tiene responsable y plazo. Cuando uno termina, ECOREX le avisa al que sigue.</span></div></li>
+  <li class="parada es-actual" data-widget="container"><div class="placa" data-widget="container"><b data-widget="heading">Ahora</b><span data-widget="text-editor">Abre el caso y ve dónde está. Llama solo cuando hace falta.</span></div></li>
+</ol></div></div>
+</div>
+</section>
+
 <!-- Sección: Cómo se ve -->
 <section class="seccion en-vapor" data-seccion="Cómo se ve" data-widget="container">
 <div class="caja">
@@ -57,24 +67,28 @@
 </div>
 </section>
 
-<!-- Sección: Qué hace -->
-<section class="seccion " data-seccion="Qué hace" data-widget="container">
+<!-- Sección: Qué gana -->
+<section class="seccion " data-seccion="Qué gana" data-widget="container">
 <div class="caja">
-<div class="cabeza"><h2 data-widget="heading">Qué hace</h2></div><ul class="hace"><li data-widget="container"><h3 data-widget="heading">Se diseña sin programar</h3><p data-widget="text-editor">Pasos, decisiones y finales en un editor visual. También puede pedirle el dibujo a la IA.</p></li><li data-widget="container"><h3 data-widget="heading">Asigna por cargo</h3><p data-widget="text-editor">Al cargo, a quien inició el caso o a la persona que se elija en un formulario.</p></li><li data-widget="container"><h3 data-widget="heading">Avisa por WhatsApp o correo</h3><p data-widget="text-editor">Cada paso puede enviar su aviso, con el PDF adjunto.</p></li><li data-widget="container"><h3 data-widget="heading">Deja que el cliente decida</h3><p data-widget="text-editor">Aprueba o rechaza desde un enlace de un solo uso, con firma u observación.</p></li><li data-widget="container"><h3 data-widget="heading">Calcula los plazos</h3><p data-widget="text-editor">En días calendario o hábiles, con festivos.</p></li><li data-widget="container"><h3 data-widget="heading">Encadena procesos</h3><p data-widget="text-editor">Al terminar uno arranca el siguiente, con los datos copiados.</p></li></ul>
+<div class="cabeza"><h2 data-widget="heading">Qué gana su equipo</h2></div><ul class="hace"><li data-widget="container"><h3 data-widget="heading">Se diseña sin programar</h3><p data-widget="text-editor">Pasos, decisiones y finales en un editor visual. También puede pedirle el dibujo a la IA.</p></li><li data-widget="container"><h3 data-widget="heading">Asigna por cargo</h3><p data-widget="text-editor">Al cargo, a quien inició el caso o a la persona que se elija en un formulario.</p></li><li data-widget="container"><h3 data-widget="heading">Calcula los plazos</h3><p data-widget="text-editor">En días calendario o hábiles, con festivos.</p></li><li data-widget="container"><h3 data-widget="heading">Encadena procesos</h3><p data-widget="text-editor">Al terminar uno arranca el siguiente, con los datos copiados.</p></li></ul>
 </div>
 </section>
 
-<!-- Sección: Condiciones -->
-<section class="seccion en-vapor" data-seccion="Condiciones" data-widget="container">
+<!-- Sección: Qué lo hace distinto -->
+<section class="seccion en-petroleo" data-seccion="Qué lo hace distinto" data-widget="container">
 <div class="caja">
-<div class="dos"><div class="junto" style="align-content:start"><h2 data-widget="heading">Qué necesita de su parte</h2><ul class="puntos" data-widget="icon-list"><li>Un dueño por proceso y su organigrama con cargos.</li><li>Los formatos que se llenan en cada paso.</li><li>Una línea de WhatsApp Business, si quiere avisos por ese canal.</li></ul><p><strong>Salida en vivo: 6 semanas</strong> desde la reunión de inicio, sujeto a la entrega de datos y accesos.</p></div><div class="junto" style="align-content:start"><h2 data-widget="heading">Qué no hace</h2><ul class="puntos no" data-widget="icon-list"><li>No compara montos por su cuenta: una persona decide o un campo define el aprobador.</li><li>No escala solo un paso vencido: se ve al consultar la bandeja.</li><li>No une ramas paralelas que deban esperarse entre sí.</li></ul></div></div>
+<div class="cabeza"><h2 data-widget="heading">Qué lo hace distinto</h2></div><div class="limites"><div data-widget="container"><h3 data-widget="heading">El proceso se ejecuta</h3><p data-widget="text-editor">Asigna, exige el formulario, calcula el plazo y pasa al siguiente.</p></div><div data-widget="container"><h3 data-widget="heading">El cliente aprueba desde WhatsApp</h3><p data-widget="text-editor">Con un enlace de un solo uso, su firma y sus observaciones.</p></div><div data-widget="container"><h3 data-widget="heading">Cambia sin romper nada</h3><p data-widget="text-editor">Publica una versión nueva y los casos en curso terminan con la anterior.</p></div></div>
 </div>
 </section>
 
-<!-- Sección: Preguntas -->
-<section class="seccion " data-seccion="Preguntas" data-widget="container">
+<!-- Sección: Antes de decidir -->
+<section class="seccion " data-seccion="Antes de decidir" data-widget="container">
 <div class="caja">
-<div class="dos ancha-der"><div><h2 data-widget="heading">Lo que suelen preguntar</h2></div><div class="acordeon" data-widget="nested-accordion">
+<div class="dos ancha-der"><div><h2 data-widget="heading">Antes de decidir</h2></div><div class="acordeon" data-widget="nested-accordion">
+<details><summary>¿Cuánto cuesta?</summary><p>Está incluido en la suscripción base: $600.000 al mes por empresa, con 10 usuarios y 1 TB. La implementación se cotiza según el alcance.</p></details>
+<details><summary>¿Cuánto tarda?</summary><p>6 semanas hasta la salida en vivo, desde la reunión de inicio y sujetas a la entrega de datos y accesos.</p></details>
+<details><summary>¿Qué necesita de mi parte?</summary><ul class="puntos" data-widget="icon-list"><li>Un dueño por proceso y su organigrama con cargos.</li><li>Los formatos que se llenan en cada paso.</li><li>Una línea de WhatsApp Business, si quiere avisos por ese canal.</li></ul></details>
+<details><summary>¿Qué no hace?</summary><ul class="puntos no" data-widget="icon-list"><li>No compara montos por su cuenta: una persona decide o un campo define el aprobador.</li><li>No escala solo un paso vencido: se ve al consultar la bandeja.</li><li>No une ramas paralelas que deban esperarse entre sí.</li></ul></details>
 <details><summary>Ya usamos Trello o Monday. ¿En qué cambia?</summary><p>Allá la persona mueve la tarjeta. Aquí el proceso asigna al responsable, exige el formulario, calcula el plazo y pasa al siguiente. El tablero también está.</p></details>
 <details><summary>¿Y si el proceso cambia?</summary><p>Usted publica una versión nueva. Los casos que ya iban en camino terminan con la anterior.</p></details>
 <details><summary>¿La IA puede hacer seguimiento?</summary><p>Sí, como opción que se cotiza aparte. Puede trabajar en un modo en el que propone y una persona confirma.</p></details>
@@ -83,7 +97,7 @@
 </section>
 
 <!-- Sección: Productos relacionados -->
-<section class="seccion en-petroleo" data-seccion="Productos relacionados" data-widget="container">
+<section class="seccion en-vapor" data-seccion="Productos relacionados" data-widget="container">
 <div class="caja">
 <div class="cabeza"><h2 data-widget="heading">Se entiende bien con</h2></div><div class="relacionados"><a class="destino" href="../../productos/formularios/index.html" data-widget="icon-box"><span style="margin:0;color:inherit"><b>Formularios</b><span>Sus formatos de papel y Excel, numerados y con los cálculos hechos.</span></span><svg viewBox="0 0 30 30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><path d="M4 15h20M15 6l9 9-9 9"/></svg></a><a class="destino" href="../../productos/agentes-de-ia/index.html" data-widget="icon-box"><span style="margin:0;color:inherit"><b>Agentes de IA</b><span>Atienden el WhatsApp de la empresa y dejan cada caso registrado.</span></span><svg viewBox="0 0 30 30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><path d="M4 15h20M15 6l9 9-9 9"/></svg></a><a class="destino" href="../../productos/mantenimiento-de-equipos/index.html" data-widget="icon-box"><span style="margin:0;color:inherit"><b>Mantenimiento de equipos</b><span>La hoja de vida de cada equipo, sus preventivos y lo que está en el taller.</span></span><svg viewBox="0 0 30 30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><path d="M4 15h20M15 6l9 9-9 9"/></svg></a></div>
 </div>
@@ -100,7 +114,7 @@
 <div><a class="logo" href="../../index.html"><img src="../../assets/img/logo/logo-ecorex-claro.svg" alt="ECOREX, inicio" width="166" height="34"></a><p>Plataforma de procesos para empresas que hoy trabajan con WhatsApp, correo y Excel. Un producto de Bitcode, Cali.</p></div>
 <div class="doble"><h3>Productos</h3><ul><li><a href="../../productos/agentes-de-ia/index.html">Agentes de IA</a></li><li><a href="../../productos/cotizacion-y-orden-de-trabajo/index.html">Cotización y orden de trabajo</a></li><li><a href="../../productos/plataformas-de-clientes/index.html">Plataformas de clientes</a></li><li><a href="../../productos/requerimientos-y-compras/index.html">Requerimientos y compras</a></li><li><a href="../../productos/conciliacion-dian/index.html">Conciliación DIAN</a></li><li><a href="../../productos/flujos-de-trabajo/index.html">Flujos de trabajo</a></li><li><a href="../../productos/formularios/index.html">Formularios</a></li><li><a href="../../productos/mantenimiento-de-equipos/index.html">Mantenimiento de equipos</a></li><li><a href="../../productos/contenedores-de-datos/index.html">Contenedores de datos</a></li><li><a href="../../productos/index.html">Todos los productos</a></li></ul></div>
 <div><h3>Contacto</h3><ul><li><a href="https://wa.me/573155202090?text=Hola%2C%20quiero%20conocer%20ECOREX." target="_blank" rel="noopener">WhatsApp 315 520 2090</a></li><li><a href="mailto:comercial@bitcode.com.co">comercial@bitcode.com.co</a></li><li><a href="../../implementacion/index.html">Implementación</a></li><li><a href="../../seguridad/index.html">Seguridad y datos</a></li><li><a href="../../preguntas/index.html">Preguntas</a></li></ul></div>
-</div><div class="final"><span>Propuesta de diseño por CUARSA</span><span>Demostración: las pantallas usan datos ficticios</span></div></div></footer>
+</div><div class="final"><span>Propuesta de diseño por CUARSA</span><span>Demostración: datos ficticios y fotos de referencia</span></div></div></footer>
 <a class="whatsapp" href="https://wa.me/573155202090?text=Hola%2C%20quiero%20conocer%20ECOREX." target="_blank" rel="noopener" data-widget="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#128C4B" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Z"/><path fill="#fff" d="M8.6 6.9c-.3 0-.6 0-.9.4-.4.4-1 1-1 2.2s1 2.5 1.1 2.7c.2.2 1.9 3 4.7 4 2.3.9 2.8.7 3.3.6.5 0 1.6-.6 1.8-1.3.2-.6.2-1.1.2-1.2l-.6-.3-1.7-.8c-.3-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1s-1.100-.4-2-1.200c-.8-.7-1.300-1.500-1.400-1.800s0-.4.1-.5l.4-.5.3-.4v-.5L10 7.400c-.2-.5-.4-.5-.6-.5h-.8Z"/></svg><span>Escribir por WhatsApp</span></a>
 </body>
 </html>

@@ -22,6 +22,17 @@
 .e-con.ruta .placa .elementor-heading-title,.e-con.ruta .placa p{color:var(--tinta)}
 .e-con.ruta .es-pendiente::before{background:var(--via)}.e-con.ruta .es-pendiente::after{border-color:var(--via)}
 
+/* Ruta clara, para las historias sobre fondo blanco. La primera parada lleva es-antes */
+.e-con.ruta.clara .parada::after{border-color:var(--petroleo);background:#fff}
+.e-con.ruta.clara .es-antes::before{background:#B9CDD1}.e-con.ruta.clara .es-antes::after{border-color:#B9CDD1}
+.e-con.ruta.clara .es-actual::after{border-color:var(--senal);background:radial-gradient(circle,var(--petroleo) 0 9px,#fff 10px)}
+
+/* RETRATO: contenedor .retrato > imagen (o video) + título con la clase .placa-cargo */
+.e-con.retrato{position:relative;display:block;padding:0;border-radius:6px;overflow:hidden}
+.e-con.retrato img,.e-con.retrato video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.e-con.retrato .placa-cargo{position:absolute;left:0;bottom:26px;width:auto;max-width:88%;background:var(--senal);padding:11px 18px 12px}
+.e-con.retrato .placa-cargo .elementor-heading-title{color:var(--tinta);font:600 20px/1.1 'Barlow Semi Condensed',sans-serif}
+
 /* TRAMO (landing): contenedor .tramo en fila > 5 contenedores con un título. El actual lleva es-actual */
 .e-con.tramo{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
 .e-con.tramo>.e-con{position:relative;display:block;padding:46px 0 0}

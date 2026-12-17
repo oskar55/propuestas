@@ -1,6 +1,11 @@
 /* ECOREX. Sistema visual "Señalización"
    Colores y fuentes: cárguelos en Elementor > Ajustes del sitio (ver ELEMENTOR.md).
    Cada clase se puede escribir tal cual en "Clases CSS" del contenedor o widget. */
+@font-face{font-family:'Barlow';font-weight:400;font-display:swap;src:url(../fonts/barlow-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow';font-weight:500;font-display:swap;src:url(../fonts/barlow-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(../fonts/barlow-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Semi Condensed';font-weight:600;font-display:swap;src:url(../fonts/barlow-semi-condensed-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Semi Condensed';font-weight:700;font-display:swap;src:url(../fonts/barlow-semi-condensed-latin-700-normal.woff2) format('woff2')}
 :root{
   --petroleo:#073B4A; --tinta:#06252F; --senal:#FFC61A; --vapor:#E6EFF0; --via:#2A7285; --gris:#3E5F69; --claro:#CFE1E5; --blanco:#fff;
   --titulo:'Barlow Semi Condensed',sans-serif; --texto:'Barlow',sans-serif;
@@ -52,7 +57,7 @@ h3{font-size:clamp(24px,2.1vw,30px);line-height:1.1;letter-spacing:-.008em}
 .encabezado .caja{display:flex;align-items:center;gap:36px;min-height:84px}
 .logo{flex:none;display:block}.logo img{height:28px;width:auto}
 .menu{margin-left:auto}.menu>ul{display:flex;align-items:center;gap:30px}
-.menu a,.menu button{font:500 17px/1.2 var(--texto);color:#fff;text-decoration:none;background:none;border:0;padding:10px 0;cursor:pointer}
+.menu a,.menu button{white-space:nowrap;font:500 17px/1.2 var(--texto);color:#fff;text-decoration:none;background:none;border:0;padding:10px 0;cursor:pointer}
 .menu a:not(.boton):hover,.menu button:hover,.menu [aria-current]{box-shadow:inset 0 -3px var(--senal)}
 .menu button::after{content:"";display:inline-block;width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translate(1px,-3px) rotate(45deg);margin-left:9px}
 .menu a.boton{background:var(--senal);color:var(--tinta);font:600 18px/1.1 var(--titulo);padding:12px 18px}
@@ -88,6 +93,34 @@ h3{font-size:clamp(24px,2.1vw,30px);line-height:1.1;letter-spacing:-.008em}
 .con-js .ruta:not(.lista) .es-actual::after{transform:scale(.4)}
 .ruta.lista .es-actual::after{transition:transform .4s cubic-bezier(.3,1.5,.5,1);transition-delay:calc(var(--n)*.3s)}
 
+/* Ruta clara: sobre fondo blanco, para las historias */
+.ruta.clara .parada::after{border-color:var(--petroleo);background:#fff}.ruta.clara .parada span{color:var(--gris)}
+.ruta.clara .es-antes::before{background:#B9CDD1}.ruta.clara .es-antes::after{border-color:#B9CDD1}.ruta.clara .es-antes b{color:var(--gris)}
+.ruta.clara .es-actual::after{border-color:var(--senal);background:radial-gradient(circle,var(--petroleo) 0 9px,#fff 10px)}.ruta.clara .es-actual span{color:var(--tinta)}
+
+/* Retrato: persona en su oficio + placa con el cargo. Con data-video lleno aparece el botón para ver el video */
+.retrato{position:relative;border-radius:6px;overflow:hidden;background:var(--vapor)}
+.retrato img,.retrato video,.retrato iframe{display:block;width:100%;height:100%;aspect-ratio:4/5;object-fit:cover;border:0}
+.retrato figcaption{position:absolute;left:0;bottom:26px;background:var(--senal);color:var(--tinta);font:600 20px/1.1 var(--titulo);padding:11px 18px 12px;max-width:88%}
+.retrato.en-video figcaption,.retrato.en-video .ver{display:none}
+.ver{position:absolute;right:18px;top:18px;display:flex;align-items:center;gap:10px;background:var(--petroleo);color:#fff;border:0;border-radius:var(--radio);font:600 19px/1.1 var(--titulo);padding:13px 17px;cursor:pointer}.ver::before{content:"";border:solid transparent;border-width:8px 0 8px 13px;border-left-color:var(--senal)}
+.historia{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6.4vw,96px);align-items:center}.historia .junto{gap:44px}
+
+/* Personas del inicio */
+.personas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.personas a{display:grid;gap:14px;text-decoration:none;align-content:start;height:100%}
+.personas b{font:600 clamp(23px,1.9vw,27px)/1.12 var(--titulo)}
+.personas a>span{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--via)}.personas svg{width:20px;height:20px;transition:transform .15s}
+.personas a:hover svg{transform:translateX(5px)}.personas a:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.personas .retrato figcaption{font-size:18px;bottom:18px;padding:9px 14px 10px}
+
+/* Diferenciales y precio */
+.cuatro{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,44px)}
+.limites p,.cuatro p{margin-top:10px}.en-petroleo .limites p{color:var(--claro)}.en-petroleo .limites h3{color:var(--senal)}
+.precio{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,88px);align-items:center}
+.cifra{font:700 clamp(72px,10vw,148px)/.86 var(--titulo);letter-spacing:-.03em}.cifra span{display:block;font-size:.27em;line-height:1.1;letter-spacing:-.01em;margin-top:16px}
+.precio .bajada{margin-top:22px}.precio .nota{margin-top:18px}.en-petroleo .precio .nota{color:var(--claro)}
+
 /* Pantallas de la aplicación */
 .pantalla{background:#fff;border-radius:6px;overflow:hidden;outline:1px solid rgba(6,37,47,.16)}
 .en-petroleo .pantalla{outline:0}
@@ -106,13 +139,6 @@ h3{font-size:clamp(24px,2.1vw,30px);line-height:1.1;letter-spacing:-.008em}
 .destino:hover{background:var(--senal);color:var(--tinta)}.destino:hover span{color:var(--tinta)}
 .seccion:not(.en-petroleo) .grupo{border-color:var(--petroleo)}.seccion:not(.en-petroleo) .grupo>:first-child{color:var(--petroleo)}.seccion:not(.en-petroleo) .destino span{color:var(--gris)}.seccion:not(.en-petroleo) .destino:hover span{color:var(--tinta)}
 
-/* Comparación hoy / con ECOREX */
-.antes-despues{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:var(--radio);overflow:hidden}
-.antes-despues>*{padding:20px clamp(18px,2.4vw,34px)}
-.antes-despues h3{padding-block:18px}
-.antes-despues .hoy{background:var(--vapor);color:var(--gris);border-bottom:2px solid #fff}.antes-despues .ahora{background:var(--petroleo);color:#fff;border-bottom:2px solid #0f5062}
-.antes-despues h3.hoy{color:var(--tinta)}.antes-despues h3.ahora{color:var(--senal)}
-
 /* Pestañas */
 .pestanas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
 .pestanas button{background:none;border:2px solid var(--via);border-radius:var(--radio);font:600 20px/1.1 var(--titulo);padding:13px 18px;cursor:pointer;text-align:left}
@@ -127,7 +153,7 @@ h3{font-size:clamp(24px,2.1vw,30px);line-height:1.1;letter-spacing:-.008em}
 .puntos li{position:relative;padding:11px 0 11px 32px}
 .puntos li::before{content:"";position:absolute;left:0;top:19px;width:13px;height:13px;border-radius:50%;border:4px solid var(--via)}
 .puntos.no li::before{border:0;border-radius:0;width:15px;height:15px;top:18px;background:linear-gradient(45deg,transparent 41%,currentColor 41% 59%,transparent 59%),linear-gradient(-45deg,transparent 41%,currentColor 41% 59%,transparent 59%)}
-.limites{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px)}.limites h3{margin-bottom:10px}
+.limites{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px)}.limites h3{margin:0}
 /* Etapas en orden */
 .etapas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative;gap:0}
 .etapas>li{position:relative;padding:74px clamp(20px,3vw,48px) 0 0}
@@ -143,6 +169,7 @@ h3{font-size:clamp(24px,2.1vw,30px);line-height:1.1;letter-spacing:-.008em}
 .acordeon summary::-webkit-details-marker{display:none}
 .acordeon summary::after{content:"";position:absolute;right:6px;top:50%;width:20px;height:20px;margin-top:-10px;background:linear-gradient(currentColor,currentColor) center/20px 4px no-repeat,linear-gradient(currentColor,currentColor) center/4px 20px no-repeat}
 .acordeon details[open] summary::after{background:linear-gradient(currentColor,currentColor) center/20px 4px no-repeat}
+.acordeon details .puntos{padding:0 46px 22px 0;color:var(--gris)}
 .acordeon details p{padding:0 46px 24px 0;max-width:42em;color:var(--gris)}
 
 /* Formulario */
@@ -181,7 +208,7 @@ h3{font-size:clamp(24px,2.1vw,30px);line-height:1.1;letter-spacing:-.008em}
 .whatsapp{position:fixed;right:20px;bottom:20px;z-index:15;background:#fff;color:var(--tinta);border:3px solid var(--petroleo);border-radius:var(--radio);padding:11px;text-decoration:none}.whatsapp:hover{background:var(--vapor)}
 .whatsapp svg{width:34px;height:34px}.whatsapp span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 
-@media(max-width:1080px){
+@media(max-width:1200px){
   .menu{margin:0;position:fixed;inset:72px 0 0;background:var(--tinta);padding:12px var(--margen) 40px;overflow:auto;display:none}
   .menu.abierto{display:block}.menu>ul{display:block}
   .menu>ul>li>a:not(.boton),.menu>ul>li>button{display:block;width:100%;text-align:left;font:600 25px/1.2 var(--titulo);padding:15px 0}
@@ -193,13 +220,13 @@ h3{font-size:clamp(24px,2.1vw,30px);line-height:1.1;letter-spacing:-.008em}
   .abrir svg{width:30px;height:30px}
   .pie-sitio .columnas{grid-template-columns:1fr 1fr}
 }
+@media(max-width:1080px){.personas,.cuatro{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:820px){
   body{font-size:18px}
-  .dos,.dos.ancha-izq,.dos.ancha-der,.grupo,.hace,.limites,.formulario,.cierre .caja{grid-template-columns:minmax(0,1fr)}
+  .cuatro{grid-template-columns:minmax(0,1fr)}.historia .retrato img,.historia .retrato video{aspect-ratio:1/1}
+  .personas{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(74%,290px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--margen)*-1);padding-inline:var(--margen);scroll-padding-inline:var(--margen)}.personas li{scroll-snap-align:start}
+  .dos,.dos.ancha-izq,.dos.ancha-der,.grupo,.hace,.limites,.historia,.precio,.formulario,.cierre .caja{grid-template-columns:minmax(0,1fr)}
   .grupo{gap:14px;padding:28px 0}
-  .antes-despues{grid-template-columns:minmax(0,1fr)}.antes-despues h3{display:none}
-  .antes-despues .hoy{border:0;padding-bottom:14px}.antes-despues .ahora{margin-bottom:14px;border:0}
-  .antes-despues .hoy::before,.antes-despues .ahora::before{display:block;font:600 18px/1.3 var(--titulo)}.antes-despues .hoy::before{content:"Hoy";color:var(--tinta)}.antes-despues .ahora::before{content:"Con ECOREX";color:var(--senal)}
   .etapas{grid-template-columns:minmax(0,1fr)}.etapas>li{padding:6px 0 40px 82px}.etapas>li::before,.etapas>li:last-child::before{left:20px;right:auto;top:0;width:14px;height:100%;background:var(--senal)}.etapas>li:last-child::before{display:none}.etapas>li:last-child{padding-bottom:0}
   .ruta{--x:21px;--linea:12px}.parada{padding-left:66px;--paso:34px}.parada.es-actual::after{width:54px;height:54px;left:calc(var(--x) - 27px);border-width:10px}
   .pantalla.ancha{overflow-x:auto}.pantalla.ancha img{width:760px;max-width:none}

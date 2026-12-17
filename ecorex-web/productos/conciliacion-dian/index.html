@@ -11,8 +11,7 @@
 <meta property="og:title" content="Conciliación DIAN | ECOREX"><meta property="og:description" content="Un robot entra al portal de la DIAN todos los días, trae las facturas electrónicas de compra con su PDF y su XML y las cruza con su ERP. Su equipo se ocupa solo de las que no cuadran.">
 <meta property="og:url" content="https://oskar55.github.io/propuestas/ecorex-web/productos/conciliacion-dian/"><meta property="og:image" content="https://oskar55.github.io/propuestas/ecorex-web/assets/img/og-ecorex.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../assets/img/logo/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../assets/img/logo/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/css/styles.css">
 <script src="../../assets/js/main.js" defer></script>
 </head>
@@ -24,7 +23,7 @@
 <nav class="menu" id="menu" aria-label="Principal" data-widget="mega-menu"><ul>
 <li><button type="button" aria-expanded="false" aria-controls="panel-productos" aria-current="true">Productos</button>
 <div class="panel" id="panel-productos"><div class="caja"><div><h3>Vender</h3><a href="../../productos/agentes-de-ia/index.html">Agentes de IA</a><a href="../../productos/cotizacion-y-orden-de-trabajo/index.html">Cotización y orden de trabajo</a><a href="../../productos/plataformas-de-clientes/index.html">Plataformas de clientes</a></div><div><h3>Comprar y pagar</h3><a href="../../productos/requerimientos-y-compras/index.html">Requerimientos y compras</a><a href="../../productos/conciliacion-dian/index.html">Conciliación DIAN</a></div><div><h3>Operar</h3><a href="../../productos/flujos-de-trabajo/index.html">Flujos de trabajo</a><a href="../../productos/formularios/index.html">Formularios</a><a href="../../productos/mantenimiento-de-equipos/index.html">Mantenimiento de equipos</a></div><div><h3>Conectar los datos</h3><a href="../../productos/contenedores-de-datos/index.html">Contenedores de datos</a></div></div><div class="caja" style="display:block;margin-top:18px"><a class="enlace" href="../../productos/index.html" style="display:inline-block">Comparar todos los productos</a></div></div></li>
-<li><a href="../../implementacion/index.html">Implementación</a></li>
+<li><a href="../../implementacion/index.html">Implementación y precio</a></li>
 <li><a href="../../seguridad/index.html">Seguridad y datos</a></li>
 <li><a href="../../preguntas/index.html">Preguntas</a></li>
 <li><a class="boton" href="../../contacto/index.html">Agendar demostración</a></li>
@@ -43,6 +42,17 @@
 </div>
 </section>
 
+<!-- Sección: Historia -->
+<section class="seccion " data-seccion="Historia" data-widget="container">
+<div class="caja">
+<div class="historia"><figure class="retrato" data-widget="image" data-video=""><img src="../../assets/img/persona-conciliacion-dian.webp" alt="Mujer en su escritorio frente a un portátil" width="960" height="1200" loading="lazy"><figcaption>Auxiliar de cuentas por pagar</figcaption></figure><div class="junto"><h2 data-widget="heading">Pasaba la mañana bajando facturas</h2><ol class="ruta clara" data-widget="container" data-nota="cada parada es un contenedor con un título y un texto">
+  <li class="parada es-antes" data-widget="container"><div><b data-widget="heading">Antes</b><span data-widget="text-editor">Una por una, del portal a Excel. Y el proveedor llama por la que no bajó.</span></div></li>
+  <li class="parada" data-widget="container"><div><b data-widget="heading">Con ECOREX</b><span data-widget="text-editor">El robot entró a la DIAN a la hora programada. Ella aplica las reglas y lo que cuadra queda conciliado.</span></div></li>
+  <li class="parada es-actual" data-widget="container"><div class="placa" data-widget="container"><b data-widget="heading">Ahora</b><span data-widget="text-editor">Trabaja solo las que no cuadran, cada una con su responsable.</span></div></li>
+</ol></div></div>
+</div>
+</section>
+
 <!-- Sección: Cómo se ve -->
 <section class="seccion en-vapor" data-seccion="Cómo se ve" data-widget="container">
 <div class="caja">
@@ -57,24 +67,28 @@
 </div>
 </section>
 
-<!-- Sección: Qué hace -->
-<section class="seccion " data-seccion="Qué hace" data-widget="container">
+<!-- Sección: Qué gana -->
+<section class="seccion " data-seccion="Qué gana" data-widget="container">
 <div class="caja">
-<div class="cabeza"><h2 data-widget="heading">Qué hace</h2></div><ul class="hace"><li data-widget="container"><h3 data-widget="heading">Descarga solo</h3><p data-widget="text-editor">Corrida diaria y un barrido semanal para recuperar lo que faltó.</p></li><li data-widget="container"><h3 data-widget="heading">Lee el XML</h3><p data-widget="text-editor">Montos, IVA, retenciones, forma de pago y la orden de compra que citó el proveedor.</p></li><li data-widget="container"><h3 data-widget="heading">Cruza con sus reglas</h3><p data-widget="text-editor">Se editan sin programar y se prueban antes de aplicarlas.</p></li><li data-widget="container"><h3 data-widget="heading">Marca lo raro</h3><p data-widget="text-editor">Si hay dos coincidencias, avisa la inconsistencia y usted escoge.</p></li><li data-widget="container"><h3 data-widget="heading">Convierte la excepción en tarea</h3><p data-widget="text-editor">Con responsable, formulario prellenado y el PDF adjunto.</p></li><li data-widget="container"><h3 data-widget="heading">Propone a quién enviarla</h3><p data-widget="text-editor">La IA sugiere el responsable según sus reglas y una persona confirma.</p></li></ul>
+<div class="cabeza"><h2 data-widget="heading">Qué gana su equipo</h2></div><ul class="hace"><li data-widget="container"><h3 data-widget="heading">Descarga solo</h3><p data-widget="text-editor">Corrida diaria y un barrido semanal para recuperar lo que faltó.</p></li><li data-widget="container"><h3 data-widget="heading">Lee el XML</h3><p data-widget="text-editor">Montos, IVA, retenciones, forma de pago y la orden de compra que citó el proveedor.</p></li><li data-widget="container"><h3 data-widget="heading">Marca lo raro</h3><p data-widget="text-editor">Si hay dos coincidencias, avisa la inconsistencia y usted escoge.</p></li><li data-widget="container"><h3 data-widget="heading">Convierte la excepción en tarea</h3><p data-widget="text-editor">Con responsable, formulario prellenado y el PDF adjunto.</p></li></ul>
 </div>
 </section>
 
-<!-- Sección: Condiciones -->
-<section class="seccion en-vapor" data-seccion="Condiciones" data-widget="container">
+<!-- Sección: Qué lo hace distinto -->
+<section class="seccion en-petroleo" data-seccion="Qué lo hace distinto" data-widget="container">
 <div class="caja">
-<div class="dos"><div class="junto" style="align-content:start"><h2 data-widget="heading">Qué necesita de su parte</h2><ul class="puntos" data-widget="icon-list"><li>Acceso del representante legal al portal de la DIAN.</li><li>Un buzón de Microsoft 365 donde llegue el enlace de ingreso.</li><li>Un equipo Windows encendido a la hora del robot.</li><li>Las órdenes de compra de su ERP para el cruce.</li></ul><p><strong>Salida en vivo: 5 semanas</strong> desde la reunión de inicio, sujeto a la entrega de datos y accesos.</p></div><div class="junto" style="align-content:start"><h2 data-widget="heading">Qué no hace</h2><ul class="puntos no" data-widget="icon-list"><li>No garantiza el 100 % de los documentos en cada corrida: depende del portal de la DIAN.</li><li>No es un sistema contable. La entrega automática al suyo se cotiza aparte.</li><li>La comparación con su proveedor tecnológico hoy solo existe para NEWTON.</li></ul></div></div>
+<div class="cabeza"><h2 data-widget="heading">Qué lo hace distinto</h2></div><div class="limites"><div data-widget="container"><h3 data-widget="heading">Nunca la misma factura dos veces</h3><p data-widget="text-editor">Cada una se reconoce por su código único. Las repetidas se saltan.</p></div><div data-widget="container"><h3 data-widget="heading">Su decisión manda</h3><p data-widget="text-editor">Si usted aprobó o rechazó a mano, ninguna regla lo cambia.</p></div><div data-widget="container"><h3 data-widget="heading">Una factura, una tarea</h3><p data-widget="text-editor">No hay dos personas autorizando lo mismo.</p></div></div>
 </div>
 </section>
 
-<!-- Sección: Preguntas -->
-<section class="seccion " data-seccion="Preguntas" data-widget="container">
+<!-- Sección: Antes de decidir -->
+<section class="seccion " data-seccion="Antes de decidir" data-widget="container">
 <div class="caja">
-<div class="dos ancha-der"><div><h2 data-widget="heading">Lo que suelen preguntar</h2></div><div class="acordeon" data-widget="nested-accordion">
+<div class="dos ancha-der"><div><h2 data-widget="heading">Antes de decidir</h2></div><div class="acordeon" data-widget="nested-accordion">
+<details><summary>¿Cuánto cuesta?</summary><p>$650.000 al mes por empresa: la suscripción base de $600.000 más $50.000 de este producto. La implementación es un pago único de $4.500.000 más IVA.</p></details>
+<details><summary>¿Cuánto tarda?</summary><p>5 semanas hasta la salida en vivo, desde la reunión de inicio y sujetas a la entrega de datos y accesos.</p></details>
+<details><summary>¿Qué necesita de mi parte?</summary><ul class="puntos" data-widget="icon-list"><li>Acceso del representante legal al portal de la DIAN.</li><li>Un buzón de Microsoft 365 donde llegue el enlace de ingreso.</li><li>Un equipo Windows encendido a la hora del robot.</li><li>Las órdenes de compra de su ERP para el cruce.</li></ul></details>
+<details><summary>¿Qué no hace?</summary><ul class="puntos no" data-widget="icon-list"><li>No garantiza el 100 % de los documentos en cada corrida: depende del portal de la DIAN.</li><li>No es un sistema contable. La entrega automática al suyo se cotiza aparte.</li><li>La comparación con su proveedor tecnológico hoy solo existe para NEWTON.</li></ul></details>
 <details><summary>Mi ERP ya recibe las facturas. ¿Para qué esto?</summary><p>Recibirlas no es cruzarlas. ECOREX las trae de la DIAN, las compara con sus órdenes de compra y le pone responsable a las que no cuadran. Su ERP sigue contabilizando.</p></details>
 <details><summary>¿Guardan la clave de la DIAN?</summary><p>No. El ingreso usa el enlace temporal que la DIAN envía al correo de la empresa.</p></details>
 <details><summary>¿Y si la DIAN cambia el portal?</summary><p>El ajuste del robot está incluido en el soporte.</p></details>
@@ -83,7 +97,7 @@
 </section>
 
 <!-- Sección: Productos relacionados -->
-<section class="seccion en-petroleo" data-seccion="Productos relacionados" data-widget="container">
+<section class="seccion en-vapor" data-seccion="Productos relacionados" data-widget="container">
 <div class="caja">
 <div class="cabeza"><h2 data-widget="heading">Se entiende bien con</h2></div><div class="relacionados"><a class="destino" href="../../productos/requerimientos-y-compras/index.html" data-widget="icon-box"><span style="margin:0;color:inherit"><b>Requerimientos y compras</b><span>Agrupa lo que piden las áreas, compara proveedores y arma la orden.</span></span><svg viewBox="0 0 30 30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><path d="M4 15h20M15 6l9 9-9 9"/></svg></a><a class="destino" href="../../productos/contenedores-de-datos/index.html" data-widget="icon-box"><span style="margin:0;color:inherit"><b>Contenedores de datos</b><span>Trae los datos de su ERP, de su base local o de Excel y los mantiene al día.</span></span><svg viewBox="0 0 30 30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><path d="M4 15h20M15 6l9 9-9 9"/></svg></a><a class="destino" href="../../productos/plataformas-de-clientes/index.html" data-widget="icon-box"><span style="margin:0;color:inherit"><b>Plataformas de clientes</b><span>Un robot revisa los portales de sus clientes grandes y arma la oferta.</span></span><svg viewBox="0 0 30 30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><path d="M4 15h20M15 6l9 9-9 9"/></svg></a></div>
 </div>
@@ -100,7 +114,7 @@
 <div><a class="logo" href="../../index.html"><img src="../../assets/img/logo/logo-ecorex-claro.svg" alt="ECOREX, inicio" width="166" height="34"></a><p>Plataforma de procesos para empresas que hoy trabajan con WhatsApp, correo y Excel. Un producto de Bitcode, Cali.</p></div>
 <div class="doble"><h3>Productos</h3><ul><li><a href="../../productos/agentes-de-ia/index.html">Agentes de IA</a></li><li><a href="../../productos/cotizacion-y-orden-de-trabajo/index.html">Cotización y orden de trabajo</a></li><li><a href="../../productos/plataformas-de-clientes/index.html">Plataformas de clientes</a></li><li><a href="../../productos/requerimientos-y-compras/index.html">Requerimientos y compras</a></li><li><a href="../../productos/conciliacion-dian/index.html">Conciliación DIAN</a></li><li><a href="../../productos/flujos-de-trabajo/index.html">Flujos de trabajo</a></li><li><a href="../../productos/formularios/index.html">Formularios</a></li><li><a href="../../productos/mantenimiento-de-equipos/index.html">Mantenimiento de equipos</a></li><li><a href="../../productos/contenedores-de-datos/index.html">Contenedores de datos</a></li><li><a href="../../productos/index.html">Todos los productos</a></li></ul></div>
 <div><h3>Contacto</h3><ul><li><a href="https://wa.me/573155202090?text=Hola%2C%20quiero%20conocer%20ECOREX." target="_blank" rel="noopener">WhatsApp 315 520 2090</a></li><li><a href="mailto:comercial@bitcode.com.co">comercial@bitcode.com.co</a></li><li><a href="../../implementacion/index.html">Implementación</a></li><li><a href="../../seguridad/index.html">Seguridad y datos</a></li><li><a href="../../preguntas/index.html">Preguntas</a></li></ul></div>
-</div><div class="final"><span>Propuesta de diseño por CUARSA</span><span>Demostración: las pantallas usan datos ficticios</span></div></div></footer>
+</div><div class="final"><span>Propuesta de diseño por CUARSA</span><span>Demostración: datos ficticios y fotos de referencia</span></div></div></footer>
 <a class="whatsapp" href="https://wa.me/573155202090?text=Hola%2C%20quiero%20conocer%20ECOREX." target="_blank" rel="noopener" data-widget="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#128C4B" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Z"/><path fill="#fff" d="M8.6 6.9c-.3 0-.6 0-.9.4-.4.4-1 1-1 2.2s1 2.5 1.1 2.7c.2.2 1.9 3 4.7 4 2.3.9 2.8.7 3.3.6.5 0 1.6-.6 1.8-1.3.2-.6.2-1.1.2-1.2l-.6-.3-1.7-.8c-.3-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1s-1.100-.4-2-1.200c-.8-.7-1.300-1.500-1.400-1.800s0-.4.1-.5l.4-.5.3-.4v-.5L10 7.400c-.2-.5-.4-.5-.6-.5h-.8Z"/></svg><span>Escribir por WhatsApp</span></a>
 </body>
 </html>

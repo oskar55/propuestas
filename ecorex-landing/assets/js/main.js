@@ -28,6 +28,18 @@
     rutas.forEach(function (r) { ob.observe(r); });
   } else rutas.forEach(function (r) { r.classList.add('lista'); });
 
+  /* Retratos con video: ponga la dirección (.mp4 o YouTube) en data-video y aparece el botón */
+  $$('.retrato[data-video]').forEach(function (f) {
+    var v = f.dataset.video; if (!v) return;
+    var b = d.createElement('button'); b.type = 'button'; b.className = 'ver'; b.textContent = 'Ver la historia'; f.appendChild(b);
+    b.addEventListener('click', function () {
+      var yt = v.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/), m = d.createElement(yt ? 'iframe' : 'video');
+      if (yt) { m.src = 'https://www.youtube-nocookie.com/embed/' + yt[1] + '?autoplay=1&rel=0'; m.allow = 'autoplay; fullscreen'; m.title = 'Historia en video'; }
+      else { m.src = v; m.controls = true; m.autoplay = true; m.playsInline = true; }
+      f.classList.add('en-video'); $('img', f).replaceWith(m); m.focus();
+    });
+  });
+
   /* Pestañas con teclado */
   function elegir(tabs, t, foco) {
     tabs.forEach(function (x) { var s = x === t; x.setAttribute('aria-selected', s); x.tabIndex = s ? 0 : -1; $('#' + x.getAttribute('aria-controls')).hidden = !s; });
