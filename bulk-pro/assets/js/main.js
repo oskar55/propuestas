@@ -172,6 +172,72 @@
     reveals.forEach(function (el) { ro.observe(el); });
   }
 
+
+  /* =====================================================
+     Parallax, texto que se ilumina y titular que crece
+     (todo desactivado con "reducir movimiento")
+     ===================================================== */
+  if (!reduceMotion) {
+    var vh = window.innerHeight;
+    var desktop = window.matchMedia('(min-width: 900px) and (pointer: fine)').matches;
+    var amp = desktop ? 1 : 0.55;
+    var plx = $$('[data-parallax]').map(function (el) {
+      return { el: el, k: parseFloat(el.getAttribute('data-parallax')) || 0, m: parseFloat(el.getAttribute('data-mouse') || '0') };
+    });
+    var slides = $$('[data-slide]').map(function (el) { return { el: el, k: parseFloat(el.getAttribute('data-slide')) }; });
+    var grow = $('[data-grow]');
+    var mx = 0, my = 0, tmx = 0, tmy = 0;
+
+    // Palabras del problema: se iluminan según avanza el scroll
+    var words = [];
+    $$('[data-words]').forEach(function (p) {
+      var parts = p.textContent.trim().split(/\s+/);
+      p.textContent = '';
+      parts.forEach(function (w, i) {
+        var sp = document.createElement('span'); sp.className = 'w'; sp.textContent = w;
+        p.appendChild(sp); if (i < parts.length - 1) p.appendChild(document.createTextNode(' '));
+        words.push(sp);
+      });
+    });
+    var wordsBox = $('[data-words]');
+
+    if (desktop) {
+      window.addEventListener('mousemove', function (e) {
+        tmx = (e.clientX / window.innerWidth - 0.5) * 2;
+        tmy = (e.clientY / window.innerHeight - 0.5) * 2;
+      }, { passive: true });
+    }
+    window.addEventListener('resize', function () { vh = window.innerHeight; }, { passive: true });
+
+    var frame = function () {
+      mx += (tmx - mx) * 0.08; my += (tmy - my) * 0.08;
+      plx.forEach(function (p) {
+        var r = p.el.getBoundingClientRect();
+        if (r.bottom < -200 || r.top > vh + 200) return;
+        var off = (r.top + r.height / 2 - vh / 2) * p.k * amp;
+        p.el.style.translate = (mx * p.m).toFixed(1) + 'px ' + (off + my * p.m * 0.6).toFixed(1) + 'px';
+      });
+      slides.forEach(function (sl) {
+        var r = sl.el.parentNode.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > vh) return;
+        sl.el.style.translate = ((r.top - vh / 2) * sl.k).toFixed(1) + 'px 0';
+      });
+      if (wordsBox && words.length) {
+        var r = wordsBox.getBoundingClientRect();
+        var prog = Math.min(1, Math.max(0, (vh * 0.85 - r.top) / (vh * 0.5)));
+        var lit = Math.round(prog * words.length);
+        for (var i = 0; i < words.length; i++) words[i].classList.toggle('on', i < lit);
+      }
+      if (grow) {
+        var g = grow.getBoundingClientRect();
+        var q = Math.min(1, Math.max(0, (vh - g.top) / (vh * 0.6)));
+        grow.style.scale = (0.86 + 0.14 * q).toFixed(3);
+      }
+      requestAnimationFrame(frame);
+    };
+    requestAnimationFrame(frame);
+  }
+
   /* =====================================================
      Cuenta regresiva al inicio de la beta
      ===================================================== */
@@ -200,6 +266,7 @@
       parts.h.textContent = fmt(Math.floor((sec % 86400) / 3600));
       parts.m.textContent = fmt(Math.floor((sec % 3600) / 60));
       parts.s.textContent = fmt(sec % 60);
+      if (!reduceMotion) { parts.s.classList.remove('tick'); void parts.s.offsetWidth; parts.s.classList.add('tick'); }
     };
     tick();
     cdTimer = setInterval(tick, 1000);

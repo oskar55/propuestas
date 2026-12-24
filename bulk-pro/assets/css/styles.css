@@ -463,8 +463,66 @@ strong { font-weight: 600; color: var(--tiza); }
 .mbar.is-on { transform: translateY(0); }
 @media (min-width: 768px) { .mbar { display: none; } }
 
-/* ---------- Aparición al hacer scroll (solo con JS) ---------- */
-.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .4s ease, transform .4s ease; }
+/* ---------- Animaciones y parallax ---------- */
+.hero__glow, .close__glow {
+  position: absolute; pointer-events: none; border-radius: 50%;
+  background: radial-gradient(circle, rgba(232, 93, 4, 0.32), transparent 62%);
+  will-change: translate;
+}
+.hero__glow { width: 900px; height: 900px; right: -220px; top: -260px; }
+.sec--close { position: relative; overflow: hidden; }
+.close__glow { width: 1000px; height: 1000px; left: 50%; bottom: -700px; margin-left: -500px; }
+.close { position: relative; }
+[data-parallax] { will-change: translate; }
+
+/* Entrada del hero: el titular se revela por líneas y los celulares suben */
+.hero__title .lm { display: block; clip-path: inset(-0.3em -0.1em -0.3em -0.1em); }
+.hero__title .lm > span { display: block; }
+.js .hero__title .lm > span { animation: lineIn 0.9s cubic-bezier(.2,.8,.2,1) both; }
+.js .hero__title .lm:nth-child(2) > span { animation-delay: 0.14s; }
+.js .hero .tag { animation: fadeUp 0.6s ease both; }
+.js .hero__sub { animation: fadeUp 0.7s 0.45s ease both; }
+.js .hero__cta { animation: fadeUp 0.7s 0.6s ease both; }
+.js .phone--hero { animation: phoneIn 1.1s 0.25s cubic-bezier(.2,.8,.2,1) both, floatA 6s 1.6s ease-in-out infinite; }
+.js .phone--back { animation: phoneBackIn 1.1s 0.45s cubic-bezier(.2,.8,.2,1) both, floatB 7s 1.8s ease-in-out infinite; }
+.js .hero__glow { animation: glowPulse 8s ease-in-out infinite; }
+@keyframes lineIn { from { transform: translateY(110%); } to { transform: none; } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes phoneIn { from { opacity: 0; transform: translateY(120px) rotate(-6deg); } to { opacity: 1; transform: none; } }
+@keyframes phoneBackIn { from { opacity: 0; transform: translateY(160px) rotate(14deg); } to { opacity: 1; transform: rotate(4deg); } }
+@keyframes floatA { 0%, 100% { transform: none; } 50% { transform: translateY(-12px); } }
+@keyframes floatB { 0%, 100% { transform: rotate(4deg); } 50% { transform: rotate(5deg) translateY(10px); } }
+@keyframes glowPulse { 0%, 100% { opacity: 1; scale: 1; } 50% { opacity: 0.7; scale: 1.12; } }
+
+/* Problema: palabra gigante que se desliza y texto que se ilumina al leer */
+.sec--problem { position: relative; overflow: hidden; }
+.problem { position: relative; z-index: 1; }
+.ghost {
+  position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 0.1em;
+  pointer-events: none; user-select: none;
+  font-family: var(--f-title); font-weight: 800; text-transform: uppercase; line-height: 0.9;
+  font-size: clamp(90px, 16vw, 230px); white-space: nowrap;
+}
+.ghost span { display: block; will-change: translate; }
+.ghost span:first-child { color: transparent; -webkit-text-stroke: 1.5px rgba(214, 69, 69, 0.22); }
+.ghost span:last-child { color: transparent; -webkit-text-stroke: 1.5px rgba(232, 93, 4, 0.22); margin-left: -30%; }
+.js [data-words] .w { opacity: 0.18; transition: opacity 0.25s linear; }
+.js [data-words] .w.on { opacity: 1; color: var(--tiza); }
+
+/* Cierre: el titular crece al entrar */
+[data-grow] { will-change: scale; transform-origin: 50% 50%; }
+
+/* Cuenta regresiva: los segundos saltan */
+.cd .num.tick { animation: tick 0.35s ease; }
+@keyframes tick { 0% { transform: translateY(-30%); opacity: 0.2; } 100% { transform: none; opacity: 1; } }
+
+/* Botones: brillo y leve elevación */
+.btn--lg { box-shadow: 0 10px 30px -10px rgba(232, 93, 4, 0.6); }
+.btn--lg:hover { box-shadow: 0 16px 40px -10px rgba(232, 93, 4, 0.8); }
+
+/* Aparición al hacer scroll (solo con JS) */
+.js .reveal { opacity: 0; transform: translateY(40px) scale(0.98); transition: opacity .7s ease, transform .8s cubic-bezier(.2,.8,.2,1); }
+.js .pillars .reveal:nth-child(2) { transition-delay: .12s; } .js .pillars .reveal:nth-child(3) { transition-delay: .24s; }
 .js .reveal.is-in { opacity: 1; transform: none; }
 
 /* ---------- Movimiento reducido ---------- */
@@ -472,5 +530,7 @@ strong { font-weight: 600; color: var(--tiza); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
+  [data-parallax], .ghost span, [data-grow] { translate: none !important; scale: none !important; }
+  .js [data-words] .w { opacity: 1; }
   .btn:hover { transform: none; }
 }
