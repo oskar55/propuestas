@@ -166,7 +166,7 @@ strong { font-weight: 600; color: var(--tiza); }
 .hero__title {
   font-size: clamp(40px, 1.2rem + 5.4vw, 76px);
   line-height: 0.95;
-  max-width: 16ch;
+  max-width: 13em;
 }
 .hero__title-b { display: block; color: var(--naranja); }
 .hero__sub { color: var(--niebla); font-size: 1.0625em; max-width: 52ch; }
@@ -241,6 +241,11 @@ strong { font-weight: 600; color: var(--tiza); }
   font-size: clamp(26px, 1rem + 2.4vw, 42px);
   max-width: 24ch; text-wrap: balance; color: var(--tiza);
 }
+
+.problem { display: grid; gap: 22px; max-width: 900px; }
+.problem .h2 { margin: 0; max-width: 26ch; }
+.problem .lead { font-size: 1.125em; }
+.also { margin: 48px auto 0; max-width: 60ch; text-align: center; color: var(--niebla); font-size: 16px; }
 
 /* Costo */
 .sec--cost { background: var(--carbon); border-block: 1px solid var(--hierro); }
