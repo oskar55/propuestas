@@ -528,8 +528,9 @@ strong { font-weight: 600; color: var(--tiza); }
 /* ---------- Movimiento reducido ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-  .js .reveal { opacity: 1; transform: none; }
+  *, *::before, *::after { animation: none !important; }
+  .btn, .ring__bar, .mbar, .faq summary .ico { transition: none !important; }
+  .js .reveal { transform: none; transition: opacity .6s ease !important; }
   [data-parallax], .ghost span, [data-grow] { translate: none !important; scale: none !important; }
   .js [data-words] .w { opacity: 1; }
   .btn:hover { transform: none; }

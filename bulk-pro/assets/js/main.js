@@ -158,7 +158,7 @@
      Aparición suave al hacer scroll (una sola vez)
      ===================================================== */
   var reveals = $$('.reveal');
-  if (!hasIO || reduceMotion) {
+  if (!hasIO) {
     reveals.forEach(function (el) { el.classList.add('is-in'); });
   } else {
     var ro = new IntersectionObserver(function (entries, obs) {
@@ -180,7 +180,7 @@
   if (!reduceMotion) {
     var vh = window.innerHeight;
     var desktop = window.matchMedia('(min-width: 900px) and (pointer: fine)').matches;
-    var amp = desktop ? 1 : 0.55;
+    var amp = desktop ? 1 : 0.9;
     var plx = $$('[data-parallax]').map(function (el) {
       return { el: el, k: parseFloat(el.getAttribute('data-parallax')) || 0, m: parseFloat(el.getAttribute('data-mouse') || '0') };
     });
