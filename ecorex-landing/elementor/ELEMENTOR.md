@@ -1,78 +1,32 @@
 # ECOREX landing: montaje en Elementor Pro por MCP
 
-Este documento está escrito para la persona o el agente que va a reconstruir la demo en WordPress. El HTML es la referencia visual. `mapa.json` trae el contenido por sección y widget.
+Use los mismos ajustes del sitio, fuentes, botones y CSS que la web completa (ver ELEMENTOR.md de `ecorex-web`). Esta página es una sola plantilla de lienzo, sin el encabezado del sitio.
 
-## Archivos
-- `mapa.json`: una página. Cada sección lista sus widgets en orden, con textos, enlaces, imágenes y clases. No es una plantilla importable de Elementor: es la fuente de contenido para crearlas.
-- `ecorex-elementor.css`: la ruta, el tramo y las etapas, que no existen como control nativo. Se pega en Ajustes del sitio > CSS personalizado.
-- `CREDITOS-FOTOS.md`: autor de cada foto y tratamiento aplicado.
-- `../assets/img/logo/`: logo en SVG y PNG. WordPress bloquea SVG por defecto; use el PNG o active la carga de SVG en Elementor.
-
-## 1. Ajustes del sitio (hágalo primero)
-| Color global | Valor |
-|---|---|
-| Primario, Petróleo | `#073B4A` |
-| Secundario, Vía | `#2A7285` |
-| Texto, Tinta | `#06252F` |
-| Acento, Señal | `#FFC61A` |
-| Vapor (fondo claro) | `#E6EFF0` |
-| Gris (texto suave) | `#3E5F69` |
-
-| Fuente global | Familia | Peso | Escritorio / celular |
+## Secciones, en orden
+| # | Sección | Fondo | Qué lleva |
 |---|---|---|---|
-| H1 | Barlow Semi Condensed | 700 | 117 / 54 px, interlineado 0,9 |
-| H2 | Barlow Semi Condensed | 700 | 64 / 36 px, interlineado 1 |
-| H3 | Barlow Semi Condensed | 700 | 30 / 24 px, interlineado 1,1 |
-| Bajada | Barlow | 400 | 22 / 19 px, interlineado 1,5 |
-| Texto | Barlow | 400 | 19 / 18 px, interlineado 1,55 |
-| Botón | Barlow Semi Condensed | 600 | 20 px |
+| 1 | Bienvenida (`#inicio`) | Niebla + `reticula` | Etiqueta, H1 con subrayado, bajada, botón, diagrama y tarjeta de caso. Cambia según `?tema` |
+| 2 | Los cuatro problemas | Blanco | Cuatro tarjetas-botón: pedidos, facturas, compras y mensajes |
+| 3 | Cómo funciona (`#como`) | Niebla | Retrato, antes / con ECOREX / ahora y tarjeta de caso del problema escogido |
+| 4 | La IA propone | Blanco | Tres pasos con la persona que aprueba y el chat con "Asistente ECOREX" |
+| 5 | Convive con lo que ya funciona | Niebla + `reticula` | ERP, WhatsApp y "Un dato, varios usos", con íconos de línea |
+| 6 | Empresas que ya lo usan | Blanco | Solo los nombres AGROMETALICAS y SOLDARCO, sin logos ni cifras |
+| 7 | Primeras semanas | Niebla | Cinco etapas numeradas |
+| 8 | Precio | Blanco | $600.000 al mes por empresa, con la implementación aparte |
+| 9 | Preguntas | Niebla | Acordeón |
+| 10 | Agendar demostración (`#agendar`) | Azul acero | Formulario en tarjeta blanca |
 
-Ancho de contenido 1264 px. Margen lateral 88 px en escritorio y 23 px en celular. Aire vertical de sección 120 / 64 px. Radio 4 px en botones y campos. Puntos de quiebre: 820 px (celular) y 1000 px (tramo).
+## `?tema=` (enlaces de campaña)
+`?tema=pedidos`, `?tema=facturas`, `?tema=compras` y `?tema=mensajes` cambian el titular, el texto y el diagrama del inicio, la historia de "Cómo funciona" y la opción del formulario. Cada variante está en un `<template data-tema>` al final de `index.html`; `mapa.json` solo trae la de pedidos.
 
-## 2. Página
-Use la plantilla de página **Elementor Canvas**, sin el encabezado ni el pie del sitio. Secciones en orden: Encabezado, Bienvenida y formulario, ¿Dónde se le enreda?, Pantalla real, Por qué es distinto, Cómo se empieza, Precio, Preguntas, Cierre y Pie de página.
+En Elementor hay dos formas de hacerlo:
+1. **Una página por tema** (recomendada). Duplique la landing cuatro veces con los textos de cada `<template>` y apunte cada anuncio a su página.
+2. **Una sola página.** Pegue los cuatro `<template>` en un widget HTML y cargue `main.js`.
 
-La portada va en dos columnas (7 y 5). El `.tramo` se oculta en tableta y celular. En celular hay un botón fijo abajo que aparece cuando el formulario sale de la pantalla: con Elementor, un contenedor fijo con efecto de desplazamiento, o el bloque `fijo` de `../assets/js/main.js`.
+La medición envía `tema` en cada evento (ver MEDICION.md).
 
-### Un enlace por anuncio
-La misma página abre la pestaña y marca la opción del formulario que correspondan al anuncio:
-
-| Anuncio | Enlace |
-|---|---|
-| Cotizaciones y pedidos | `?tema=pedidos` |
-| Facturas de compra | `?tema=facturas` |
-| Compras a proveedores | `?tema=compras` |
-| Mensajes de clientes | `?tema=mensajes` |
-
-En WordPress se replica con un widget HTML que lea el parámetro y haga clic en la pestaña.
-
-## 3. Equivalencias
-| En el HTML (`data-widget`) | Widget de Elementor |
-|---|---|
-| `container` | Contenedor flex o grid |
-| `heading`, `text-editor`, `button`, `image` | El del mismo nombre |
-| `icon-list` (`.puntos`) | Lista de iconos |
-| `nested-tabs` | Pestañas anidadas |
-| `nested-accordion` | Acordeón |
-| `form` | Formulario Pro |
-
-Fondos por clase de sección: `en-petroleo`, `en-vapor`, `en-amarillo`; sin clase es blanco. Los nombres corresponden a los widgets de la versión 3 de Elementor. Antes de empezar, pida al MCP la lista de widgets disponibles y ajuste los que cambien.
-
-## 4. La ruta
-Contenedor `.ruta` con un contenedor `.parada` por paso. Cada parada lleva un título H3 y un texto. La parada `es-actual` tiene dentro un contenedor `.placa` con ambos. En `es-decision` el rombo sale solo. La animación de la línea es opcional; sin ella la ruta se ve completa.
-
-## 5. Historias y video
-Cada historia es un contenedor `.historia` de dos columnas: un retrato 4:5 y una `.ruta` con la clase `clara` y tres paradas (`es-antes`, sin clase y `es-actual`).
-
-El retrato es un contenedor `.retrato` con la imagen y un título con la clase `.placa-cargo`. Está pensado para cambiarse por un video vertical de una persona real: en el HTML se escribe la dirección del video en `data-video` y aparece el botón «Ver la historia»; en Elementor se usa el widget Video con la misma foto como portada.
-
-Reglas para que la marca se sostenga: una persona por historia, tres frases como máximo, el cargo en la placa amarilla, el mismo tratamiento de color y la ruta como único recurso gráfico. Sin iconos decorativos ni tablas dentro de la historia.
-
-## 6. Antes de publicar el sitio real
-- Quitar `noindex, nofollow`, la línea «Propuesta de diseño por CUARSA» y el aviso de datos ficticios y fotos de referencia.
-- Conectar el formulario a correo o CRM, con autorización de tratamiento de datos (Ley 1581) y política de privacidad.
-- Confirmar los precios publicados con Bitcode.
-- Validar con Bitcode los plazos y lo que se afirma de cada proceso.
-- Instalar el píxel y la medición del formulario antes de pautar.
-
-`ecorex-elementor.css` está escrito para la estructura de contenedores de Elementor, pero no se ha probado en un WordPress real. Revise la primera ruta que monte antes de repetirla.
+## Formulario
+- **Campos:** nombre, empresa, celular con WhatsApp, proceso (select) y casilla de tratamiento de datos (obligatoria, con enlace a la política).
+- **Errores:** de usted, debajo de cada campo.
+- **En la demo** no se envía nada: se arma el mensaje para WhatsApp. En Elementor conecte la acción real (correo o CRM) y el evento `enviar_formulario_demo`.
+- **Botón fijo en celular:** aparece después del inicio y se esconde en el formulario.

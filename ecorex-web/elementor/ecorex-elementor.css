@@ -1,58 +1,115 @@
-/* ECOREX en Elementor Pro. Péguelo en Ajustes del sitio > CSS personalizado.
-   Solo trae lo que los controles nativos no hacen: la ruta, el tramo y las etapas.
-   Escriba la clase en el contenedor: Avanzado > Clases CSS. */
-:root{--petroleo:#073B4A;--tinta:#06252F;--senal:#FFC61A;--via:#2A7285}
-
-/* Elementor usa ::before del contenedor para su capa de fondo; aquí se anulan esos valores */
-.ruta .parada::before,.ruta .parada::after,.tramo>.e-con::before,.tramo>.e-con::after,.etapas>.e-con::before{box-sizing:border-box;opacity:1;mix-blend-mode:normal;border-radius:0}
-.e-con.etapas .numero{box-sizing:border-box}
-
-/* RUTA: contenedor .ruta > contenedores .parada > título + texto
-   Variantes de .parada: es-decision, es-actual, es-pendiente */
-.e-con.ruta{--x:27px;--linea:16px;--gap:0px;gap:0;flex-direction:column}
-.e-con.ruta .parada{position:relative;display:block;min-height:70px;padding:4px 0 46px 88px}
-.e-con.ruta .parada::before{content:"";position:absolute;left:calc(var(--x) - var(--linea)/2);top:20px;width:var(--linea);height:100%;background:var(--senal)}
-.e-con.ruta .parada::after{content:"";position:absolute;left:calc(var(--x) - 19px);top:1px;width:38px;height:38px;border-radius:50%;background:var(--petroleo);border:8px solid #fff}
-.e-con.ruta .parada:last-child{padding-bottom:0}.e-con.ruta .parada:last-child::before{display:none}
-.e-con.ruta .es-decision::after{border:0;border-radius:6px;width:42px;height:42px;left:calc(var(--x) - 21px);top:-1px;transform:rotate(45deg);background:linear-gradient(var(--petroleo),var(--petroleo)) center/26px 8px no-repeat,linear-gradient(var(--petroleo),var(--petroleo)) center/8px 26px no-repeat,#fff}
-/* La placa amarilla es un contenedor .placa dentro de la parada es-actual */
-.e-con.ruta .es-actual::before{background:var(--via);top:34px}
-.e-con.ruta .es-actual::after{width:64px;height:64px;left:calc(var(--x) - 32px);top:8px;border:12px solid var(--senal);background:radial-gradient(circle,var(--senal) 0 9px,var(--petroleo) 10px)}
-.e-con.ruta .placa{display:block;background:var(--senal);border-radius:4px;padding:15px 20px 17px;max-width:370px}
-.e-con.ruta .placa .elementor-heading-title,.e-con.ruta .placa p{color:var(--tinta)}
-.e-con.ruta .es-pendiente::before{background:var(--via)}.e-con.ruta .es-pendiente::after{border-color:var(--via)}
-
-/* Ruta clara, para las historias sobre fondo blanco. La primera parada lleva es-antes */
-.e-con.ruta.clara .parada::after{border-color:var(--petroleo);background:#fff}
-.e-con.ruta.clara .es-antes::before{background:#B9CDD1}.e-con.ruta.clara .es-antes::after{border-color:#B9CDD1}
-.e-con.ruta.clara .es-actual::after{border-color:var(--senal);background:radial-gradient(circle,var(--petroleo) 0 9px,#fff 10px)}
-
-/* RETRATO: contenedor .retrato > imagen (o video) + título con la clase .placa-cargo */
-.e-con.retrato{position:relative;display:block;padding:0;border-radius:6px;overflow:hidden}
-.e-con.retrato img,.e-con.retrato video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
-.e-con.retrato .placa-cargo{position:absolute;left:0;bottom:26px;width:auto;max-width:88%;background:var(--senal);padding:11px 18px 12px}
-.e-con.retrato .placa-cargo .elementor-heading-title{color:var(--tinta);font:600 20px/1.1 'Barlow Semi Condensed',sans-serif}
-
-/* TRAMO (landing): contenedor .tramo en fila > 5 contenedores con un título. El actual lleva es-actual */
-.e-con.tramo{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
-.e-con.tramo>.e-con{position:relative;display:block;padding:46px 0 0}
-.e-con.tramo>.e-con::before{content:"";position:absolute;left:0;right:0;top:11px;height:12px;background:var(--petroleo)}
-.e-con.tramo>.e-con::after{content:"";position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--senal);border:8px solid var(--petroleo)}
-.e-con.tramo>.es-actual::before,.e-con.tramo>.es-actual~.e-con::before{opacity:.28}.e-con.tramo>.es-actual~.e-con::after{border-color:#BE962A}
-.e-con.tramo>.es-actual::after{width:50px;height:50px;left:-8px;top:-8px;border-width:10px;background:#fff}
-.e-con.tramo>.e-con:last-child::before{display:none}
-
-/* ETAPAS: contenedor .etapas > 3 contenedores. El número es un título con la clase .numero */
-.e-con.etapas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
-.e-con.etapas>.e-con{position:relative;display:block;padding:74px 40px 0 0}
-.e-con.etapas>.e-con::before{content:"";position:absolute;left:0;right:0;top:20px;height:14px;background:var(--senal)}
-.e-con.etapas .numero{position:absolute;left:0;top:0;width:54px;height:54px;border-radius:50%;background:var(--petroleo);border:7px solid var(--senal);display:grid;place-items:center}
-.e-con.etapas .numero .elementor-heading-title{color:#fff;font:700 24px/1 'Barlow Semi Condensed',sans-serif}
-
-@media(max-width:820px){
-  .e-con.ruta{--x:21px;--linea:12px}.e-con.ruta .parada{padding-left:66px;padding-bottom:34px}
-  .e-con.ruta .es-actual::after{width:54px;height:54px;left:calc(var(--x) - 27px);border-width:10px}
-  .e-con.tramo{display:none}
-  .e-con.etapas{grid-template-columns:minmax(0,1fr)}.e-con.etapas>.e-con{padding:6px 0 40px 82px}
-  .e-con.etapas>.e-con::before{left:20px;right:auto;top:0;width:14px;height:100%}.e-con.etapas>.e-con:last-child::before{display:none}
+/* ECOREX · CSS para Elementor Pro: péguelo en Ajustes del sitio > CSS personalizado.
+   Contiene solo lo que Elementor no trae como control nativo. Los diagramas, la tarjeta de caso y el chat
+   se montan con el widget HTML copiando el 'html' de mapa.json; el resto usa las clases indicadas en ELEMENTOR.md. */
+:root{
+  --niebla:#F6F8FC; --acero:#2E4A66; --naranja:#FE5102; --gris:#4E5D76; --plata:#A6B1CD; --accion:#FDA301;
+  --naranja-texto:#D94400; --texto-claro:#E6EBF3; --blanco:#FFFFFF; --acero-hover:#2A445E;
+  --degradado-logo:linear-gradient(180deg,#FED004,#FE5102);
+  --titulo:'Space Grotesk',Arial,Helvetica,sans-serif; --texto:'Inter',Arial,Helvetica,sans-serif;
+  --margen:clamp(20px,5.6vw,80px); --ancho:1200px; --radio:16px; --radio-boton:8px; --aire:clamp(64px,8vw,112px);
+  --linea-plata:1px solid var(--plata);
+  --display:clamp(44px,5.4vw,72px); --h1:clamp(34px,3.6vw,48px); --h2:clamp(28px,2.6vw,34px);
 }
+.lectura{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* Subrayado naranja: escriba las palabras clave del titular dentro de <span class="sub"> en el widget Título */
+.sub{background:linear-gradient(var(--naranja),var(--naranja)) 0 1.059em/100% .09em no-repeat}
+.etiqueta{font:400 12px/1.4 var(--titulo);letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+mark.pendiente{background:var(--blanco);color:var(--acero);border:1.5px dashed var(--naranja-texto);border-radius:6px;padding:1px 6px;font-weight:600;font-size:.92em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.reticula{background-image:linear-gradient(rgba(166,177,205,.28) 1px,transparent 1px),linear-gradient(90deg,rgba(166,177,205,.28) 1px,transparent 1px);background-size:32px 32px;background-position:-1px -1px}
+/* Diagrama de flujo: completado, decisión, paso actual y pendiente. Máximo cinco pasos */
+.flujo{display:grid;justify-items:center;width:100%;max-width:420px;margin-inline:auto}
+.nodo{display:grid;justify-items:center;width:100%}
+.caja-nodo{position:relative;display:grid;gap:2px;width:min(100%,340px);min-height:58px;padding:14px 56px 14px 20px;border-radius:var(--radio);background:var(--acero);color:var(--blanco);transition:background-color .35s,color .35s;transition-delay:calc(var(--n)*.42s)}
+.caja-nodo::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;transition-delay:inherit;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='100%25' height='100%25' rx='16' fill='none' stroke='%23A6B1CD' stroke-width='4' stroke-dasharray='10 8'/%3E%3C/svg%3E")}
+.caja-nodo b{font:700 17px/1.25 var(--titulo);letter-spacing:-.01em}
+.caja-nodo>span{font-size:14px;line-height:1.4;color:var(--texto-claro)}
+.ok{position:absolute;right:16px;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;background:var(--naranja) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .3s cubic-bezier(.3,1.6,.5,1);transition-delay:calc(var(--n)*.42s + .2s)}
+.nodo.actual .caja-nodo{background:var(--blanco);color:var(--acero);border:2px solid var(--accion);box-shadow:0 0 0 5px rgba(253,163,1,.18);padding-right:20px}
+.nodo.actual .caja-nodo>span{color:var(--gris)}
+.aqui{position:absolute;right:16px;top:-12px;z-index:1;background:var(--accion);color:var(--acero);font:700 12px/1 var(--titulo);font-style:normal;padding:7px 12px;border-radius:999px;transition:opacity .3s,transform .3s;transition-delay:calc(var(--n)*.42s)}
+.nodo.pendiente .caja-nodo{background:transparent;color:var(--gris)}
+.nodo.pendiente .caja-nodo::after{opacity:1}
+.nodo.pendiente .caja-nodo b{font-weight:400}
+.nodo.pendiente .caja-nodo>span{color:var(--gris)}
+/* Decisión: rombo naranja con la pregunta en blanco (24 px, título grande) */
+.rombo{display:grid;place-items:center;width:200px;height:150px;background:var(--naranja);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);text-align:center;transition:opacity .35s;transition-delay:calc(var(--n)*.42s)}
+.rombo b{font:700 24px/1.05 var(--titulo);color:var(--blanco);max-width:118px;letter-spacing:-.01em}
+.rama{font-size:14px;line-height:1.4;color:var(--gris);text-align:center;max-width:300px;margin-top:8px}
+.en-acero .rama{color:var(--texto-claro)}
+.decision.pendiente-d .rombo{opacity:.55}
+/* Conectores en ángulo recto: naranja hasta el paso actual, discontinuo en plata después */
+.linea{position:relative;display:block;width:2px;height:34px;background:var(--naranja);transform-origin:top;transition:transform .3s linear;transition-delay:calc(var(--n)*.42s - .2s)}
+.linea::after{content:"";position:absolute;left:50%;bottom:-1px;width:9px;height:9px;border:solid var(--naranja);border-width:0 2px 2px 0;transform:translateX(-50%) rotate(45deg)}
+.linea.punteada{background:repeating-linear-gradient(var(--plata) 0 6px,transparent 6px 11px)}.linea.punteada::after{border-color:var(--plata)}
+.linea em{position:absolute;left:12px;top:6px;font:700 13px/1 var(--titulo);font-style:normal;color:var(--acero)}
+.flujo.compacto{max-width:none;justify-items:start;margin-top:8px}.flujo.compacto .nodo{justify-items:start}.flujo.compacto .linea{margin-left:28px;height:22px}
+/* Movimiento: los pasos se completan en orden al entrar en pantalla (main.js agrega .lista) */
+.con-js .flujo:not(.lista) .nodo.hecho .caja-nodo{background:transparent;color:var(--gris)}
+.con-js .flujo:not(.lista) .nodo.hecho .caja-nodo>span{color:var(--gris)}
+.con-js .flujo:not(.lista) .nodo.hecho .caja-nodo::after{opacity:1}
+.con-js .flujo:not(.lista) .ok{transform:scale(0)}
+.con-js .flujo:not(.lista) .linea{transform:scaleY(0)}
+.con-js .flujo:not(.lista) .rombo{opacity:.35}
+.con-js .flujo:not(.lista) .aqui{opacity:0;transform:translateY(6px)}
+.con-js .flujo:not(.lista) .nodo.actual .caja-nodo{border-color:var(--plata);box-shadow:none}
+.nodo.actual .caja-nodo{transition:border-color .3s,box-shadow .3s;transition-delay:calc(var(--n)*.42s)}
+
+/* Tarjeta de caso: barra naranja a la izquierda, código ficticio, estado y responsable por cargo */
+.tarjeta-caso{position:relative;display:grid;gap:2px;background:var(--blanco);color:var(--acero);border-radius:12px;padding:14px 56px 14px 22px;box-shadow:inset 5px 0 var(--naranja),0 10px 30px -18px rgba(46,74,102,.45);max-width:340px}
+.tarjeta-caso .codigo{font:400 13px/1.4 var(--titulo);color:var(--gris);letter-spacing:.01em}
+.tarjeta-caso .estado{font:700 20px/1.2 var(--titulo);letter-spacing:-.01em}
+.tarjeta-caso .resp{font-size:14px;color:var(--gris)}
+.tarjeta-caso .ok{right:18px;top:22px;margin:0;transition:none}
+.tarjeta-caso .ejemplo{font:400 11px/1.4 var(--titulo);letter-spacing:.12em;text-transform:uppercase;color:var(--gris);margin-top:6px}
+.tarjeta-caso.flotante{justify-self:start;margin-top:28px}
+.ejemplo-txt{font-weight:600}
+
+/* Retrato: persona en su oficio; degradado azul acero desde abajo y cargo en blanco */
+.retrato{position:relative;border-radius:var(--radio);overflow:hidden;background:var(--texto-claro)}
+.retrato img,.retrato video,.retrato iframe{display:block;width:100%;height:100%;aspect-ratio:4/5;object-fit:cover;border:0}
+.retrato::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(46,74,102,.78) 0%,rgba(46,74,102,.52) 25%,rgba(46,74,102,.30) 50%,rgba(46,74,102,.11) 75%,rgba(46,74,102,0) 100%)}
+.retrato figcaption{position:absolute;z-index:1;left:22px;right:22px;bottom:20px;color:var(--blanco);font:700 clamp(18px,1.6vw,22px)/1.15 var(--titulo);letter-spacing:-.01em}
+.retrato.en-video::after,.retrato.en-video figcaption,.retrato.en-video .ver{display:none}
+.ver{position:absolute;z-index:2;right:16px;top:16px;display:flex;align-items:center;gap:10px;min-height:44px;background:var(--blanco);color:var(--acero);border:0;border-radius:var(--radio-boton);font:600 15px/1.1 var(--texto);padding:10px 16px;cursor:pointer}.ver::before{content:"";border:solid transparent;border-width:7px 0 7px 11px;border-left-color:var(--naranja)}
+.historia{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,88px);align-items:center}
+.historia .junto{gap:26px}
+.historia h3{font:700 var(--h2)/1.12 var(--titulo);letter-spacing:-.02em}
+/* Momentos de la historia: antes, con ECOREX y ahora */
+.momentos{display:grid;gap:12px;counter-reset:m}
+.momentos li{display:grid;gap:4px;padding:16px 20px;border-radius:12px;border:var(--linea-plata);background:transparent}
+.momentos li p{color:var(--gris)}
+.momentos li.con{background:var(--acero);border-color:var(--acero)}.momentos li.con p{color:var(--blanco)}.momentos li.con .etiqueta{color:var(--texto-claro)}
+.momentos li.ahora{background:var(--blanco);box-shadow:inset 4px 0 var(--naranja)}.momentos li.ahora p{color:var(--acero);font-weight:600}
+.en-blanco .momentos li:not(.con){background:var(--niebla)}
+
+/* Etapas en orden: número en círculo naranja */
+.etapas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.etapas>li{position:relative;padding:66px clamp(14px,2vw,28px) 0 0}
+.etapas>li::before{content:"";position:absolute;left:44px;right:0;top:21px;height:2px;background:var(--naranja)}
+.etapas>li:last-child::before{background:repeating-linear-gradient(90deg,var(--plata) 0 10px,transparent 10px 18px)}
+.etapas>li>i{position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--naranja);color:var(--blanco);display:grid;place-items:center;font:700 20px/1 var(--titulo);font-style:normal}
+.etapas h3{font-size:19px}
+.etapas>li>p{margin-top:8px;color:var(--gris);font-size:15px}.etapas .puntos{margin-top:10px;font-size:15px}
+/* Maquetas con datos de ejemplo */
+.maqueta{background:var(--blanco);color:var(--acero);border:var(--linea-plata);border-radius:var(--radio);padding:clamp(18px,2.4vw,28px);font-size:15px;line-height:1.4}
+.maqueta h3{font:700 19px/1.25 var(--titulo);margin-bottom:12px}
+.maqueta table{width:100%;border-collapse:collapse}.maqueta th{font-weight:400;color:var(--gris);text-align:left;font-size:13px}.maqueta th,.maqueta td{padding:10px 10px 10px 0;border-bottom:1px solid var(--texto-claro)}.maqueta .n{text-align:right;padding-right:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+.maqueta .gana td{font-weight:600;background:var(--niebla)}.maqueta .gana td:first-child{padding-left:12px;box-shadow:inset 4px 0 var(--naranja)}.maqueta .gana td:last-child{padding-right:10px}
+.escena{display:grid;grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr);align-items:center}
+.escena .paso,.embudo .paso{height:2px;background:var(--naranja);position:relative;margin:0 6px}
+.escena .paso::after,.embudo .paso::after{content:"";position:absolute;right:-1px;top:50%;width:9px;height:9px;border:solid var(--naranja);border-width:2px 2px 0 0;transform:translateY(-50%) rotate(45deg)}
+/* Burbujas: cliente en blanco, el asistente siempre identificado */
+.chat{display:grid;gap:10px;align-content:start}
+.chat p{max-width:84%;border-radius:14px;padding:11px 15px;font-size:15px;line-height:1.45}
+.chat .ella{background:var(--blanco);border:var(--linea-plata);justify-self:start;border-bottom-left-radius:4px}
+.chat .ella.archivo{font-weight:600}
+.chat .bot{background:var(--acero);color:var(--blanco);justify-self:end;border-bottom-right-radius:4px}
+.chat .bot small{display:block;font:700 12px/1.3 var(--titulo);letter-spacing:.04em;color:var(--texto-claro);margin-bottom:3px}
+.maqueta.chat .ella{background:var(--niebla)}
+.en-blanco .chat .ella{background:var(--niebla)}
+.ficha dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 20px}.ficha dt{color:var(--gris)}.ficha dd{font-weight:600}
+.fuentes{display:grid;gap:10px}.fuentes li{background:var(--blanco);color:var(--acero);border:var(--linea-plata);border-radius:12px;padding:14px 18px;font-weight:600;line-height:1.25}.fuentes small{display:block;font-weight:400;font-size:14px;color:var(--gris)}
+.embudo{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr) 44px minmax(0,1fr);align-items:center}
+.tanque{background:var(--acero);color:var(--blanco);border-radius:var(--radio);padding:30px 24px}.tanque h3{font-family:var(--titulo);font-weight:700}.tanque p{margin-top:8px;color:var(--texto-claro)}
+

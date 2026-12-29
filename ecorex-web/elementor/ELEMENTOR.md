@@ -1,70 +1,85 @@
 # ECOREX web completa: montaje en Elementor Pro por MCP
 
-Este documento está escrito para la persona o el agente que va a reconstruir la demo en WordPress. El HTML es la referencia visual. `mapa.json` trae el contenido por página, sección y widget.
+Identidad visual **E · Proceso**, según el ECOREX PACK MARKETING. El HTML es la referencia visual. `mapa.json` trae el contenido por página, sección y widget, con los colores y las fuentes en `tokens`.
 
 ## Archivos
-- `mapa.json`: 15 páginas. Cada sección lista sus widgets en orden, con textos, enlaces, imágenes y clases. No es una plantilla importable de Elementor: es la fuente de contenido para crearlas.
-- `ecorex-elementor.css`: la ruta y las etapas, que no existen como control nativo. Se pega en Ajustes del sitio > CSS personalizado.
+- `mapa.json`: las 16 páginas. Cada sección lista sus widgets en orden, con textos, enlaces, imágenes, clases y las palabras con subrayado (`subrayado`).
+- `ecorex-elementor.css`: diagrama de flujo, tarjeta de caso, retrato con degradado, etapas, chat y maquetas. Se pega en Ajustes del sitio > CSS personalizado.
+- `MEDICION.md`: eventos para GTM, GA4 y Meta Pixel.
 - `CREDITOS-FOTOS.md`: autor de cada foto y tratamiento aplicado.
-- `../assets/img/logo/`: logo en SVG y PNG. WordPress bloquea SVG por defecto; use el PNG o active la carga de SVG en Elementor.
+- `../assets/img/logo/`: archivos originales de la carpeta 06 Logo del pack. No los redibuje. WordPress bloquea SVG por defecto: use los PNG del pack o active la carga de SVG.
 
 ## 1. Ajustes del sitio (hágalo primero)
-| Color global | Valor |
-|---|---|
-| Primario, Petróleo | `#073B4A` |
-| Secundario, Vía | `#2A7285` |
-| Texto, Tinta | `#06252F` |
-| Acento, Señal | `#FFC61A` |
-| Vapor (fondo claro) | `#E6EFF0` |
-| Gris (texto suave) | `#3E5F69` |
+| Color global | Valor | Uso |
+|---|---|---|
+| Niebla | `#F6F8FC` | Fondo principal, cerca del 40 % |
+| Azul acero | `#2E4A66` | Textos, botones, nodos completados, cierre y pie |
+| Naranja | `#FE5102` | Check, conectores, rombo y subrayado. Nunca como fondo de texto |
+| Gris medio | `#4E5D76` | Textos secundarios y etiquetas de formulario |
+| Plata | `#A6B1CD` | Solo líneas, bordes y retícula. Nunca texto |
+| Naranja acción | `#FDA301` | Paso actual, "Aquí va" y anillo de foco |
+| Naranja para texto | `#D94400` | Texto naranja sobre fondo claro y errores |
+| Texto sobre acero | `#E6EBF3` | Párrafos sobre azul acero |
 
 | Fuente global | Familia | Peso | Escritorio / celular |
 |---|---|---|---|
-| H1 inicio | Barlow Semi Condensed | 700 | 140 / 58 px, interlineado 0,9 |
-| H1 páginas | Barlow Semi Condensed | 700 | 86 / 46 px, interlineado 0,94 |
-| H2 | Barlow Semi Condensed | 700 | 64 / 36 px, interlineado 1 |
-| H3 | Barlow Semi Condensed | 700 | 30 / 24 px, interlineado 1,1 |
-| Bajada | Barlow | 400 | 22 / 19 px, interlineado 1,5 |
-| Texto | Barlow | 400 | 19 / 18 px, interlineado 1,55 |
-| Botón | Barlow Semi Condensed | 600 | 20 px |
+| Display (H1 del inicio) | Space Grotesk | 700 | 72 / 44 px, interlineado 1,05, espaciado -0,02 em |
+| H1 | Space Grotesk | 700 | 48 / 34 px, interlineado 1,06 |
+| H2 | Space Grotesk | 700 | 34 / 28 px, interlineado 1,12 |
+| H3 | Inter | 600 | 24 / 20 px, interlineado 1,25 |
+| Texto | Inter | 400 | 17 px, interlineado 1,55, ancho máximo 680 px |
+| Texto pequeño | Inter | 400 | 14 px, interlineado 1,5 |
+| Etiqueta | Space Grotesk | 400 | 12 px, mayúsculas, espaciado 0,14 em |
+| Botón | Inter | 600 | 16 px |
 
-Ancho de contenido 1264 px. Margen lateral 88 px en escritorio y 23 px en celular. Aire vertical de sección 120 / 64 px. Radio 4 px en botones y campos. Puntos de quiebre: 820 px (celular) y 1200 px (menú).
+- **Medidas:** ancho de contenido 1200 px, margen lateral 80 px en escritorio y 20 px en celular, y aire vertical de 112 / 64 px por sección.
+- **Radios:** 16 px en tarjetas y 8 px en botones y campos.
+- **Puntos de quiebre:** 820 px para celular y 1200 px para el menú.
+- **Botón principal:** "Agendar demostración", con fondo acero, texto niebla, flecha naranja y alto mínimo de 48 px. Sobre acero va con fondo blanco y texto acero. Al pasar el cursor se oscurece a `#2A445E`. El foco es un anillo de 2 px en `#FDA301`.
+- **Subrayado de marca:** en el widget Título escriba las últimas 2 o 3 palabras clave dentro de `<span class="sub">palabra</span>`, una por palabra. `mapa.json` las trae en `subrayado`. No use el subrayado de texto de Elementor.
 
 ## 2. Plantillas del Theme Builder
-1. **Encabezado**: contenedor fijo, fondo Petróleo, alto 84 px. Logo + Mega Menu (Productos abre un panel de 4 columnas) + botón.
-2. **Pie de página**: fondo Tinta, 4 columnas.
-3. **Cierre**: guárdelo como plantilla global; se repite en todas las páginas menos Contacto.
-4. **Ficha de producto**: una sola plantilla para las 9 páginas. Orden: Portada, Historia, Cómo se ve, En detalle (solo DIAN, Flujos y Mantenimiento), Qué gana, Qué lo hace distinto, Antes de decidir, Productos relacionados, Cierre.
+1. **Encabezado:** contenedor fijo con fondo blanco y línea plata de 1 px abajo. Lleva el logo horizontal en positivo (150 px), el Mega Menu (Productos abre 4 columnas) y el botón.
+2. **Pie de página:** fondo azul acero con el logo horizontal en negativo y 4 columnas. Termina con la línea "Propuesta de diseño por CUARSA".
+3. **Cierre:** sección azul acero con un botón blanco. Guárdela como plantilla global.
+4. **Ficha de producto:** una plantilla para las 9 páginas, con secciones en niebla y blanco alternados, en este orden:
+   - Portada (niebla con la clase `reticula`)
+   - Historia
+   - Cómo se ve
+   - En detalle (solo DIAN, Flujos y Mantenimiento)
+   - Qué gana
+   - Qué lo hace distinto
+   - Antes de decidir
+   - Productos relacionados
+   - Cierre
 
 ## 3. Equivalencias
 | En el HTML (`data-widget`) | Widget de Elementor |
 |---|---|
-| `container` | Contenedor flex o grid |
-| `heading`, `text-editor`, `button`, `image` | El del mismo nombre |
-| `icon-list` (`.puntos`) | Lista de iconos |
-| `icon-box` (`.destino`) | Contenedor con enlace: título, texto y flecha |
+| `container` | Contenedor (Flexbox o Grid) |
+| `heading` | Título, con `<span class="sub">` en las palabras clave |
+| `text-editor` | Editor de texto |
+| `button` | Botón. Agregue el atributo `data-evento\|agendar` en "Agendar demostración" |
+| `image` | Imagen. En los retratos, agregue la clase `retrato` al contenedor |
+| `icon-box` | Caja de ícono o botón con flecha |
+| `icon-list` | Lista de íconos |
+| `nested-accordion` | Acordeón anidado (FAQ) |
 | `nested-tabs` | Pestañas anidadas |
-| `nested-accordion` | Acordeón |
-| `form` | Formulario Pro |
-| `mega-menu` | Menú |
-| `html` (tablas y maquetas) | HTML, pegando también las reglas `.tabla` y `.maqueta` de `../assets/css/styles.css` |
+| `form` | Formulario de Elementor Pro. Agregue la casilla de aceptación con el enlace a la política |
+| `mega-menu` | Menú (Mega Menu) |
+| `html` | Widget HTML: copie el `html` de mapa.json |
 
-Fondos por clase de sección: `en-petroleo`, `en-vapor`, `en-amarillo`; sin clase es blanco. Los nombres corresponden a los widgets de la versión 3 de Elementor. Antes de empezar, pida al MCP la lista de widgets disponibles y ajuste los que cambien.
+**Diagrama de flujo, tarjeta de caso y momentos:** use el widget HTML con el HTML de mapa.json (`ol.flujo`, `div.tarjeta-caso`, `ol.momentos`) y el CSS de `ecorex-elementor.css`.
+- **Estados de un paso:** `hecho`, `decision`, `actual` y `pendiente`.
+- **Límites:** máximo cinco pasos, y la pregunta del rombo de 12 caracteres o menos.
+- **Movimiento:** sin `main.js` el diagrama se ve completo; con él, los pasos se completan en orden.
 
-## 4. La ruta
-Contenedor `.ruta` con un contenedor `.parada` por paso. Cada parada lleva un título H3 y un texto. La parada `es-actual` tiene dentro un contenedor `.placa` con ambos. En `es-decision` el rombo sale solo. La animación de la línea es opcional; sin ella la ruta se ve completa.
+## 4. Marcadores por validar con ECOREX
+Los textos con borde naranja punteado (`mark.pendiente`) son datos que faltan:
+- el correo de ECOREX
+- el valor de los productos adicionales
+- los tiempos de soporte
+- los textos de seguridad
+- la política de tratamiento de datos
 
-## 5. Historias y video
-Cada historia es un contenedor `.historia` de dos columnas: un retrato 4:5 y una `.ruta` con la clase `clara` y tres paradas (`es-antes`, sin clase y `es-actual`).
-
-El retrato es un contenedor `.retrato` con la imagen y un título con la clase `.placa-cargo`. Está pensado para cambiarse por un video vertical de una persona real: en el HTML se escribe la dirección del video en `data-video` y aparece el botón «Ver la historia»; en Elementor se usa el widget Video con la misma foto como portada.
-
-Reglas para que la marca se sostenga: una persona por historia, tres frases como máximo, el cargo en la placa amarilla, el mismo tratamiento de color y la ruta como único recurso gráfico. Sin iconos decorativos ni tablas dentro de la historia.
-
-## 6. Antes de publicar el sitio real
-- Quitar `noindex, nofollow`, la línea «Propuesta de diseño por CUARSA» y el aviso de datos ficticios y fotos de referencia.
-- Conectar el formulario a correo o CRM, con autorización de tratamiento de datos (Ley 1581) y política de privacidad.
-- Confirmar los precios publicados con Bitcode.
-- Validar con Bitcode los textos de Seguridad y datos, los plazos por producto y el estado de Requerimientos y compras.
-
-`ecorex-elementor.css` está escrito para la estructura de contenedores de Elementor, pero no se ha probado en un WordPress real. Revise la primera ruta que monte antes de repetirla.
+El precio y los plazos llevan un comentario `<!-- Validar con ECOREX -->` en el HTML. No publique sin cerrarlos.
