@@ -9,28 +9,9 @@
   const suave = (a, b, v) => { v = clamp((v - a) / (b - a), 0, 1); return v * v * (3 - 2 * v); };
   if (hayGsap) gsap.registerPlugin(ScrollTrigger);
 
-  /* WhatsApp */
   const wa = t => 'https://wa.me/573178049531?text=' + encodeURIComponent(t);
-  $$('[data-wa]').forEach(a => { a.href = wa(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener'; });
-
-  /* Cabecera y menú */
-  const cab = $('#cab'), bm = $('.cab__menu'), flota = $('#flota'), hero = $('.hero'), contacto = $('#contacto');
-  const menu = v => {
-    cab.classList.toggle('abierta', v); bm.setAttribute('aria-expanded', v);
-    $('.cab__menu-txt').textContent = v ? 'Cerrar' : 'Menú';
-    document.body.style.overflow = v ? 'hidden' : '';
-  };
-  bm.addEventListener('click', () => menu(!cab.classList.contains('abierta')));
-  $$('.nav a').forEach(a => a.addEventListener('click', () => menu(false)));
-  addEventListener('keydown', e => { if (e.key === 'Escape' && cab.classList.contains('abierta')) { menu(false); bm.focus(); } });
-  matchMedia('(min-width:1241px)').addEventListener('change', e => e.matches && menu(false));
-  let yAnt = 0, viento = 0;
-  const alScroll = () => {
-    const y = scrollY, h = hero.offsetHeight;
-    if (Math.abs(y - yAnt) > 6) { cab.classList.toggle('oculta', y > yAnt && y > 300); viento = clamp(viento + (y - yAnt) * .004, -1.2, 1.2); yAnt = y; }
-    flota.classList.toggle('ve', y > h * .8 && contacto.getBoundingClientRect().top > innerHeight * .8);
-  };
-  addEventListener('scroll', alScroll, { passive: true }); alScroll();
+  let yAnt = scrollY, viento = 0;
+  addEventListener('scroll', () => { const y = scrollY; if (Math.abs(y - yAnt) > 6) { viento = clamp(viento + (y - yAnt) * .004, -1.2, 1.2); yAnt = y; } }, { passive: true });
 
   /* ---------- Faja de seda ----------
      Cinta calculada punto a punto: una línea central con ondas y un ángulo
@@ -132,20 +113,6 @@
   const avGrado = () => { const r = gr.getBoundingClientRect(); gv = clamp(-r.top / (gr.offsetHeight - innerHeight), 0, 1) * 13; gv = Math.min(12.999, gv); ponGrado(gv | 0); if (quieto && r.top < innerHeight && r.bottom > 0) fg.pintar(); };
   addEventListener('scroll', avGrado, { passive: true }); avGrado();
 
-  /* Próxima clase, según la hora de Colombia */
-  const clases = [...[1, 3, 5].flatMap(d => [[d, 1080, 'Kung Fu adolescentes'], [d, 1170, 'Kung Fu adultos']]), ...[2, 4].flatMap(d => [[d, 1020, 'Kung Fu niños'], [d, 1110, 'Kung Fu niños'], [d, 1180, 'Tai Chi']])];
-  /* Festivos de Colombia entre semana: actualizar cada año */
-  const festivos = ['2027-01-01', '2027-01-11', '2027-03-22', '2027-03-25', '2027-03-26', '2027-05-10', '2027-05-31', '2027-06-07', '2027-07-05', '2027-07-20', '2027-08-16', '2027-10-18', '2027-11-01', '2027-11-15', '2027-12-08'];
-  const ahora = new Date(Date.now() - 5 * 3600e3), min = ahora.getUTCHours() * 60 + ahora.getUTCMinutes();
-  let sig, dif = -1, f;
-  while (!sig && ++dif < 21) {
-    f = new Date(ahora.getTime() + dif * 864e5);
-    if (!festivos.includes(f.toISOString().slice(0, 10))) { const c = clases.filter(c => c[0] === f.getUTCDay() && (dif || c[1] > min)).sort((a, b) => a[1] - b[1])[0]; if (c) sig = { c }; }
-  }
-  const dia = dif === 0 ? 'Hoy' : dif === 1 ? 'Mañana' : ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'][sig.c[0]] + (dif > 6 ? ' ' + f.getUTCDate() : '');
-  const hora = `${sig.c[1] / 60 % 12 | 0}:${String(sig.c[1] % 60).padStart(2, '0')} p. m.`, pon = (k, v) => $$(`[data-prox="${k}"]`).forEach(e => { e.textContent = v; });
-  pon('t', sig.c[2]); pon('h', `${dia}, ${hora}`); pon('hora', hora); pon('dia', dia);
-
   /* Selector de clases */
   const C = {
     ninos: ['Kung Fu niños', 'Desde los 7 años. Si empieza de cero, entra al grupo de principiantes.', '$100.000', [1, 3], [['Principiantes', '6:30 a 7:30 p. m.'], ['Intermedios y avanzados', '5:00 a 6:00 p. m.']], 'Hola, quiero una clase de cortesía de Kung Fu para mi hijo o hija.'],
@@ -168,14 +135,7 @@
   const eb = $$('#entreno button'), ef = $$('#entreno-fotos img');
   eb.forEach((b, i) => b.addEventListener('click', () => { if (ef[i].classList.contains('on')) return; eb.forEach(x => x.setAttribute('aria-pressed', x === b)); ef.forEach(f => f.classList.remove('on')); ef[i].classList.add('on'); }));
 
-  /* Tablillas de los gritos */
   const vb = $$('#tablillas button');
-  vb.forEach(b => b.addEventListener('click', () => { 
-    vb.forEach(x => x.setAttribute('aria-pressed', x === b)); if (!hayGsap || quieto) return;
-    gsap.fromTo(b, { rotationY: -180 }, { rotationY: 0, duration: .55, ease: 'power3.out' });
-    gsap.fromTo($('em', b), { scale: 3.4, opacity: 0, rotation: -14 }, { scale: 1, opacity: 1, rotation: 0, duration: .3, delay: .3, ease: 'power4.in' });
-    gsap.fromTo('#tablillas', { x: -8 }, { x: 0, duration: .55, delay: .58, ease: 'elastic.out(1.4,.18)', clearProps: 'transform' });
-  }));
 
   /* Respiración */
   const aire = $('#aire'), at = $('#aire-t'); let resp = false;
@@ -187,13 +147,6 @@
 
   /* Medallas */
   $$('.med').forEach(m => m.dataset.m.split(',').forEach((n, i) => { for (let k = 0; k < n; k++) { const e = document.createElement('i'); e.style.setProperty('--c', ['#F5CB5C', '#E9E6DC', '#D08A55'][i]); m.append(e); } }));
-
-  /* Formulario demostrativo */
-  $('#form').addEventListener('submit', e => {
-    e.preventDefault(); const f = e.target, est = $('#form-est'), mal = [f.nombre, f.tel].filter(c => { const v = !c.value.trim(); c.setAttribute('aria-invalid', v); return v; });
-    if (mal.length) { est.textContent = 'Escribe tu ' + mal.map(c => c === f.nombre ? 'nombre' : 'teléfono').join(' y tu ') + ' para continuar.'; mal[0].focus(); return; }
-    est.textContent = 'Este formulario es una demostración: no se envió ningún dato.'; f.reset();
-  });
 
   const paisaje = () => $$('.gen').forEach(g => g.style.setProperty('--x', -g.offsetLeft + 'px')); paisaje(); addEventListener('resize', paisaje);
 

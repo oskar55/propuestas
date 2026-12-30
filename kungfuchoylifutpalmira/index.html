@@ -9,31 +9,26 @@
 <meta name="theme-color" content="#3A1811">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="preload" href="assets/fonts/alegreya-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/styles.css?v=5">
+<link rel="stylesheet" href="assets/css/styles.css?v=6">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="salto" href="#contenido">Ir al contenido</a>
-
 <header class="cab" id="cab">
-  <a class="cab__marca" href="#inicio" aria-label="Escuela de Kung Fu y Tai Chi, inicio">
-    <img src="assets/img/logo-claro.webp" class="cab__logo" width="64" height="63" alt="">
-    <span>Choy Li Fut Palmira</span>
-  </a>
-  <button class="cab__menu" aria-expanded="false" aria-controls="nav"><span class="cab__menu-txt">Menú</span><i aria-hidden="true"></i></button>
+  <a class="cab__marca" href="index.html" aria-label="Escuela de Kung Fu y Tai Chi, inicio"><img src="assets/img/logo-claro.webp" class="cab__logo" width="360" height="357" alt=""><span>Choy Li Fut Palmira</span></a>
+  <button class="cab__menu" type="button" aria-expanded="false" aria-controls="nav"><span class="cab__menu-txt">Menú</span><i aria-hidden="true"></i></button>
   <nav id="nav" class="nav" aria-label="Principal">
-    <a href="#clases">Horarios</a>
-    <a href="#kung-fu">Kung Fu</a>
-    <a href="#ninos">Niños</a>
-    <a href="#tai-chi">Tai Chi</a>
-    <a href="#grados">Grados</a>
-    <a href="#linaje">Linaje</a>
-    <a href="#escuela">Escuela</a>
-    <a href="#contacto">Contacto</a>
+    <div class="sub"><button type="button" aria-expanded="false">La escuela</button><div class="sub__p"><a href="escuela.html">Sifu e instructores</a><a href="linaje.html">Linaje</a><a href="grados.html">Sistema de grados</a><a href="curso-instructores.html">Curso de instructores</a></div></div>
+    <div class="sub"><button type="button" aria-expanded="false">Clases</button><div class="sub__p"><a href="kung-fu.html">Kung Fu Choy Li Fut</a><a href="kung-fu-ninos.html">Kung Fu para niños</a><a href="tai-chi.html">Tai Chi y Chi Kung</a><a href="masajes.html">Masajes bioenergéticos</a></div></div>
+    <a href="horarios.html">Horarios</a>
+    <a href="inscripciones.html">Inscripciones</a>
+    <a href="tienda.html">Tienda</a>
+    <a href="blog.html">Blog</a>
+    <a href="contacto.html">Contacto</a>
+    <a class="nav__car" href="carrito.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l-1.200 12H6.200zM9 8V6a3 3 0 0 1 6 0v2"/></svg><b data-cuenta>0</b></a>
     <a class="nav__cta" data-wa="Hola, quiero agendar mi clase de cortesía." href="https://wa.me/573178049531">Clase de cortesía</a>
   </nav>
 </header>
-
 <main id="contenido">
 
 <!-- PORTADA -->
@@ -50,7 +45,7 @@
   <div class="vidrio hero__carta">
     <p class="prox"><span>Próxima clase</span><strong data-prox="t">Kung Fu y Tai Chi</strong><em data-prox="h">De lunes a viernes, en la tarde y la noche</em></p>
     <a class="btn" data-wa="Hola, quiero agendar mi clase de cortesía." href="https://wa.me/573178049531">Agendar mi clase de cortesía</a>
-    <a class="enlace" href="#clases">Ver horarios y precios</a>
+    <a class="enlace" href="horarios.html">Ver horarios y precios</a>
   </div>
   </div>
 </section>
@@ -76,7 +71,7 @@
           <div><dt>Matrícula, una sola vez</dt><dd>$50.000</dd></div>
         </dl>
         <a class="btn" id="p-wa" href="https://wa.me/573178049531">Pedir clase de cortesía</a>
-        <p class="nota">La mensualidad se paga por anticipado.</p>
+        <a class="enlace" href="inscripciones.html">Inscribirme</a>
       </div>
       <div class="panel__sem">
         <ol class="dias" id="p-dias"><li class="on">Lun</li><li>Mar</li><li>Mié</li><li>Jue</li><li>Vie</li></ol>
@@ -106,6 +101,7 @@
       </div>
     </div>
     <p class="cierre">Chan Heung unió los dos caminos en 1836. Por eso es uno de los pocos estilos que reúne el norte y el sur.</p>
+    <p class="centro sep"><a class="btn btn--m" href="kung-fu.html">Conocer el Kung Fu Choy Li Fut</a></p>
   </div>
 </section>
 
@@ -155,6 +151,7 @@
         <li><b>Responsabilidad.</b> Las dagas de práctica son de madera, y se enseña siempre que lo aprendido no es para lastimar a nadie.</li>
       </ul>
       <a class="btn" data-wa="Hola, quiero una clase de cortesía de Kung Fu para mi hijo o hija." href="https://wa.me/573178049531">Agendar clase para mi hijo</a>
+      <a class="enlace jun" href="kung-fu-ninos.html">Más sobre las clases para niños</a>
     </div>
   </div>
 </section>
@@ -178,6 +175,7 @@
         <div><dt>Con armas</dt><dd>Abanico, flauta y espada.</dd></div>
       </dl>
       <a class="btn" data-wa="Hola, quiero una clase de cortesía de Tai Chi." href="https://wa.me/573178049531">Probar una clase de Tai Chi</a>
+      <a class="enlace jun" href="tai-chi.html">Conocer la clase completa</a>
     </div>
     <div class="aire">
       <button class="aire__b" id="aire" aria-describedby="aire-d"><i aria-hidden="true"></i><span id="aire-t" aria-live="polite">Respira</span></button>
@@ -194,7 +192,7 @@
     <div class="cont gr__cab"><h2>Trece grados, de blanco a negro</h2></div>
     <p class="gr__nom" id="gr-nom" aria-live="polite">Blanco</p>
     <div class="cont gr__pie">
-      <div class="gr__niv"><h3 id="gr-niv">Principiantes</h3><p id="gr-txt">La base: posturas, desplazamientos y técnicas de mano.</p></div>
+      <div class="gr__niv"><h3 id="gr-niv">Principiantes</h3><p id="gr-txt">La base: posturas, desplazamientos y técnicas de mano.</p><a class="enlace" href="grados.html">Ver el sistema de grados</a></div>
       <div class="viga" id="viga" role="group" aria-label="Ir a un grado"></div>
     </div>
   </div>
@@ -203,7 +201,7 @@
 <!-- LINAJE -->
 <section class="li" id="linaje">
   <div class="li__fijo">
-    <div class="li__cab cont"><h2>De los templos Shaolin a un salón en Palmira</h2></div>
+    <div class="li__cab cont"><h2>De los templos Shaolin a un salón en Palmira</h2><p class="centro"><a class="enlace" href="linaje.html">Leer el linaje completo</a></p></div>
     <div class="rollo" id="rollo" tabindex="0" role="region" aria-label="Línea del linaje, se recorre de izquierda a derecha">
       <div class="rollo__pista" id="rollo-pista">
         <div class="rollo__vara" aria-hidden="true"></div>
@@ -226,6 +224,7 @@
       <h2>Sifu Jhon Cuartas</h2>
       <p>Aldemar Escobar sembró en él la semilla del kung fu cuando era joven. Siguió ese camino hasta conocer a Pedro Rico, uno de los maestros más representativos del Choy Li Fut y el Tai Chi en Europa.</p>
       <p>Hoy enseña en Palmira ese mismo kung fu tradicional, en una escuela donde los alumnos terminan siendo familia.</p>
+      <p><a class="enlace" href="escuela.html">Conocer la escuela</a></p>
     </div>
     <div class="marco eq__fig"><img src="assets/img/maestro-altar.webp" width="1300" height="1055" alt="Sifu Jhon Cuartas frente al altar de la escuela" loading="lazy"></div>
   </div>
@@ -249,9 +248,9 @@
         <div><b>Tercer puesto entre 15 escuelas</b><span>Torneo de Choy Li Fut, Cali, 2023</span><div class="med" data-m="22,7,17" role="img" aria-label="22 medallas de oro, 7 de plata y 17 de bronce"></div></div></div>
       </article>
       <figure class="b b--f"><img src="assets/img/galeria-medallas.webp" width="1200" height="800" alt="Alumnos con sus medallas en el torneo" loading="lazy"></figure>
-      <article class="b b--prox"><h3>Próxima clase</h3><p class="b__hora" data-prox="hora">6:00 p. m.</p><p><b data-prox="t">Kung Fu y Tai Chi</b><br><span data-prox="dia">De lunes a viernes</span></p><a class="enlace" href="#clases">Ver todos los horarios</a></article>
+      <article class="b b--prox"><h3>Próxima clase</h3><p class="b__hora" data-prox="hora">6:00 p. m.</p><p><b data-prox="t">Kung Fu y Tai Chi</b><br><span data-prox="dia">De lunes a viernes</span></p><a class="enlace" href="horarios.html">Ver todos los horarios</a></article>
       <figure class="b b--f"><img src="assets/img/galeria-trofeos.webp" width="1000" height="1140" alt="Trofeos obtenidos en el torneo nacional" loading="lazy" style="object-position:50% 25%"></figure>
-      <article class="b b--mas" id="masajes"><img src="assets/img/masajes.webp" width="1100" height="733" alt="Camilla preparada para masaje, con toallas y abanico" loading="lazy"><div><h3>Masajes bioenergéticos</h3><p>Masaje de cuerpo completo basado en la medicina tradicional china, para relajar el cuerpo y soltar el estrés.</p><p class="nota">Es un complemento de bienestar. No reemplaza un tratamiento médico.</p><a class="enlace" data-wa="Hola, quiero información sobre los masajes bioenergéticos." href="https://wa.me/573178049531">Preguntar por una sesión</a></div></article>
+      <article class="b b--mas" id="masajes"><img src="assets/img/masajes.webp" width="1100" height="733" alt="Camilla preparada para masaje, con toallas y abanico" loading="lazy"><div><h3>Masajes bioenergéticos</h3><p>Masaje de cuerpo completo basado en la medicina tradicional china, para relajar el cuerpo y soltar el estrés.</p><p class="nota">Es un complemento de bienestar. No reemplaza un tratamiento médico.</p><a class="enlace" href="masajes.html">Conocer los masajes</a></div></article>
       <article class="b b--uni" id="uniformes"><img src="assets/img/uniforme-kung-fu.webp" width="679" height="1000" alt="Traje de Kung Fu para adultos" loading="lazy"><div><h3>Uniformes de la escuela</h3>
         <table>
           <tr><th scope="row">Camiseta básica</th><td>$40.000</td></tr>
@@ -259,14 +258,17 @@
           <tr><th scope="row">Pantalón</th><td>$54.000 a $56.000</td></tr>
           <tr><th scope="row">Traje de Kung Fu, sin pantalón</th><td>$85.000 a $90.000</td></tr>
           <tr><th scope="row">Traje de Tai Chi, sin pantalón</th><td>$95.000</td></tr>
-        </table></div></article>
+        </table><a class="enlace" href="tienda.html">Ir a la tienda</a></div></article>
       <figure class="b b--f"><img src="assets/img/galeria-lanzas.webp" width="1200" height="900" alt="Práctica de palo largo entre árboles" loading="lazy"></figure>
       <figure class="b b--f"><img src="assets/img/galeria-certificados.webp" width="1200" height="798" alt="Alumnos reciben sus certificados de grado" loading="lazy"></figure>
-      <article class="b b--curso"><h3>Curso de instructores</h3><p>Nueve meses de formas avanzadas, pedagogía, filosofía e historia del Choy Li Fut.</p><a class="enlace" data-wa="Hola, quiero información sobre el curso de instructores." href="https://wa.me/573178049531">Preguntar por el curso</a></article>
+      <article class="b b--curso"><h3>Curso de instructores</h3><p>Nueve meses de formas avanzadas, pedagogía, filosofía e historia del Choy Li Fut.</p><a class="enlace" href="curso-instructores.html">Ver el curso</a></article>
       <figure class="b b--f b--ancha"><img src="assets/img/galeria-parque.webp" width="1200" height="900" alt="El grupo reunido en el parque después de un seminario" loading="lazy"></figure>
     </div>
   </div>
 </section>
+
+<!-- BLOG -->
+<section class="papel2 sec" id="noticias"><div class="cont"><h2>Mundo del Kung Fu</h2><div class="notas"><article class="nota-b" data-c="Seminarios"><a href="entrada-seminario-buda-doma-al-tigre.html"><img src="assets/img/blog/seminario-law-han-fook-fu-ku-0.webp" width="900" height="675" alt="" loading="lazy"><div><p><b>Seminarios</b> <time datetime="2024-12-19">19 de diciembre de 2024</time></p><h3>Seminario Law Han Fook Fu Kuen: Buda doma al tigre</h3><p>Una de las formas internas del Choy Li Fut, trabajada en el parque durante un domingo entero.</p></div></a></article><article class="nota-b" data-c="Exámenes"><a href="entrada-examenes-ninos-diciembre-2024.html"><img src="assets/img/blog/examenes-ninos-cambio-de-gra-4.webp" width="900" height="662" alt="" loading="lazy"><div><p><b>Exámenes</b> <time datetime="2024-12-17">17 de diciembre de 2024</time></p><h3>Exámenes de niños, diciembre de 2024</h3><p>Los últimos exámenes del año, con una visita muy especial para el maestro.</p></div></a></article><article class="nota-b" data-c="Escuela"><a href="entrada-defensa-personal.html"><img src="assets/img/blog/defensa-personal-0.webp" width="900" height="675" alt="" loading="lazy"><div><p><b>Escuela</b> <time datetime="2024-12-12">12 de diciembre de 2024</time></p><h3>La defensa personal dentro del Kung Fu</h3><p>Qué se aprende cuando las formas se aplican con un compañero.</p></div></a></article></div><p class="centro sep"><a class="btn" href="blog.html">Ver todo el blog</a></p></div></section>
 
 <!-- PREGUNTAS -->
 <section class="faq sec" id="preguntas">
@@ -297,31 +299,33 @@
         <p><b>Correo</b><a href="mailto:johnjchoylifut@yahoo.es">johnjchoylifut@yahoo.es</a></p>
       </address>
     </div>
-    <form class="form" id="form" novalidate>
+    <form class="form" novalidate>
       <h3>¿Prefieres que te escribamos?</h3>
-      <label>Nombre<input name="nombre" autocomplete="name" required></label>
-      <label>Teléfono<input name="tel" type="tel" autocomplete="tel" required></label>
+      <label>Nombre<input name="nombre" autocomplete="name" required data-n="nombre"></label>
+      <label>Teléfono<input name="tel" type="tel" autocomplete="tel" required data-n="teléfono"></label>
       <label>Me interesa<select name="int"><option>Kung Fu para mi hijo o hija</option><option>Kung Fu adolescentes</option><option>Kung Fu adultos</option><option>Tai Chi</option><option>Masajes bioenergéticos</option></select></label>
       <label>Mensaje (opcional)<textarea name="msg" rows="3"></textarea></label>
       <button class="btn" type="submit">Enviar mis datos</button>
-      <p class="form__est" id="form-est" role="status"></p>
+      <p class="form__est" role="status"></p>
     </form>
   </div>
 </section>
 </main>
 
 <footer class="pie">
-  <div class="cont pie__in">
-    <img src="assets/img/logo-claro.webp" width="96" height="95" alt="Escuela Kung Fu y Tai Chi, Sifu Jhon Li" loading="lazy">
-    <p>Escuela Shaolin Choy Li Fut Palmira<br>Kung Fu y Tai Chi</p>
-    <nav aria-label="Redes sociales"><a href="https://www.instagram.com/kungfuytaichipalmira/" target="_blank" rel="noopener">Instagram</a><a href="https://es-la.facebook.com/Kungfupalmira/" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/user/kungfupalmira" target="_blank" rel="noopener">YouTube</a></nav>
+  <div class="cont pie__g">
+    <div class="pie__m"><img src="assets/img/logo-claro.webp" width="360" height="357" alt="Escuela Kung Fu y Tai Chi, Sifu Jhon Li" loading="lazy"><p>Escuela Shaolin Choy Li Fut Palmira</p><p>Calle 59 diagonal 28-12, Las Mercedes<br><a href="tel:+573178049531">317 804 9531</a></p></div>
+    <nav aria-label="La escuela"><h2>La escuela</h2><a href="escuela.html">Sifu e instructores</a><a href="linaje.html">Linaje</a><a href="grados.html">Sistema de grados</a><a href="curso-instructores.html">Curso de instructores</a></nav>
+    <nav aria-label="Clases"><h2>Clases</h2><a href="kung-fu.html">Kung Fu Choy Li Fut</a><a href="kung-fu-ninos.html">Kung Fu para niños</a><a href="tai-chi.html">Tai Chi y Chi Kung</a><a href="masajes.html">Masajes bioenergéticos</a></nav>
+    <nav aria-label="Más información"><h2>Para empezar</h2><a href="horarios.html">Horarios</a><a href="inscripciones.html">Inscripciones y precios</a><a href="tienda.html">Tienda</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
+    <nav aria-label="Redes sociales"><h2>Síguenos</h2><a href="https://www.instagram.com/kungfuytaichipalmira/" target="_blank" rel="noopener">Instagram</a><a href="https://es-la.facebook.com/Kungfupalmira/" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/user/kungfupalmira" target="_blank" rel="noopener">YouTube</a></nav>
     <p class="pie__c">Propuesta de diseño por CUARSA</p>
   </div>
 </footer>
 <a class="flota" id="flota" data-wa="Hola, quiero agendar mi clase de cortesía." href="https://wa.me/573178049531">Agendar clase de cortesía</a>
-
 <script src="assets/js/vendor/gsap.min.js" defer></script>
 <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
-<script src="assets/js/main.js?v=5" defer></script>
+<script src="assets/js/sitio.js?v=6" defer></script>
+<script src="assets/js/main.js?v=6" defer></script>
 </body>
 </html>
