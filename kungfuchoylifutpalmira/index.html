@@ -9,8 +9,7 @@
 <meta name="theme-color" content="#3A1811">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="preload" href="assets/fonts/alegreya-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/maestro.webp" as="image">
-<link rel="stylesheet" href="assets/css/styles.css?v=2">
+<link rel="stylesheet" href="assets/css/styles.css?v=3">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -39,25 +38,18 @@
 
 <!-- PORTADA -->
 <section class="hero" id="inicio">
-  <div class="hero__sala" aria-hidden="true">
-    <div class="ventana"></div>
-    <span class="farol farol--i"><i></i></span><span class="farol farol--d"><i></i></span>
-  </div>
-  <div class="altar" aria-hidden="true" lang="zh-Hant">
-    <div class="altar__banda"><span>宗</span><span>正</span><span>極</span><span>太</span><span>佛</span><span>李</span><span>蔡</span></div>
-    <div class="altar__tira altar__tira--i">雄拳放出虎昂頭</div>
-    <div class="altar__tira altar__tira--d">英棍飛騰龍擺尾</div>
-  </div>
-  <img class="hero__fig" src="assets/img/maestro.webp" width="1256" height="1300" alt="Sifu Jhon Cuartas, maestro de la escuela, en postura de Choy Li Fut">
+  <picture>
+    <source media="(max-width:860px)" srcset="assets/img/portada-movil.webp">
+    <img class="hero__foto" src="assets/img/portada.webp" width="2200" height="1358" alt="Sifu Jhon Cuartas al frente de sus alumnos, que mantienen la postura a ambos lados" fetchpriority="high">
+  </picture>
   <div class="hero__txt">
     <h1>Kung Fu y Tai Chi tradicional en Palmira</h1>
-    <p>Aprende Choy Li Fut y Tai Chi estilo Yang con Sifu Jhon Cuartas. Tu primera clase es de cortesía.</p>
-    <div class="hero__acc">
-      <a class="btn" data-wa="Hola, quiero agendar mi clase de cortesía." href="https://wa.me/573178049531">Agendar mi clase de cortesía</a>
-      <a class="enlace" href="#clases">Ver horarios y precios</a>
-    </div>
+    <p>Aprende Choy Li Fut y Tai Chi estilo Yang con Sifu Jhon Cuartas.</p>
   </div>
-  <div class="puertas" aria-hidden="true"><div class="puerta puerta--i"><i></i></div><div class="puerta puerta--d"><i></i></div></div>
+  <div class="hero__acc">
+    <a class="btn" data-wa="Hola, quiero agendar mi clase de cortesía." href="https://wa.me/573178049531">Agendar mi clase de cortesía</a>
+    <a class="enlace" href="#clases">Ver horarios y precios</a>
+  </div>
 </section>
 <div class="alero" aria-hidden="true"></div>
 
@@ -324,6 +316,6 @@
 
 <script src="assets/js/vendor/gsap.min.js" defer></script>
 <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
-<script src="assets/js/main.js?v=2" defer></script>
+<script src="assets/js/main.js?v=3" defer></script>
 </body>
 </html>

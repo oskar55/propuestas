@@ -98,16 +98,6 @@
   if (!hayGsap || quieto) { document.documentElement.classList.remove('js'); return; }
 
   /* ---------- Animaciones con GSAP ---------- */
-  /* Las puertas del salón se abren al llegar */
-  const enlaza = location.hash && location.hash !== '#inicio';
-  if (enlaza) $('.puertas').remove();
-  else gsap.timeline({ defaults: { ease: 'power2.inOut' } })
-    .to('.puerta--i', { rotationY: -104, duration: 1.7 }, .45).to('.puerta--d', { rotationY: 104, duration: 1.7 }, .45)
-    .from('.hero__fig', { scale: .94, transformOrigin: '50% 100%', duration: 1.9, ease: 'power2.out' }, .45)
-    .from('.altar__tira', { clipPath: 'inset(0 -20% 100% -20%)', duration: 1.1, stagger: .15 }, 1.1)
-    .from('.hero__txt > *', { opacity: 0, duration: .8, stagger: .12 }, 1.3)
-    .add(() => $('.puertas').remove());
-
   const mm = gsap.matchMedia();
   mm.add('(min-width:861px)', () => {
     const pista = $('#rollo-pista'), li = $('#linaje'), dist = () => Math.max(0, pista.scrollWidth - innerWidth);
