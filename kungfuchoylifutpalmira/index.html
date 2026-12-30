@@ -6,11 +6,11 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Escuela de Kung Fu Choy Li Fut y Tai Chi en Palmira</title>
 <meta name="description" content="Kung Fu Choy Li Fut para niños, adolescentes y adultos, y Tai Chi estilo Yang en Palmira. Clase de cortesía con Sifu Jhon Cuartas.">
-<meta name="theme-color" content="#B5121B">
+<meta name="theme-color" content="#3A1811">
 <link rel="icon" href="assets/img/favicon.png">
-<link rel="preload" href="assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/hero-instructor.webp" as="image">
-<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="preload" href="assets/fonts/alegreya-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/maestro.webp" as="image">
+<link rel="stylesheet" href="assets/css/styles.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -18,8 +18,7 @@
 
 <header class="cab" id="cab">
   <a class="cab__marca" href="#inicio" aria-label="Escuela de Kung Fu y Tai Chi, inicio">
-    <img src="assets/img/logo-claro.webp" class="cab__logo cab__logo--claro" width="64" height="63" alt="">
-    <img src="assets/img/logo-oscuro.webp" class="cab__logo cab__logo--oscuro" width="64" height="63" alt="">
+    <img src="assets/img/logo-claro.webp" class="cab__logo" width="64" height="63" alt="">
     <span>Choy Li Fut Palmira</span>
   </a>
   <button class="cab__menu" aria-expanded="false" aria-controls="nav"><span class="cab__menu-txt">Menú</span><i aria-hidden="true"></i></button>
@@ -38,23 +37,29 @@
 
 <main id="contenido">
 
-<!-- HERO -->
-<section class="hero" id="inicio" data-tono="claro">
-  <div class="hero__celosia" aria-hidden="true"></div>
-  <div class="hero__cali" aria-hidden="true" lang="zh"><span>蔡</span><span>李</span><span>佛</span></div>
-  <canvas class="hero__faja" id="faja-atras" aria-hidden="true"></canvas>
-  <img class="hero__fig" id="hero-fig" src="assets/img/hero-instructor.webp" width="928" height="1400" alt="Mauricio Cappelli, instructor de la escuela, en postura baja con el sable en alto">
-  <canvas class="hero__faja hero__faja--frente" id="faja-frente" aria-hidden="true"></canvas>
+<!-- PORTADA -->
+<section class="hero" id="inicio">
+  <div class="hero__sala" aria-hidden="true">
+    <div class="ventana"></div>
+    <span class="farol farol--i"><i></i></span><span class="farol farol--d"><i></i></span>
+  </div>
+  <div class="altar" aria-hidden="true" lang="zh-Hant">
+    <div class="altar__banda"><span>宗</span><span>正</span><span>極</span><span>太</span><span>佛</span><span>李</span><span>蔡</span></div>
+    <div class="altar__tira altar__tira--i">雄拳放出虎昂頭</div>
+    <div class="altar__tira altar__tira--d">英棍飛騰龍擺尾</div>
+  </div>
+  <img class="hero__fig" src="assets/img/maestro.webp" width="1256" height="1300" alt="Sifu Jhon Cuartas, maestro de la escuela, en postura de Choy Li Fut">
   <div class="hero__txt">
-    <h1>Tu primera clase de kung fu va por nuestra cuenta</h1>
-    <p>Kung Fu Choy Li Fut y Tai Chi estilo Yang en Las Mercedes, Palmira. Para niños desde los 7 años, jóvenes y adultos.</p>
+    <h1>Kung Fu y Tai Chi tradicional en Palmira</h1>
+    <p>Aprende Choy Li Fut y Tai Chi estilo Yang con Sifu Jhon Cuartas. Tu primera clase es de cortesía.</p>
     <div class="hero__acc">
-      <a class="btn btn--blanco" data-wa="Hola, quiero agendar mi clase de cortesía." href="https://wa.me/573178049531">Agendar mi clase de cortesía</a>
-      <a class="enlace enlace--claro" href="#clases">Ver horarios y precios</a>
+      <a class="btn" data-wa="Hola, quiero agendar mi clase de cortesía." href="https://wa.me/573178049531">Agendar mi clase de cortesía</a>
+      <a class="enlace" href="#clases">Ver horarios y precios</a>
     </div>
   </div>
+  <div class="puertas" aria-hidden="true"><div class="puerta puerta--i"><i></i></div><div class="puerta puerta--d"><i></i></div></div>
 </section>
-<div class="greca" aria-hidden="true"></div>
+<div class="alero" aria-hidden="true"></div>
 
 <!-- CLASES -->
 <section class="clases sec" id="clases">
@@ -74,7 +79,7 @@
           <div><dt>Mensualidad</dt><dd id="p-mes">$100.000</dd></div>
           <div><dt>Matrícula, una sola vez</dt><dd>$50.000</dd></div>
         </dl>
-        <a class="btn btn--rojo" id="p-wa" href="https://wa.me/573178049531">Pedir clase de cortesía</a>
+        <a class="btn" id="p-wa" href="https://wa.me/573178049531">Pedir clase de cortesía</a>
         <p class="nota">La mensualidad se paga por anticipado.</p>
       </div>
       <div class="panel__sem">
@@ -90,59 +95,48 @@
 
 <!-- KUNG FU -->
 <section class="kf sec" id="kung-fu">
-  <div class="cont kf__intro">
-    <h2>Un estilo con el nombre de tres maestros</h2>
-    <p>En 1836, Chan Heung reunió en un solo sistema lo que aprendió de tres hombres y los honró en el nombre: Choy, Li y Fut. Por eso combina el juego de pies ágil del norte de China con la potencia de brazos del sur.</p>
+  <div class="cont">
+    <h2>El estilo, escrito en nuestro altar</h2>
+    <p class="entra">A los lados del altar cuelgan dos versos. En ellos cabe el Choy Li Fut entero: el arma y la mano, el dragón y el tigre.</p>
+    <div class="versos">
+      <div class="verso verso--tigre">
+        <div class="verso__tira" lang="zh-Hant" aria-hidden="true">雄拳放出虎昂頭</div>
+        <div class="verso__txt"><h3>“El puño brota como el tigre que alza la cabeza”</h3><p>Del sur de China vienen las técnicas potentes de brazo y mano, inspiradas en los animales de Shaolin. El torso gira en cada golpe y de ahí nace la fuerza.</p></div>
+      </div>
+      <div class="verso verso--dragon">
+        <div class="verso__tira" lang="zh-Hant" aria-hidden="true">英棍飛騰龍擺尾</div>
+        <div class="verso__txt"><h3>“La vara vuela como el dragón que agita la cola”</h3><p>Del norte vienen los pies ágiles, los giros y los movimientos circulares. También un arsenal de más de cuarenta armas tradicionales.</p></div>
+      </div>
+    </div>
+    <p class="cierre">Chan Heung unió los dos caminos en 1836. Por eso es uno de los pocos estilos que reúne el norte y el sur.</p>
   </div>
-  <div class="biombo cont" id="biombo">
-    <button class="hoja hoja--1" aria-expanded="false">
-      <span class="hoja__car" lang="zh" aria-hidden="true">蔡</span>
-      <span class="hoja__nom">Choy</span>
-      <span class="hoja__det"><img src="assets/img/choy-fook.webp" width="140" height="148" alt="Retrato de Choy Fook" loading="lazy"><span><b>Choy Fook, monje Shaolin</b>Vivía como ermitaño en la montaña Lau Fu y al principio lo rechazó como discípulo. Terminó enseñándole durante años el kung fu del norte y el budismo.</span></span>
-    </button>
-    <button class="hoja hoja--2" aria-expanded="false">
-      <span class="hoja__car" lang="zh" aria-hidden="true">李</span>
-      <span class="hoja__nom">Li</span>
-      <span class="hoja__det"><img src="assets/img/li-yau-san.webp" width="142" height="150" alt="Retrato de Li Yau San" loading="lazy"><span><b>Li Yau San, el puño del sur</b>Chan Heung lo probó sujetándolo por la espalda. Li respondió con una patada, el joven la resistió y así se ganó cuatro años de entrenamiento.</span></span>
-    </button>
-    <button class="hoja hoja--3" aria-expanded="false">
-      <span class="hoja__car" lang="zh" aria-hidden="true">佛</span>
-      <span class="hoja__nom">Fut</span>
-      <span class="hoja__det"><img src="assets/img/chan-yuen-woo.webp" width="149" height="154" alt="Retrato de Chan Yuen Woo" loading="lazy"><span><b>Chan Yuen Woo, su tío</b>Fue su primer maestro y le enseñó las técnicas de palma. “Fut” significa Buda y recuerda la raíz Shaolin del estilo.</span></span>
-    </button>
-  </div>
+</section>
 
+<section class="ent sec">
   <div class="cont entreno">
     <div class="entreno__lista" id="entreno">
       <h2>Lo que vas a entrenar</h2>
       <button aria-pressed="true" data-i="0"><b>Defensa personal</b><span>Usar manos y cuerpo de forma sincronizada, manejar la distancia y respetar siempre al compañero.</span></button>
-      <button aria-pressed="false" data-i="1"><b>Formas de mano vacía</b><span>Secuencias tradicionales de puño, palma y patada, con giros de torso que generan la potencia.</span></button>
-      <button aria-pressed="false" data-i="2"><b>Armas tradicionales</b><span>Palo, lanza, sable, espada, dagas gemelas y abanico. El sistema reúne más de cuarenta.</span></button>
+      <button aria-pressed="false" data-i="1"><b>Formas de mano vacía</b><span>Secuencias tradicionales de puño, palma y patada, transmitidas de maestro a alumno.</span></button>
+      <button aria-pressed="false" data-i="2"><b>Armas tradicionales</b><span>Palo, lanza, sable, espada, dagas gemelas y abanico.</span></button>
       <button aria-pressed="false" data-i="3"><b>Muñeco de madera</b><span>Fuerza, precisión y ángulos correctos frente a un oponente que no cede.</span></button>
     </div>
-    <div class="entreno__fotos" id="entreno-fotos">
+    <div class="marco entreno__fotos" id="entreno-fotos">
       <img class="on" src="assets/img/entreno-defensa.webp" width="1300" height="975" alt="Dos alumnos practican defensa personal en el salón" loading="lazy">
       <img src="assets/img/entreno-formas.webp" width="1300" height="975" alt="Alumnos practican una forma de mano vacía en el parque" loading="lazy">
       <img src="assets/img/entreno-armas.webp" width="1300" height="975" alt="Práctica de sables entre dos alumnos" loading="lazy">
       <img src="assets/img/entreno-muneco.webp" width="1300" height="975" alt="Alumno entrena con el muñeco de madera" loading="lazy">
     </div>
   </div>
-</section>
-
-<!-- SONIDOS -->
-<section class="voz" id="voz" aria-labelledby="voz-t">
-  <div class="cont voz__in">
-    <div class="voz__txt">
-      <h2 id="voz-t">Cada golpe tiene su voz</h2>
-      <p>En las batallas de 1850 a 1877, los practicantes de Choy Li Fut se reconocían por el grito que acompañaba cada técnica. Toca una.</p>
-    </div>
-    <div class="voz__esc" id="voz-esc" aria-live="polite"><span class="voz__car" lang="zh" aria-hidden="true">拳</span><strong>¡Yak!</strong></div>
-    <div class="voz__bot" id="voz-bot">
-      <button aria-pressed="true" data-c="拳" data-s="¡Yak!">Puño</button>
-      <button aria-pressed="false" data-c="虎" data-s="¡Wak!">Garra de tigre</button>
-      <button aria-pressed="false" data-c="掌" data-s="¡Ha!">Palma</button>
-      <button aria-pressed="false" data-c="鶴" data-s="¡Hok!">Mano de grulla</button>
-      <button aria-pressed="false" data-c="腿" data-s="¡Tik!">Pierna</button>
+  <div class="cont voz" id="voz">
+    <h3>Los cinco gritos del Choy Li Fut</h3>
+    <p>En las batallas de 1850 a 1877, los practicantes se reconocían por el sonido de cada técnica. Toca una tablilla para descubrir su grito.</p>
+    <div class="tablillas" id="tablillas">
+      <button aria-pressed="false"><span lang="zh-Hant" aria-hidden="true">拳</span><b>Puño</b><em>¡Yak!</em></button>
+      <button aria-pressed="false"><span lang="zh-Hant" aria-hidden="true">虎</span><b>Garra de tigre</b><em>¡Wak!</em></button>
+      <button aria-pressed="false"><span lang="zh-Hant" aria-hidden="true">掌</span><b>Palma</b><em>¡Ha!</em></button>
+      <button aria-pressed="false"><span lang="zh-Hant" aria-hidden="true">鶴</span><b>Mano de grulla</b><em>¡Hok!</em></button>
+      <button aria-pressed="false"><span lang="zh-Hant" aria-hidden="true">腿</span><b>Pierna</b><em>¡Tik!</em></button>
     </div>
   </div>
 </section>
@@ -162,19 +156,14 @@
         <li><b>Carácter.</b> Cada examen de grado se prepara con constancia, y la familia acompaña el proceso.</li>
         <li><b>Responsabilidad.</b> Las dagas de práctica son de madera, y se enseña siempre que lo aprendido no es para lastimar a nadie.</li>
       </ul>
-      <a class="btn btn--rojo" data-wa="Hola, quiero una clase de cortesía de Kung Fu para mi hijo o hija." href="https://wa.me/573178049531">Agendar clase para mi hijo</a>
+      <a class="btn" data-wa="Hola, quiero una clase de cortesía de Kung Fu para mi hijo o hija." href="https://wa.me/573178049531">Agendar clase para mi hijo</a>
     </div>
   </div>
 </section>
 
 <!-- TAI CHI -->
 <section class="tc" id="tai-chi">
-  <div class="luna" id="luna">
-    <div class="luna__fijo">
-      <p class="luna__pal" aria-hidden="true"><span>Tai</span><span>Chi</span></p>
-      <div class="luna__puerta" id="luna-puerta"><img src="assets/img/tai-chi.webp" width="2000" height="1338" alt="Sifu Jhon Cuartas dirige una práctica de Tai Chi con abanicos" loading="lazy"></div>
-    </div>
-  </div>
+  <div class="cont luna"><div class="luna__aro"><img src="assets/img/tai-chi.webp" width="2000" height="1338" alt="Sifu Jhon Cuartas dirige una práctica de Tai Chi con abanicos" loading="lazy"></div></div>
   <div class="cont tc__in">
     <div class="tc__txt">
       <h2>Tai Chi: el mismo camino, sin prisa</h2>
@@ -184,7 +173,7 @@
         <div><dt>Formas</dt><dd>De 8, 16, 24, 48 y 108 movimientos.</dd></div>
         <div><dt>Con armas</dt><dd>Abanico, flauta y espada.</dd></div>
       </dl>
-      <a class="btn btn--negro" data-wa="Hola, quiero una clase de cortesía de Tai Chi." href="https://wa.me/573178049531">Probar una clase de Tai Chi</a>
+      <a class="btn" data-wa="Hola, quiero una clase de cortesía de Tai Chi." href="https://wa.me/573178049531">Probar una clase de Tai Chi</a>
     </div>
     <div class="aire">
       <button class="aire__b" id="aire" aria-describedby="aire-d"><i aria-hidden="true"></i><span id="aire-t" aria-live="polite">Respira</span></button>
@@ -194,15 +183,12 @@
 </section>
 
 <!-- GRADOS -->
-<section class="gr" id="grados">
-  <div class="gr__fijo">
-    <canvas id="faja-grados" aria-hidden="true"></canvas>
-    <div class="cont gr__cab"><h2>Trece grados, de blanco a negro</h2></div>
-    <p class="gr__nom" id="gr-nom" aria-live="polite">Blanco</p>
-    <div class="cont gr__pie">
-      <div class="gr__niv"><h3 id="gr-niv">Principiantes</h3><p id="gr-txt">Posturas, desplazamientos y técnicas de mano: la base de todo lo demás.</p></div>
-      <div class="gr__pasos" id="gr-pasos" role="group" aria-label="Ir a un grado"></div>
-    </div>
+<section class="gr sec" id="grados">
+  <div class="cont">
+    <h2>Trece grados, de blanco a negro</h2>
+    <p class="entra">Cada faja se gana en examen, con constancia y paciencia. Toca una para ver su nombre.</p>
+    <div class="viga" id="viga"></div>
+    <p class="gr__sel" id="gr-sel" aria-live="polite"></p>
   </div>
 </section>
 
@@ -213,8 +199,8 @@
     <div class="rollo" id="rollo" tabindex="0" role="region" aria-label="Línea del linaje, se recorre de izquierda a derecha">
       <div class="rollo__pista" id="rollo-pista">
         <div class="rollo__vara" aria-hidden="true"></div>
-        <article class="gen gen--ini"><span class="gen__cali" lang="zh" aria-hidden="true">少林</span><p>El linaje parte de los templos Shaolin de Henan y Fukien, y de los tres maestros que formaron a Chan Heung.</p></article>
-        <article class="gen"><img src="assets/img/chan-heung.webp" width="187" height="234" alt="Retrato de Chan Heung" loading="lazy"><div><strong>1836</strong><h3>Chan Heung</h3><p>Funda el Choy Li Fut en King Mui, su pueblo natal. Dejó escritas más de 250 formas.</p></div></article>
+        <article class="gen gen--ini"><span class="gen__cali" lang="zh" aria-hidden="true">少林</span><p>El linaje parte de los templos Shaolin de Henan y Fukien, en el norte y el sur de China.</p></article>
+        <article class="gen"><img src="assets/img/chan-heung.webp" width="187" height="234" alt="Retrato de Chan Heung" loading="lazy"><div><strong>1836</strong><h3>Chan Heung</h3><p>Tras años de entrenamiento con maestros de Shaolin, funda el Choy Li Fut en King Mui, su pueblo natal.</p></div></article>
         <article class="gen gen--txt"><div><h3>Las generaciones siguientes</h3><p>Chan On Pak y Chan Koon Pak, sus hijos. Después, entre otros, Chan Yiu Chi, Chan Ngau Sing y Yuen Hai. Luego Wong Gong, Hu Yuen Chou y Lau Bun.</p></div></article>
         <article class="gen"><img src="assets/img/doc-fai-wong.webp" width="141" height="172" alt="Retrato de Doc Fai Wong" loading="lazy"><div><h3>Gran Maestro Doc Fai Wong</h3><p>Lidera desde San Francisco la Plum Blossom International Federation, que respalda a nuestra escuela.</p></div></article>
         <article class="gen"><img src="assets/img/pedro-rico.webp" width="128" height="171" alt="Retrato de Pedro Rico" loading="lazy"><div><strong>1963 a 2016</strong><h3>Jie Gao Pedro Rico</h3><p>Sexta generación. Se formó ocho años a puerta cerrada con Doc Fai Wong y regresó a España en 1989.</p></div></article>
@@ -233,12 +219,12 @@
       <p>Aldemar Escobar sembró en él la semilla del kung fu cuando era joven. Siguió ese camino hasta conocer a Pedro Rico, uno de los maestros más representativos del Choy Li Fut y el Tai Chi en Europa.</p>
       <p>Hoy enseña en Palmira ese mismo kung fu tradicional, en una escuela donde los alumnos terminan siendo familia.</p>
     </div>
-    <img class="eq__fig" src="assets/img/sifu-postura.webp" width="996" height="1031" alt="Sifu Jhon Cuartas en postura de Choy Li Fut" loading="lazy">
+    <div class="marco eq__fig"><img src="assets/img/maestro-altar.webp" width="1300" height="1055" alt="Sifu Jhon Cuartas frente al altar de la escuela" loading="lazy"></div>
   </div>
   <div class="eq__inst">
     <div class="cont eq__dos">
       <figure><img src="assets/img/maria.webp" width="800" height="973" alt="María del Carmen Rodríguez" loading="lazy"><figcaption><h3>María del Carmen Rodríguez</h3><p>Instructora. En 2024 se convirtió en la primera cinturón negro de la escuela.</p></figcaption></figure>
-      <figure><img src="assets/img/mauricio.webp" width="800" height="840" alt="Mauricio Cappelli" loading="lazy"><figcaption><h3>Mauricio Cappelli</h3><p>Instructor de Kung Fu. Es quien sostiene el sable al inicio de esta página.</p></figcaption></figure>
+      <figure><img src="assets/img/mauricio.webp" width="800" height="840" alt="Mauricio Cappelli" loading="lazy"><figcaption><h3>Mauricio Cappelli</h3><p>Instructor de Kung Fu Choy Li Fut.</p></figcaption></figure>
     </div>
   </div>
 </section>
@@ -301,12 +287,12 @@
 </section>
 
 <!-- CONTACTO -->
-<section class="co" id="contacto" data-tono="claro">
-  <div class="hero__celosia" aria-hidden="true"></div>
+<div class="alero" aria-hidden="true"></div>
+<section class="co sec" id="contacto">
   <div class="cont co__in">
     <div class="co__txt">
       <h2>Nos vemos en el salón</h2>
-      <a class="btn btn--blanco" data-wa="Hola, quiero agendar mi clase de cortesía." href="https://wa.me/573178049531">Escribir por WhatsApp</a>
+      <a class="btn" data-wa="Hola, quiero agendar mi clase de cortesía." href="https://wa.me/573178049531">Escribir por WhatsApp</a>
       <address>
         <p><b>Dirección</b>Calle 59 diagonal 28-12, Las Mercedes<br>Palmira, Valle del Cauca<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Calle+59+diagonal+28-12+Las+Mercedes+Palmira+Colombia" target="_blank" rel="noopener">Cómo llegar</a></p>
         <p><b>Teléfono</b><a href="tel:+573178049531">317 804 9531</a></p>
@@ -319,7 +305,7 @@
       <label>Teléfono<input name="tel" type="tel" autocomplete="tel" required></label>
       <label>Me interesa<select name="int"><option>Kung Fu para mi hijo o hija</option><option>Kung Fu adolescentes</option><option>Kung Fu adultos</option><option>Tai Chi</option><option>Masajes bioenergéticos</option></select></label>
       <label>Mensaje (opcional)<textarea name="msg" rows="3"></textarea></label>
-      <button class="btn btn--rojo" type="submit">Enviar mis datos</button>
+      <button class="btn" type="submit">Enviar mis datos</button>
       <p class="form__est" id="form-est" role="status"></p>
     </form>
   </div>
@@ -338,6 +324,6 @@
 
 <script src="assets/js/vendor/gsap.min.js" defer></script>
 <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/main.js?v=2" defer></script>
 </body>
 </html>
