@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#3A1811">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="preload" href="assets/fonts/alegreya-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/styles.css?v=3">
+<link rel="stylesheet" href="assets/css/styles.css?v=4">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -46,7 +46,8 @@
     <h1>Kung Fu y Tai Chi tradicional en Palmira</h1>
     <p>Aprende Choy Li Fut y Tai Chi estilo Yang con Sifu Jhon Cuartas.</p>
   </div>
-  <div class="hero__acc">
+  <div class="vidrio hero__carta">
+    <p class="prox"><span>Próxima clase</span><strong data-prox="t">Kung Fu y Tai Chi</strong><em data-prox="h">De lunes a viernes, en la tarde y la noche</em></p>
     <a class="btn" data-wa="Hola, quiero agendar mi clase de cortesía." href="https://wa.me/573178049531">Agendar mi clase de cortesía</a>
     <a class="enlace" href="#clases">Ver horarios y precios</a>
   </div>
@@ -55,6 +56,7 @@
 
 <!-- CLASES -->
 <section class="clases sec" id="clases">
+  <span class="pincel" lang="zh" aria-hidden="true">日</span>
   <div class="cont">
     <h2>¿Para quién es la clase?</h2>
     <div class="clases__tabs" role="tablist" aria-label="Grupos">
@@ -87,6 +89,7 @@
 
 <!-- KUNG FU -->
 <section class="kf sec" id="kung-fu">
+  <span class="pincel" lang="zh" aria-hidden="true">武</span>
   <div class="cont">
     <h2>El estilo, escrito en nuestro altar</h2>
     <p class="entra">A los lados del altar cuelgan dos versos. En ellos cabe el Choy Li Fut entero: el arma y la mano, el dragón y el tigre.</p>
@@ -135,6 +138,7 @@
 
 <!-- NIÑOS -->
 <section class="ninos sec" id="ninos">
+  <span class="pincel" lang="zh" aria-hidden="true">童</span>
   <div class="cont ninos__in">
     <div class="ninos__foto">
       <svg class="ninos__flor" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="100" cy="48" r="45"/><circle cx="149.5" cy="84" r="45"/><circle cx="130.6" cy="142" r="45"/><circle cx="69.4" cy="142" r="45"/><circle cx="50.5" cy="84" r="45"/></g></svg>
@@ -155,7 +159,13 @@
 
 <!-- TAI CHI -->
 <section class="tc" id="tai-chi">
-  <div class="cont luna"><div class="luna__aro"><img src="assets/img/tai-chi.webp" width="2000" height="1338" alt="Sifu Jhon Cuartas dirige una práctica de Tai Chi con abanicos" loading="lazy"></div></div>
+  <div class="luna" id="luna">
+    <div class="luna__fijo">
+      <p class="luna__pal" aria-hidden="true"><span>Tai</span><span>Chi</span></p>
+      <div class="luna__aro"></div>
+      <div class="luna__puerta" id="luna-puerta"><img src="assets/img/tai-chi.webp" width="2000" height="1338" alt="Sifu Jhon Cuartas dirige una práctica de Tai Chi con abanicos" loading="lazy"></div>
+    </div>
+  </div>
   <div class="cont tc__in">
     <div class="tc__txt">
       <h2>Tai Chi: el mismo camino, sin prisa</h2>
@@ -175,12 +185,16 @@
 </section>
 
 <!-- GRADOS -->
-<section class="gr sec" id="grados">
-  <div class="cont">
-    <h2>Trece grados, de blanco a negro</h2>
-    <p class="entra">Cada faja se gana en examen, con constancia y paciencia. Toca una para ver su nombre.</p>
-    <div class="viga" id="viga"></div>
-    <p class="gr__sel" id="gr-sel" aria-live="polite"></p>
+<section class="gr" id="grados">
+  <div class="gr__fijo">
+    <span class="pincel" lang="zh" aria-hidden="true">功</span>
+    <canvas id="faja" aria-hidden="true"></canvas>
+    <div class="cont gr__cab"><h2>Trece grados, de blanco a negro</h2></div>
+    <p class="gr__nom" id="gr-nom" aria-live="polite">Blanco</p>
+    <div class="cont gr__pie">
+      <div class="gr__niv"><h3 id="gr-niv">Principiantes</h3><p id="gr-txt">La base: posturas, desplazamientos y técnicas de mano.</p></div>
+      <div class="viga" id="viga" role="group" aria-label="Ir a un grado"></div>
+    </div>
   </div>
 </section>
 
@@ -221,50 +235,40 @@
   </div>
 </section>
 
-<!-- TORNEOS -->
-<section class="to sec" id="torneos">
+<!-- VIDA DE LA ESCUELA -->
+<section class="vida sec" id="torneos">
+  <span class="pincel" lang="zh" aria-hidden="true">家</span>
   <div class="cont">
-    <h2>82 medallas en dos torneos</h2>
-    <div class="to__dos">
-      <article><h3>Primer puesto entre 12 escuelas</h3><p>Torneo Nacional Khan Li, 2022</p><div class="med" data-m="19,10,7" role="img" aria-label="19 medallas de oro, 10 de plata y 7 de bronce"></div><p class="med__t">19 de oro, 10 de plata y 7 de bronce</p></article>
-      <article><h3>Tercer puesto entre 15 escuelas</h3><p>Torneo de Choy Li Fut, Cali, 2023</p><div class="med" data-m="22,7,17" role="img" aria-label="22 medallas de oro, 7 de plata y 17 de bronce"></div><p class="med__t">22 de oro, 7 de plata y 17 de bronce</p></article>
+    <h2>La vida en la escuela</h2>
+    <div class="bento">
+      <article class="b b--med">
+        <p class="b__num">82</p><h3>medallas en dos torneos</h3>
+        <div class="b__tor"><div><b>Primer puesto entre 12 escuelas</b><span>Torneo Nacional Khan Li, 2022</span><div class="med" data-m="19,10,7" role="img" aria-label="19 medallas de oro, 10 de plata y 7 de bronce"></div></div>
+        <div><b>Tercer puesto entre 15 escuelas</b><span>Torneo de Choy Li Fut, Cali, 2023</span><div class="med" data-m="22,7,17" role="img" aria-label="22 medallas de oro, 7 de plata y 17 de bronce"></div></div></div>
+      </article>
+      <figure class="b b--f"><img src="assets/img/galeria-medallas.webp" width="1200" height="800" alt="Alumnos con sus medallas en el torneo" loading="lazy"></figure>
+      <article class="b b--prox"><h3>Próxima clase</h3><p class="b__hora" data-prox="hora">6:00 p. m.</p><p><b data-prox="t">Kung Fu y Tai Chi</b><br><span data-prox="dia">De lunes a viernes</span></p><a class="enlace" href="#clases">Ver todos los horarios</a></article>
+      <figure class="b b--f"><img src="assets/img/galeria-trofeos.webp" width="1000" height="1140" alt="Trofeos obtenidos en el torneo nacional" loading="lazy" style="object-position:50% 25%"></figure>
+      <article class="b b--mas" id="masajes"><img src="assets/img/masajes.webp" width="1100" height="733" alt="Camilla preparada para masaje, con toallas y abanico" loading="lazy"><div><h3>Masajes bioenergéticos</h3><p>Masaje de cuerpo completo basado en la medicina tradicional china, para relajar el cuerpo y soltar el estrés.</p><p class="nota">Es un complemento de bienestar. No reemplaza un tratamiento médico.</p><a class="enlace" data-wa="Hola, quiero información sobre los masajes bioenergéticos." href="https://wa.me/573178049531">Preguntar por una sesión</a></div></article>
+      <article class="b b--uni" id="uniformes"><img src="assets/img/uniforme-kung-fu.webp" width="679" height="1000" alt="Traje de Kung Fu para adultos" loading="lazy"><div><h3>Uniformes de la escuela</h3>
+        <table>
+          <tr><th scope="row">Camiseta básica</th><td>$40.000</td></tr>
+          <tr><th scope="row">Cinturón</th><td>$16.000 a $18.000</td></tr>
+          <tr><th scope="row">Pantalón</th><td>$54.000 a $56.000</td></tr>
+          <tr><th scope="row">Traje de Kung Fu, sin pantalón</th><td>$85.000 a $90.000</td></tr>
+          <tr><th scope="row">Traje de Tai Chi, sin pantalón</th><td>$95.000</td></tr>
+        </table></div></article>
+      <figure class="b b--f"><img src="assets/img/galeria-lanzas.webp" width="1200" height="900" alt="Práctica de palo largo entre árboles" loading="lazy"></figure>
+      <figure class="b b--f"><img src="assets/img/galeria-certificados.webp" width="1200" height="798" alt="Alumnos reciben sus certificados de grado" loading="lazy"></figure>
+      <article class="b b--curso"><h3>Curso de instructores</h3><p>Nueve meses de formas avanzadas, pedagogía, filosofía e historia del Choy Li Fut.</p><a class="enlace" data-wa="Hola, quiero información sobre el curso de instructores." href="https://wa.me/573178049531">Preguntar por el curso</a></article>
+      <figure class="b b--f b--ancha"><img src="assets/img/galeria-parque.webp" width="1200" height="900" alt="El grupo reunido en el parque después de un seminario" loading="lazy"></figure>
     </div>
-  </div>
-  <div class="gal cont">
-    <img class="g1" src="assets/img/galeria-medallas.webp" width="1200" height="800" alt="Alumnos con sus medallas en el torneo" loading="lazy">
-    <img class="g2" src="assets/img/galeria-trofeos.webp" width="1000" height="1140" alt="Trofeos obtenidos en el torneo nacional" loading="lazy">
-    <img class="g3" src="assets/img/galeria-lanzas.webp" width="1200" height="900" alt="Práctica de palo largo entre árboles" loading="lazy">
-    <img class="g4" src="assets/img/galeria-certificados.webp" width="1200" height="798" alt="Alumnos reciben sus certificados de grado" loading="lazy">
-    <img class="g5" src="assets/img/galeria-parque.webp" width="1200" height="900" alt="El grupo reunido en el parque después de un seminario" loading="lazy">
-  </div>
-</section>
-
-<!-- BIENESTAR Y UNIFORMES -->
-<section class="ex sec">
-  <div class="cont ex__in">
-    <article class="ex__mas" id="masajes">
-      <img src="assets/img/masajes.webp" width="1100" height="733" alt="Camilla preparada para masaje, con toallas y abanico" loading="lazy">
-      <h2>Masajes bioenergéticos</h2>
-      <p>Un masaje de cuerpo completo basado en la medicina tradicional china. Trabaja los canales energéticos para ayudarte a relajar el cuerpo y soltar el estrés del trabajo o el estudio.</p>
-      <p class="nota">Es un complemento de bienestar. No reemplaza un tratamiento médico.</p>
-      <a class="enlace" data-wa="Hola, quiero información sobre los masajes bioenergéticos." href="https://wa.me/573178049531">Preguntar por una sesión</a>
-    </article>
-    <article class="ex__uni" id="uniformes">
-      <h2>Uniformes de la escuela</h2>
-      <div class="ex__figs"><img src="assets/img/uniforme-kung-fu.webp" width="679" height="1000" alt="Traje de Kung Fu para adultos" loading="lazy"><img src="assets/img/uniforme-tai-chi.webp" width="524" height="679" alt="Traje de Tai Chi para mujer" loading="lazy"></div>
-      <table>
-        <tr><th scope="row">Camiseta básica</th><td>$40.000</td></tr>
-        <tr><th scope="row">Cinturón</th><td>$16.000 a $18.000</td></tr>
-        <tr><th scope="row">Pantalón</th><td>$54.000 a $56.000</td></tr>
-        <tr><th scope="row">Traje de Kung Fu, sin pantalón</th><td>$85.000 a $90.000</td></tr>
-        <tr><th scope="row">Traje de Tai Chi, sin pantalón</th><td>$95.000</td></tr>
-      </table>
-    </article>
   </div>
 </section>
 
 <!-- PREGUNTAS -->
 <section class="faq sec" id="preguntas">
+  <span class="pincel" lang="zh" aria-hidden="true">心</span>
   <div class="cont faq__in">
     <h2>Antes de venir</h2>
     <div>
@@ -316,6 +320,6 @@
 
 <script src="assets/js/vendor/gsap.min.js" defer></script>
 <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
-<script src="assets/js/main.js?v=3" defer></script>
+<script src="assets/js/main.js?v=4" defer></script>
 </body>
 </html>
